@@ -296,7 +296,57 @@ def descrizione(llm, lingua, sk, paper, meta, link, cloud=False, avanz=None):
     return "\n".join(righe).strip()
 
 
-def articolo(llm, lingua, sk, paper, meta, link, cfg_a, avanz):
+def estratto_home(llm, lingua, sk, titolo_sito, testo, cfg_a, avanz=None):
+    """Il riassunto breve della home page (l'estratto di WordPress).
+
+    Una volta qui c'erano le prime due frasi dell'articolo: chi apriva
+    l'articolo le rileggeva identiche. Ora lo scrive il modello, che vede
+    l'apertura e sa di non doverla ripetere. Se il modello risponde male,
+    si torna al vecchio metodo: meglio un estratto ripetuto che una
+    puntata fermata per colpa di tre righe.
+    """
+    parole_max = int(cfg_a.get("estratto_parole_max", 35))
+    caratteri_max = int(cfg_a.get("estratto_caratteri_max", 260))
+    apertura = _apertura_articolo(testo)
+    try:
+        s, u = prompt(lingua, "estratto", titolo=titolo_sito or "", scheda=_scheda_lettura(sk),
+                      apertura=apertura, vietate=_regole_vietate(lingua))
+        nuovo = _ripulisci_estratto(llm.chat(s, u, "estratto", temperatura=0.6, max_token=200))
+        if len(nuovo) < 40:
+            raise ValueError(f"risposta troppo corta ({len(nuovo)} caratteri)")
+    except Exception as e:   # anche ErroreModello: l'estratto non ferma la puntata
+        if avanz:
+            avanz.avviso(f"estratto: uso l'apertura dell'articolo ({str(e)[:120]})")
+        return apertura
+    # Si tengono solo le frasi che stanno nei limiti della home page.
+    tenute = []
+    for f in re.split(r"(?<=[.!?])\s+", nuovo):
+        f = f.strip()
+        if not f:
+            continue
+        prova = " ".join(tenute + [f])
+        if conta_parole(prova) > parole_max or len(prova) > caratteri_max:
+            break
+        tenute.append(f)
+    return " ".join(tenute) or apertura
+
+
+def _apertura_articolo(testo):
+    """Le prime due frasi del primo paragrafo: l'estratto di una volta."""
+    return " ".join(re.split(r"(?<=[.!?])\s+", _primo_paragrafo(testo))[:2])
+
+
+def _ripulisci_estratto(testo):
+    """Porta la risposta del modello a una riga di testo semplice."""
+    t = " ".join(str(testo or "").split())
+    t = re.sub(r"^#{1,6}\s*", "", t)                              # un titoletto sfuggito
+    t = re.sub(r"^(estratto|riassunto)\s*[:\-–]\s*", "", t, flags=re.I)   # un'etichetta sfuggita
+    t = re.sub(r"\*\*(.+?)\*\*", r"\1", t)                        # **grassetto**
+    t = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"\1", t)   # *corsivo*
+    return t.strip("\"'«»“” ").strip()
+
+
+def articolo(llm, lingua, sk, paper, meta, link, cfg_a, avanz, titolo_sito=""):
     s, u = prompt(lingua, "articolo", scheda=_scheda_lettura(sk), titolo_originale=paper["titolo"],
                   parole_min=str(cfg_a["parole_min"]), parole_max=str(cfg_a["parole_max"]),
                   vietate=_regole_vietate(lingua))
@@ -316,7 +366,7 @@ def articolo(llm, lingua, sk, paper, meta, link, cfg_a, avanz):
              + (f" — {html.escape(autori)}" if autori else "") + "</p>\n"
              f'<p>{html.escape(L["ascolta"])} <a href="{cfg_a["link_podcast"]}" target="_blank" '
              f'rel="noopener">{html.escape(lingua["nome_podcast"])}</a></p>')
-    estratto = " ".join(re.split(r"(?<=[.!?])\s+", _primo_paragrafo(testo))[:2])
+    estratto = estratto_home(llm, lingua, sk, titolo_sito, testo, cfg_a, avanz)
     return {"html": corpo_html + "\n" + piede, "markdown": testo, "estratto": estratto, "parole": n}
 
 

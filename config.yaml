@@ -194,6 +194,10 @@ dialogo:
 articolo:
   parole_min: 650
   parole_max: 950
+  # Il riassunto breve della home page (estratto WordPress): lo scrive il
+  # modello, senza copiare l'apertura dell'articolo. Limiti di lunghezza.
+  estratto_parole_max: 35
+  estratto_caratteri_max: 260
   link_podcast: https://open.spotify.com/show/0343HceLfMtVbfln7gVijy
 
 # ---------------------------------------------------------------------

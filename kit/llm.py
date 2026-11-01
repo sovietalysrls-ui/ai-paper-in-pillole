@@ -220,3 +220,7 @@ class Finto:
 
     def _rivedi_descrizione(self, u):
         return self._tra_marcatori(u)
+
+    def _estratto(self, u):
+        return ("Un sistema di AI impara a tenersi in ordine quello che vede, "
+                "e la cosa riguarda anche chi non è del mestiere.")

@@ -200,7 +200,8 @@ def testi_lingua(L, cfg, cfg_m, paper, lettura, numero, llm, out, lav, lingue, a
         # Titolo e descrizione in un unico file: titolo, riga vuota, descrizione.
         scrivi_testo(out / "titolo_e_descrizione.txt", f"{tit['completo']}\n\n{desc}")
         avanz.inizia(p, "articolo per il sito")
-        art = testi.articolo(llm, L, sk, paper, meta, paper["link"], cfg["articolo"], avanz)
+        art = testi.articolo(llm, L, sk, paper, meta, paper["link"], cfg["articolo"], avanz,
+                             titolo_sito=f"{tit['nome']}: {tit['sottotitolo']}")
         scrivi_testo(out / "articolo.html", art["html"])
         scrivi_json(lav / "articolo_meta.json", {
             "titolo": f"{tit['nome']}: {tit['sottotitolo']}",
