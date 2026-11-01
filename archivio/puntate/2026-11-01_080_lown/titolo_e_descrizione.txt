@@ -1,0 +1,15 @@
+AI Paper in Pillole #80 - LOWN: come l'AI guarda le immagini solo quando serve davvero
+
+Un utente invia la foto di uno scontrino a un assistente digitale per farsi spiegare le spese. Il modello ricalcola l'intera figura a ogni singolo passaggio di scrittura. L'immagine viene rielaborata da capo anche mentre il sistema scrive una semplice virgola o una parola di raccordo. Quasi tutta l'energia viene sprecata a ricaricare continuamente gli stessi dati visivi.
+
+I ricercatori propongono LOWN, un metodo che fa consultare l'immagine soltanto quando il solo testo non è sufficiente. Il modello salva le informazioni visive dell'ultimo sguardo come punto di riferimento. A ogni nuovo passo, prova a indovinare le parole successive senza guardare la figura. Se la previsione a solo testo coincide con il riferimento precedente, le parole vengono scritte subito. Il sistema rielabora l'immagine solo se le previsioni divergono.
+
+Il tempo medio di generazione delle risposte si riduce così del 57,4 per cento. In pratica, il tempo necessario per ricevere la risposta si riduce a meno della metà. Il modello conserva comunque il 99,6 per cento del punteggio originale, lasciando qualità e precisione praticamente identiche. Il risparmio di calcolo risulta tuttavia minore nei compiti che richiedono una costante lettura visiva, come l'analisi di documenti fitti.
+
+Il paper è di Donghyeon Cho, Joowon Kim, Seungho Shin e Eunho Yang.
+
+Link al paper: https://arxiv.org/abs/2610.36671
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #ModelliVisivi #EfficienzaComputazionale #VisionLanguage #Diffusione

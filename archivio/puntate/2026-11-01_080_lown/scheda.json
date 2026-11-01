@@ -1,0 +1,86 @@
+{
+  "nome_breve": "LOWN",
+  "problema": "I modelli che analizzano immagini e testo ricalcolano l'intera figura a ogni singolo passaggio di scrittura. Poiché le immagini costituiscono quasi la totalità dei dati elaborati, la maggior parte dell'energia viene sprecata a rielaborare la stessa figura anche quando si scrivono semplici parole di raccordo.",
+  "idea": "Gli autori propongono LOWN, un metodo che decide a ogni passaggio se guardare davvero l'immagine o proseguire basandosi solo sul testo. L'immagine viene richiamata soltanto se la previsione senza figura non coincide con l'ultima osservazione memorizzata.",
+  "come_funziona": [
+    "Il modello salva le previsioni ottenute dall'ultimo passaggio in cui ha osservato l'immagine, usandole come punto di riferimento.",
+    "A ogni nuovo passo, prova a indovinare le parole successive senza elaborare nuovamente l'immagine.",
+    "Se la previsione a solo testo coincide con il riferimento precedente, le parole vengono confermate e scritte subito.",
+    "Se le previsioni non coincidono a sufficienza, il sistema rielabora l'immagine per aggiornare il riferimento visivo."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riduzione media del tempo di generazione delle risposte su dieci test differenti.",
+      "numero": "57.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il tempo necessario per ricevere la risposta si riduce a meno della metà."
+    },
+    {
+      "fatto": "Percentuale media del punteggio originale mantenuto dal modello su dieci test.",
+      "numero": "99.6%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "La qualità e la precisione delle risposte restano praticamente identiche al modello originale."
+    },
+    {
+      "fatto": "Frazione dei calcoli di decodifica richiesti rispetto alla versione standard del modello.",
+      "numero": "0.35 \\times",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Richiede circa un terzo dei calcoli rispetto a prima."
+    },
+    {
+      "fatto": "Fattore di velocizzazione della generazione combinando il metodo con la memorizzazione rapida dei dati.",
+      "numero": "5.6–7.0 \\times",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "La generazione del testo diventa da quasi sei a sette volte più rapida."
+    }
+  ],
+  "limiti": [
+    "Se il riferimento visivo non viene aggiornato per troppo tempo, le parole possono discostarsi dalla descrizione corretta dell'immagine.",
+    "Il risparmio di calcolo è minore nei compiti che richiedono una costante lettura visiva, come la comprensione di grafici o documenti fitti.",
+    "Il consumo effettivo di risorse non è quantificabile a priori perché varia a seconda di quante volte le previsioni a solo testo concordano."
+  ],
+  "esempio_concreto": "Quando un utente chiede di analizzare una foto di uno scontrino o di un grafico, l'assistente consulta l'immagine solo per estrarre cifre e dettagli chiave, scrivendo il resto della spiegazione grammaticale senza ricaricare la figura.",
+  "perche_ti_riguarda": "Rende gli assistenti visivi molto più veloci nelle risposte e ne abbatte il consumo energetico sui dispositivi.",
+  "gancio": "Quando descrive una figura, l'intelligenza artificiale passa quasi il novanta per cento del tempo a ricaricare l'intera immagine anche per scrivere una semplice virgola o una congiunzione.",
+  "termini": [
+    {
+      "termine": "LOWN",
+      "tipo": "sigla",
+      "espansione_inglese": "Look Only When Needed",
+      "significato": "guarda solo quando serve",
+      "spiegazione": "Il metodo che fa consultare l'immagine al modello soltanto quando il solo testo non è sufficiente.",
+      "usa": "termine",
+      "pronuncia": "Lòun"
+    },
+    {
+      "termine": "LLaDA-V",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale per immagini e testo su cui è stato sviluppato e collaudato il metodo.",
+      "usa": "spiegazione",
+      "pronuncia": "Ellàda vi"
+    },
+    {
+      "termine": "DocVQA",
+      "tipo": "sigla",
+      "espansione_inglese": "Document Visual Question Answering",
+      "significato": "risposta a domande visive su documenti",
+      "spiegazione": "Una prova standard usata per verificare quanto bene i modelli sappiano leggere e capire testi complessi all'interno di documenti o moduli.",
+      "usa": "spiegazione",
+      "pronuncia": "Doc vi cu à"
+    }
+  ],
+  "soggetto_immagine": "a magnifying glass turning away from an image toward a line of text",
+  "hashtag": [
+    "AI",
+    "ModelliVisivi",
+    "EfficienzaComputazionale",
+    "VisionLanguage",
+    "Diffusione"
+  ]
+}
