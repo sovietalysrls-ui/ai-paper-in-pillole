@@ -1,0 +1,15 @@
+AI Paper in Pillole #81 - Allineamento JEPA: come far dialogare immagini e parole con una semplice rotazione
+
+Un archivio fotografico storico deve catalogare migliaia di immagini prive di didascalia. I sistemi di intelligenza artificiale per le immagini e quelli per i testi interpretano il mondo in modi del tutto diversi. Per farli dialogare oggi si usano modelli giganteschi. Questo approccio richiede quantità enormi di dati e spreca molte risorse.
+
+Il paper dimostra che modelli addestrati separatamente convergono verso un'unica mappa condivisa della realtà. L'architettura JEPA mette a confronto due punti di vista diversi della medesima scena. Il sistema impara a prevedere il significato comune senza calcolare ogni singolo pixel o parola. Gli elementi di disturbo vengono scartati e rimangono solo i concetti essenziali. A quel punto basta una semplice rotazione geometrica per collegare vista e linguaggio.
+
+Questo approccio richiede 42 volte meno dati di addestramento rispetto ai metodi tradizionali. In pratica, servono decine di volte meno esempi per far dialogare concetti visivi e frasi. Inoltre, un piccolo modello specializzato supera sistemi linguistici 660 volte più grandi di lui. La ricerca presenta però un limite. La dimostrazione matematica funziona solo ipotizzando che il mondo contenga informazioni perfette e senza alcuna perdita.
+
+Il paper è di Randall Balestriero e Yann LeCun.
+
+Link al paper: https://arxiv.org/abs/2610.39302
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #VisioneArtificiale #ModelliLinguistici #MachineLearning #RappresentazionePlatonica

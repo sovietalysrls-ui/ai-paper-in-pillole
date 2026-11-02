@@ -1,0 +1,78 @@
+{
+  "nome_breve": "Allineamento Platonico JEPA",
+  "problema": "I sistemi di intelligenza artificiale per immagini e per testi vedono il mondo in modi completamente diversi. Per farli dialogare oggi si usano modelli giganteschi addestrati a indovinare la parola successiva, ma questo approccio richiede quantità enormi di dati e spreca risorse.",
+  "idea": "Gli autori dimostrano matematicamente che due modelli addestrati separatamente arrivano alla stessa rappresentazione del mondo se confrontano punti di vista diversi della stessa scena. In questo modo la vista e il linguaggio si allineano in modo naturale e basta una semplice rotazione geometrica per collegarli.",
+  "come_funziona": [
+    "Si forniscono al sistema due osservazioni distinte ma riferite alla medesima scena reale.",
+    "Il modello impara a prevedere il significato comune tra queste due prospettive senza scendere nei dettagli superficiali.",
+    "L'architettura scarta i disturbi specifici del singolo canale e trattiene solo i concetti condivisi.",
+    "Le rappresentazioni visive e testuali ottenute risultano identiche a meno di un semplice riallineamento geometrico."
+  ],
+  "risultati": [
+    {
+      "fatto": "Dati di addestramento necessari per allineare vista e testo rispetto al metodo tradizionale di predizione della parola successiva",
+      "numero": "42 times",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Richiede decine di volte meno esempi per far dialogare concetti visivi e frasi."
+    },
+    {
+      "fatto": "Rapporto di dimensioni con i modelli linguistici tradizionali superati in allineamento da un piccolo modello specializzato",
+      "numero": "660 times",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un modello compatto batte sistemi centinaia di volte più grandi di lui."
+    },
+    {
+      "fatto": "Vantaggio di accuratezza nel riconoscere immagini a partire dal testo rispetto a modelli linguistici da 8 miliardi di parametri",
+      "numero": "17 points",
+      "prima": "",
+      "scala": "su 100",
+      "in_pratica": "Un distacco netto e visibile nel collegare il nome giusto all'immagine corretta."
+    }
+  ],
+  "limiti": [
+    "La dimostrazione matematica si basa su ipotesi ideali in cui il mondo contiene informazioni perfette e senza perdite.",
+    "Il metodo richiede di sapere in anticipo quali descrizioni diverse si riferiscono effettivamente alla stessa scena."
+  ],
+  "esempio_concreto": "Un archivio fotografico storico vuole catalogare migliaia di immagini senza didascalia. Invece di spendere cifre enormi per addestrare da zero un sistema con milioni di foto commentate a mano, basta collegare un modello che riconosce le forme a uno che comprende il testo tramite una semplice operazione geometrica.",
+  "perche_ti_riguarda": "Permette di creare assistenti visivi e motori di ricerca capaci di comprendere immagini e testi insieme usando computer molto più piccoli ed economici. Questo riduce i costi energetici dell'intelligenza artificiale e la rende accessibile sui dispositivi di tutti i giorni.",
+  "gancio": "Un piccolo modello per il testo grande appena un centesimo dei giganti del settore riesce a comprendere le immagini meglio di loro, semplicemente guardando la realtà dalla giusta prospettiva.",
+  "termini": [
+    {
+      "termine": "JEPA",
+      "tipo": "sigla",
+      "espansione_inglese": "Joint-Embedding Predictive Architecture",
+      "significato": "architettura predittiva con incorporamento congiunto",
+      "spiegazione": "Un sistema di intelligenza artificiale che confronta e prevede rappresentazioni astratte invece di ricostruire ogni singolo pixel o parola.",
+      "usa": "termine",
+      "pronuncia": "gèpa"
+    },
+    {
+      "termine": "PRH",
+      "tipo": "sigla",
+      "espansione_inglese": "Platonic Representation Hypothesis",
+      "significato": "ipotesi della rappresentazione platonica",
+      "spiegazione": "L'idea teorica che modelli diversi, addestrati su dati diversi, convergano spontaneamente verso un'unica mappa condivisa della realtà.",
+      "usa": "spiegazione",
+      "pronuncia": "pi èrre àcca"
+    },
+    {
+      "termine": "DINOv2",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello di visione artificiale sviluppato da Meta capace di analizzare immagini senza bisogno di etichette scritte da esseri umani.",
+      "usa": "termine",
+      "pronuncia": "dàino vu dùe"
+    }
+  ],
+  "soggetto_immagine": "two geometric crystal prisms rotating together to focus light into a single point",
+  "hashtag": [
+    "AI",
+    "VisioneArtificiale",
+    "ModelliLinguistici",
+    "MachineLearning",
+    "RappresentazionePlatonica"
+  ]
+}
