@@ -1,0 +1,80 @@
+{
+  "nome_breve": "FrameForge",
+  "problema": "I modelli attuali faticano a gestire con un unico sistema compiti visivi diversi, come modificare un dettaglio o ricostruire un'immagine da zero. Trattando tutte le trasformazioni come se richiedessero lo stesso tipo di sforzo, spesso perdono dettagli importanti o sbagliano le modifiche.",
+  "idea": "Sfruttare modelli creati per i video per elaborare singole immagini, interpretando le modifiche come intervalli di tempo virtuali. Un passaggio intermedio invisibile impara come trasformare gradualmente l'immagine originale in quella finale richiesta.",
+  "come_funziona": [
+    "Mantiene congelata l'ossatura principale del modello video preaddestrato senza modificarne i pesi di base.",
+    "Usa esperti temporali che selezionano la distanza temporale virtuale ideale tra l'immagine iniziale e quella finale.",
+    "Inserisce uno stato latente intermedio che apprende i passaggi necessari alla trasformazione visiva.",
+    "Blocca l'accesso diretto tra inizio e fine durante parte dell'addestramento, obbligando l'informazione a passare per lo stato intermedio.",
+    "Addestra per tutti i compiti soltanto il selettore degli esperti e un singolo piccolo adattatore condiviso."
+  ],
+  "risultati": [
+    {
+      "fatto": "Nel test di generazione guidata da un soggetto specifico per inserirlo in una nuova scena descritta a testo",
+      "numero": "0.739",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a mantenere con grande precisione l'identità del soggetto originale mentre lo posiziona nel nuovo ambiente richiesto."
+    },
+    {
+      "fatto": "Nel test di modifica delle immagini quando viene richiesto un cambio di movimento o di posa",
+      "numero": "6.84",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a variare l'azione e l'assetto del soggetto mantenendo intatto e coerente tutto il resto della scena."
+    },
+    {
+      "fatto": "Nella generazione di immagini realistiche a partire da semplici mappe di contorni lineari",
+      "numero": "0.447",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Ricostruisce un'immagine completa rispettando in modo solido le geometrie e le proporzioni tracciate."
+    }
+  ],
+  "limiti": [
+    "Aumentare gli esperti temporali oltre il numero di tre disperde l'apprendimento e peggiora i risultati complessivi.",
+    "L'aggiunta di molteplici stati intermedi privi di vincoli allarga troppo lo spazio di trasformazione e disperde il segnale di guida.",
+    "Addestrare compiti differenti insieme con un unico adattatore condiviso crea interferenze tra compiti se non mitigato."
+  ],
+  "esempio_concreto": "Prendere la foto del proprio gatto sveglio sul tappeto e chiedere di vederlo addormentato nella stessa posa, oppure inserire una serie di palloncini sotto un aereo in volo senza alterare le forme originali.",
+  "perche_ti_riguarda": "In futuro permetterà di modificare fotografie e creare illustrazioni personalizzate con comandi semplici senza stravolgere i volti, gli oggetti o la prospettiva originale.",
+  "gancio": "Per insegnare a un'intelligenza artificiale come far addormentare il gatto in una foto, gli scienziati hanno smesso di trattarla come un'immagine fissa e l'hanno fatta ragionare come se stesse girando un video.",
+  "termini": [
+    {
+      "termine": "FrameForge",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema che usa le conoscenze dei modelli video per modificare e generare immagini singole.",
+      "usa": "termine",
+      "pronuncia": "Fréim Fòrg"
+    },
+    {
+      "termine": "MoTE",
+      "tipo": "sigla",
+      "espansione_inglese": "Mixture of Temporal Experts",
+      "significato": "miscela di esperti temporali",
+      "spiegazione": "Il componente che sceglie l'intervallo di tempo virtuale più adatto per collegare l'immagine iniziale a quella finale.",
+      "usa": "spiegazione",
+      "pronuncia": "emme o ti e"
+    },
+    {
+      "termine": "CoTR",
+      "tipo": "sigla",
+      "espansione_inglese": "Chain of Temporal Reasoning",
+      "significato": "catena di ragionamento temporale",
+      "spiegazione": "Il meccanismo che crea un passaggio visivo intermedio per far evolvere l'immagine in modo coerente.",
+      "usa": "spiegazione",
+      "pronuncia": "ci o ti erre"
+    }
+  ],
+  "soggetto_immagine": "two photo frames connected along a virtual film strip with a central glowing node",
+  "hashtag": [
+    "AI",
+    "FrameForge",
+    "GenerazioneImmagini",
+    "ModelliVideo",
+    "ComputerVision"
+  ]
+}
