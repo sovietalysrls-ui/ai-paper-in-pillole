@@ -1,0 +1,108 @@
+[03:16:21] ===== Avvio 2026-11-04 03:16 =====
+[03:16:21] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:22]    liste trovate: 2026-11-03 (46 paper), 2026-11-02 (38 paper), 2026-10-30 (39 paper), 2026-10-29 (17 paper), 2026-10-28 (50 paper)
+[03:16:22]    provo 2611.01860 (111 voti, lista del 2026-11-03): Advances in Agentic Computer Graphics
+[03:16:23] ✔ Scelta e lettura del paper — 2611.01860 · 111 voti · arxiv-html · 8325 parole utili
+[03:16:23] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:23] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Design Space of Agentic G
+[03:16:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:16:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:05] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:17:05]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:26]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:46] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:17:49]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:24] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:18:26]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:25] ✔ Scheda dei fatti — Grafica 3D Agentica · 1 risultati · 3 termini
+[03:19:26] ▶ Dialogo — puntata #83
+[03:20:08] ✔ Dialogo — 50 battute, 591 parole
+[03:20:09] ▶ Controlli e correzioni
+[03:20:09]    giro 1: nessun problema (591 parole, massimo 736)
+[03:20:09] ✔ Controlli e correzioni — nessun problema residuo
+[03:20:09] ▶ Titolo, descrizione, articolo — titolo
+[03:20:16] ▶ Titolo, descrizione, articolo — descrizione
+[03:20:40] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:21:39] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #83 - Grafica 3D Agentica: quando l'AI c» · articolo 701 parole
+[03:21:39] ▶ Copertina
+[03:21:40]    limite al minuto raggiunto, aspetto 30 secondi
+[03:22:10]    limite al minuto raggiunto, aspetto 30 secondi
+[03:22:40]    limite al minuto raggiunto, aspetto 30 secondi
+[03:23:10] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:23:11] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:23:19] ✔ Copertina — disegnata da Gemini
+[03:23:19] ▶ Voce
+[03:23:19] ▶ Voce — turno 1 di 50 (Arianna)
+[03:23:29]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:23:33] ▶ Voce — turno 2 di 50 (Carlo)
+[03:23:46] ▶ Voce — turno 3 di 50 (Arianna)
+[03:23:59] ▶ Voce — turno 4 di 50 (Carlo)
+[03:24:13] ▶ Voce — turno 5 di 50 (Carlo)
+[03:24:26] ▶ Voce — turno 6 di 50 (Arianna)
+[03:24:40] ▶ Voce — turno 7 di 50 (Carlo)
+[03:24:53] ▶ Voce — turno 8 di 50 (Arianna)
+[03:25:07] ▶ Voce — turno 9 di 50 (Carlo)
+[03:25:20] ▶ Voce — turno 10 di 50 (Arianna)
+[03:25:34] ▶ Voce — turno 11 di 50 (Carlo)
+[03:25:46] ▶ Voce — turno 12 di 50 (Arianna)
+[03:25:57] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:26:07]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:26:10] ▶ Voce — turno 13 di 50 (Carlo)
+[03:26:22] ▶ Voce — turno 14 di 50 (Arianna)
+[03:26:34] ▶ Voce — turno 15 di 50 (Carlo)
+[03:26:46] ▶ Voce — turno 16 di 50 (Arianna)
+[03:26:57]    limite al minuto raggiunto, aspetto 5 secondi
+[03:27:02]    limite al minuto raggiunto, aspetto 57 secondi
+[03:28:02] ▶ Voce — turno 17 di 50 (Carlo)
+[03:28:15] ▶ Voce — turno 18 di 50 (Arianna)
+[03:28:28] ▶ Voce — turno 19 di 50 (Carlo)
+[03:28:40] ▶ Voce — turno 20 di 50 (Arianna)
+[03:28:53] ▶ Voce — turno 21 di 50 (Carlo)
+[03:29:05] ▶ Voce — turno 22 di 50 (Arianna)
+[03:29:16] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:29:26]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:29:29] ▶ Voce — turno 23 di 50 (Carlo)
+[03:29:42] ▶ Voce — turno 24 di 50 (Arianna)
+[03:29:56] ▶ Voce — turno 25 di 50 (Carlo)
+[03:30:09] ▶ Voce — turno 26 di 50 (Arianna)
+[03:30:23] ▶ Voce — turno 27 di 50 (Carlo)
+[03:30:36] ▶ Voce — turno 28 di 50 (Arianna)
+[03:30:50] ▶ Voce — turno 29 di 50 (Carlo)
+[03:31:02] ▶ Voce — turno 30 di 50 (Arianna)
+[03:31:16] ▶ Voce — turno 31 di 50 (Carlo)
+[03:31:29] ▶ Voce — turno 32 di 50 (Arianna)
+[03:31:42] ▶ Voce — turno 33 di 50 (Carlo)
+[03:31:54] ▶ Voce — turno 34 di 50 (Arianna)
+[03:32:07] ▶ Voce — turno 35 di 50 (Carlo)
+[03:32:21] ▶ Voce — turno 36 di 50 (Arianna)
+[03:32:33] ▶ Voce — turno 37 di 50 (Carlo)
+[03:32:46] ▶ Voce — turno 38 di 50 (Arianna)
+[03:33:00] ▶ Voce — turno 39 di 50 (Carlo)
+[03:33:13] ▶ Voce — turno 40 di 50 (Arianna)
+[03:33:26] ▶ Voce — turno 41 di 50 (Carlo)
+[03:33:39] ▶ Voce — turno 42 di 50 (Arianna)
+[03:33:53] ▶ Voce — turno 43 di 50 (Carlo)
+[03:34:05] ▶ Voce — turno 44 di 50 (Arianna)
+[03:34:19] ▶ Voce — turno 45 di 50 (Carlo)
+[03:34:31] ▶ Voce — turno 46 di 50 (Arianna)
+[03:34:45] ▶ Voce — turno 47 di 50 (Carlo)
+[03:34:58] ▶ Voce — turno 48 di 50 (Arianna)
+[03:35:11] ▶ Voce — turno 49 di 50 (Carlo)
+[03:35:23] ▶ Voce — turno 50 di 50 (Arianna)
+[03:35:40] ⚠ voce sospetta per Carlo (194 Hz, attesa sotto 155 Hz): rifaccio il turno
+[03:35:40] ▶ Voce — rifaccio turno_021_corpo_carlo.wav
+[03:35:53] ⚠ voce sospetta per Carlo (193 Hz, attesa sotto 155 Hz): rifaccio il turno
+[03:35:53] ▶ Voce — rifaccio turno_041_corpo_carlo.wav
+[03:36:06] ⚠ voce sospetta per Carlo (200 Hz, attesa sotto 155 Hz): rifaccio il turno
+[03:36:06] ▶ Voce — rifaccio turno_041_corpo_carlo.wav
+[03:36:18]    controllo voci: Carlo ~130 Hz, Arianna ~179 Hz, tutto in ordine
+[03:36:18] ✔ Voce — 50 turni, una voce per richiesta + frase finale
+[03:36:19] ▶ Montaggio audio
+[03:36:29] ✔ Montaggio audio — 4.8 minuti in tutto, voce 4.1 minuti, 143 parole al minuto
+[03:36:29] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:36:29] ▶ Consegna su Telegram
+[03:36:36] ✔ Consegna su Telegram — 5 file inviati
+[03:36:36] ▶ Registro e chiusura
+[03:36:36] Richieste al modello di testo: 9
+[03:36:36] memoria video non misurata (nvidia-smi assente)

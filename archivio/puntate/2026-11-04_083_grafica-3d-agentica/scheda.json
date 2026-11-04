@@ -1,0 +1,65 @@
+{
+  "nome_breve": "Grafica 3D Agentica",
+  "problema": "La progettazione grafica richiede la scrittura di codice complesso e competenze molto specializzate. Inoltre, le ricerche in questo campo crescono così in fretta da rendere difficile confrontare i metodi esistenti, complice l'uso di terminologie differenti.",
+  "idea": "I ricercatori propongono di strutturare la grafica attraverso agenti intelligenti guidati da modelli linguistici che scrivono codice e correggono da soli i risultati. Contestualmente, hanno realizzato un sistema automatico per analizzare la letteratura scientifica del settore.",
+  "come_funziona": [
+    "L'utente fornisce istruzioni in testo o immagini di riferimento per descrivere l'artefatto desiderato.",
+    "Gli agenti usano modelli linguistici e multimodali per generare ed eseguire il codice grafico necessario.",
+    "Gli agenti ispezionano visivamente i risultati intermedi per identificare e correggere eventuali errori.",
+    "Un sistema dedicato scandaglia la letteratura scientifica per leggere e annotare in modo automatico i nuovi articoli."
+  ],
+  "risultati": [
+    {
+      "fatto": "Numero totale di articoli scientifici raccolti e analizzati nel corpus di ricerca",
+      "numero": "300",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Una vera biblioteca scientifica digitale interamente catalogata per mappare tutti i progressi del settore."
+    }
+  ],
+  "limiti": [
+    "I modelli visivo-linguistici usati per controllare le immagini tendono a ignorare dettagli fisici o geometrici sottili.",
+    "La terminologia frammentata fra le varie applicazioni ostacola il confronto diretto tra i diversi studi scientifici.",
+    "Le richieste degli utenti umani restano spesso ambigue, incomplete o legate a giudizi soggettivi."
+  ],
+  "esempio_concreto": "Un disegnatore può chiedere al software di spostare la telecamera in Unreal Engine o modificare i materiali di un oggetto 3D descrivendo l'effetto a parole, mentre l'agente intelligente crea ed esegue lo script corretto.",
+  "perche_ti_riguarda": "In futuro chiunque potrà creare modelli 3D, animazioni o illustrazioni scientifiche complesse senza dover imparare linguaggi di programmazione, guidando il computer semplicemente a parole.",
+  "gancio": "Creare animazioni 3D e simulazioni fisiche ha sempre richiesto ore di programmazione ed esperti del settore. Oggi gli agenti intelligenti possono scrivere da soli il codice grafico e correggere i propri errori visivi al volo.",
+  "termini": [
+    {
+      "termine": "LLM",
+      "tipo": "sigla",
+      "espansione_inglese": "Large Language Model",
+      "significato": "modello linguistico di grande dimensione",
+      "spiegazione": "Sistema di intelligenza artificiale addestrato per comprendere e generare testo umano o codice di programmazione.",
+      "usa": "spiegazione",
+      "pronuncia": "elle elle emme"
+    },
+    {
+      "termine": "VLM",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language Model",
+      "significato": "modello visivo-linguistico",
+      "spiegazione": "Intelligenza artificiale in grado di analizzare contemporaneamente sia immagini che testo.",
+      "usa": "spiegazione",
+      "pronuncia": "vu elle emme"
+    },
+    {
+      "termine": "CAD",
+      "tipo": "sigla",
+      "espansione_inglese": "Computer-Aided Design",
+      "significato": "progettazione assistita da elaboratore",
+      "spiegazione": "Insieme di software utilizzati da tecnici e designer per creare modelli tridimensionali e disegni tecnici.",
+      "usa": "termine",
+      "pronuncia": "ci a di"
+    }
+  ],
+  "soggetto_immagine": "a 3D geometric shape on a grid panel surrounded by dynamic nodes",
+  "hashtag": [
+    "AI",
+    "Grafica3D",
+    "AgentiIntelligenti",
+    "ComputerGraphics",
+    "Automazione"
+  ]
+}

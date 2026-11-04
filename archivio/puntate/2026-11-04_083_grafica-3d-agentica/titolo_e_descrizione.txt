@@ -1,0 +1,15 @@
+AI Paper in Pillole #83 - Grafica 3D Agentica: quando l'AI crea grafica 3D scrivendo codice e correggendosi da sola
+
+Un disegnatore vuole spostare la telecamera in un software grafico o cambiare il materiale di un oggetto tridimensionale. Per riuscirci deve scrivere codice di programmazione complesso. Questa attività richiede competenze specializzate e molto tempo. Inoltre, la ricerca nel settore cresce rapidamente. La terminologia differente rende difficile confrontare i vari metodi.
+
+I scientifici propongono di guidare la grafica attraverso agenti intelligenti. L'utente descrive il lavoro desiderato con un testo o delle immagini di riferimento. Gli agenti usano modelli linguistici per generare ed eseguire il codice grafico. Successivamente ispezionano visivamente le immagini prodotte. In questo modo identificano gli errori e correggono il codice da soli. Un sistema dedicato legge e annota in modo automatico i nuovi studi.
+
+Nel lavoro sono stati raccolti e analizzati 300 articoli scientifici. La ricerca ha creato una vera biblioteca scientifica digitale interamente catalogata per mappare tutti i progressi del settore. Il metodo mostra ancora un limite. I modelli usati per controllare le immagini tendono a ignorare i dettagli fisici o geometrici più sottili.
+
+Il paper è di Hengyu Liu, Jihyeon Je, Ruiqi Wang e altri 11 autori, e conta 27 pagine con 19 figure.
+
+Link al paper: https://arxiv.org/abs/2611.01860
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Grafica3D #AgentiIntelligenti #ComputerGraphics #Automazione
