@@ -1,0 +1,95 @@
+{
+  "nome_breve": "Route Anything",
+  "problema": "Nessun singolo modello di intelligenza artificiale eccelle contemporaneamente in testo, immagini, video e robotica. Usare sempre il modello più potente per qualunque richiesta è enormemente costoso e spreca tempo ed energia.",
+  "idea": "Un sistema di smistamento intelligente che sceglie in tempo reale il modello o la procedura più adatta a ogni compito. In questo modo si ottiene il miglior risultato possibile riducendo al minimo i costi di calcolo.",
+  "come_funziona": [
+    "Riceve la richiesta dell'utente, che può essere un testo, un video o un'azione per un braccio robotico.",
+    "Valuta in anticipo quale tra centinaia di modelli specializzati ha le maggiori probabilità di successo.",
+    "Calcola il rapporto tra la qualità del risultato atteso e le risorse necessarie.",
+    "Invia il compito al candidato più conveniente, attivando modelli più costosi solo se necessario."
+  ],
+  "risultati": [
+    {
+      "fatto": "Incremento medio dell'efficienza complessiva rispetto all'uso del modello di riferimento",
+      "numero": "8.82x",
+      "prima": "modello di riferimento",
+      "scala": "",
+      "in_pratica": "quasi nove volte più efficiente rispetto all'uso di un unico modello fisso"
+    },
+    {
+      "fatto": "Aumento massimo di efficienza registrato nei compiti di scrittura di codice",
+      "numero": "25.5x",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "oltre venticinque volte più efficiente a parità di qualità del codice generato"
+    },
+    {
+      "fatto": "Riduzione del tempo impiegato dalle procedure robotiche per gestire ogni scena",
+      "numero": "24%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "quasi un quarto di tempo risparmiato per ogni azione del robot"
+    },
+    {
+      "fatto": "Tasso di successo globale ottenuto nei test di manipolazione robotica",
+      "numero": "71.55%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "porta a termine con successo più di sette compiti robotici su dieci"
+    }
+  ],
+  "limiti": [
+    "Gran parte delle variazioni di prestazione all'interno di un compito è rumore casuale non prevedibile da alcun router.",
+    "Nella generazione di immagini nessun meccanismo di smistamento testato ha superato in modo chiaro il miglior generatore singolo.",
+    "Una soglia di qualità calibrata sui test iniziali non garantisce automaticamente la stessa tenuta durante l'uso reale."
+  ],
+  "esempio_concreto": "Uno sviluppatore chiede una modifica a un software: il sistema prova prima a risolvere il problema con un modello rapido ed economico, e interpella un modello gigante e costoso solo se il controllo automatico del codice non passa.",
+  "perche_ti_riguarda": "I programmi e gli assistenti digitali che usi ogni giorno possono diventare molto più rapidi nelle risposte e costare meno, consumando meno energia nei server.",
+  "gancio": "Per risolvere un problema al computer non serve chiamare ogni volta il modello più pesante e costoso del mondo: spesso un piccolo programma specializzato fa lo stesso lavoro in un decimo di secondo.",
+  "termini": [
+    {
+      "termine": "Route Anything",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema studiato dai ricercatori per smistare automaticamente i compiti verso il modello più adatto.",
+      "usa": "termine",
+      "pronuncia": "Rùut Ènithing"
+    },
+    {
+      "termine": "RoboTwin",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una piattaforma di simulazione usata per testare le capacità di movimento e presa dei bracci robotici.",
+      "usa": "termine",
+      "pronuncia": "Ròbo-Tuìn"
+    },
+    {
+      "termine": "PatchWAM",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello robotico leggero, molto rapido quando l'ambiente attorno è pulito e senza ostacoli imprevisti.",
+      "usa": "termine",
+      "pronuncia": "Pàcc-Uàm"
+    },
+    {
+      "termine": "ME-Dex",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello per robot capace di gestire situazioni più complesse e variabili, ma più impegnativo da eseguire.",
+      "usa": "termine",
+      "pronuncia": "Èmme-È Dècs"
+    }
+  ],
+  "soggetto_immagine": "a central branching network connecting to several small processor and robotic arm icons",
+  "hashtag": [
+    "AI",
+    "SistemiIntelligenti",
+    "EfficienzaDigitale",
+    "Robotica",
+    "Automazione"
+  ]
+}

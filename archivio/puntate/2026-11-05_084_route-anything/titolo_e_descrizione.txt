@@ -1,0 +1,15 @@
+AI Paper in Pillole #84 - Route Anything: come scegliere l'AI più adatta ed economica per ogni compito
+
+Uno sviluppatore chiede una modifica a un software. Usare ogni volta il modello di intelligenza artificiale più potente del mondo costa troppo e spreca tempo ed energia. Nessun singolo sistema, inoltre, eccelle contemporaneamente in testo, immagini, video e comandi per bracci robotici.
+
+I ricercatori propongono Route Anything, un sistema di smistamento intelligente. Questo strumento riceve la richiesta dell'utente e analizza in anticipo centinaia di modelli specializzati. Poi calcola il rapporto tra la qualità del risultato atteso e le risorse necessarie. Il compito viene inviato al candidato più conveniente, interpellando i modelli giganti e costosi solo se i controlli iniziali non passano.
+
+Con questo approccio l'efficienza media cresce di 8,82 volte, risultando quasi nove volte più efficiente rispetto all'uso di un unico modello fisso. Nella scrittura di codice il miglioramento tocca 25,5 volte, risultando oltre venticinque volte più efficiente a parità di qualità del codice generato. Tuttavia, nella generazione di immagini nessun meccanismo di smistamento testato ha superato in modo chiaro il miglior generatore singolo.
+
+Il paper è di Pengfei Zhou, Yixing Ma, Hexin Wang, Weidong Tang, Zhenglin Wan, Wangbo Zhao e Yang You.
+
+Link al paper: https://arxiv.org/abs/2611.05275
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #SistemiIntelligenti #EfficienzaDigitale #Robotica #Automazione
