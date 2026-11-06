@@ -74,6 +74,7 @@ Phi-4-mini-instruct: Fi quattro mìni instràct
 Qwen-Image 20B: kùen imaj venti bi
 Qwen2.5-7B-Instruct: Kuèn due punto cinque sètte bi instràct
 Qwen2.5-Omni: Kuèn dùe punto cìnque òmni
+Qwen2.5-VL-3B: Kùen due punto cinque vì elle tre bì
 Qwen3: Kùen trè
 Qwen3-8B: Kùen tre òtto bi
 Qwen3-Omni: Cuèn tri òmni
@@ -102,6 +103,7 @@ Tau2: Tàu dùe
 The Trinity: Dhe Trìniti
 ToolRet: Tùl-ret
 Trajectory2Gym: Tragèttori tù Dgìm
+TurnWise: Tèrn Wàis
 Unitree G1: Iùnitri gi ùno
 VABench: Vi Ei Bènch
 VBench: Vì-bènch

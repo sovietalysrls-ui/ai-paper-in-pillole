@@ -1,0 +1,77 @@
+{
+  "nome_breve": "TurnWise",
+  "problema": "I modelli di intelligenza artificiale che analizzano i video in diretta spesso valutano l'insieme delle proprie azioni solo alla fine dell'intera decisione. Questo fa sì che una risposta inutile o ripetitiva venga premiata se la prima azione era andata bene, oppure che un intervento corretto venga penalizzato solo perché in precedenza ci sono stati degli errori.",
+  "idea": "TurnWise valuta le decisioni del modello momento per momento, isolando il valore di ciascun turno senza trascinarsi i premi passati. Inoltre, dà la stessa importanza sia alla scelta di parlare sia a quella di rimanere in silenzio ad aspettare.",
+  "come_funziona": [
+    "Il modello osserva il video in tempo reale e sceglie in ogni momento se generare testo oppure attendere in silenzio.",
+    "Per ogni singola decisione, il sistema completa i passaggi con azioni di silenzio per valutarne l'impatto isolato.",
+    "Viene calcolato un punteggio specifico per il singolo turno rimuovendo le ricompense accumulate in precedenza.",
+    "La perdita del modello viene mediata prima all'interno di ogni turno e poi tra i vari turni, bilanciando risposte e pause."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riduzione della percentuale di risposte ripetitive rispetto all'ottimizzazione basata solo sul credito precedente.",
+      "numero": "61.5%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riduce di oltre la metà le risposte inutili o ripetute durante l'analisi del video."
+    },
+    {
+      "fatto": "Percentuale di risposte ripetitive che ricevevano un punteggio positivo globale e che ora ricevono un punteggio negativo.",
+      "numero": "59.83%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi sei risposte ripetute su dieci vengono ora finalmente riconosciute come errori anziché essere premiate."
+    },
+    {
+      "fatto": "Percentuale di decisioni che invertono il segno del proprio giudizio rispetto alla valutazione dell'intera traiettoria.",
+      "numero": "21.20%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più di una decisione su cinque cambia completamente valutazione per evitare errori di giudizio del passato."
+    }
+  ],
+  "limiti": [
+    "Testato principalmente sui benchmark ProactiveVQA, OVO-Timing e StreamingBench con un unico modello di base."
+  ],
+  "esempio_concreto": "Un assistente virtuale osserva una diretta video mentre cucini: invece di continuare a ripetere 'taglia le cipolle' solo perché l'avvio della ricetta era andato bene, tace finché non nota che hai davvero finito il passaggio precedente.",
+  "perche_ti_riguarda": "Permetterà ai futuri assistenti vocali e visivi dei nostri telefoni di intervenire nei momenti davvero opportuni durante dirette video o chiamate, senza ripetere frasi inutili.",
+  "gancio": "Un assistente IA che vi guarda cucinare potrebbe continuare a ripetervi la prima istruzione giusta solo perché ha preso un buon voto all'inizio del video. TurnWise risolve questo problema insegnando al modello a valutare ogni singolo momento in modo indipendente.",
+  "termini": [
+    {
+      "termine": "TurnWise",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il nuovo sistema di apprendimento per rinforzo che valuta i video in streaming decisione per decisione.",
+      "usa": "termine",
+      "pronuncia": "Tèrn Wàis"
+    },
+    {
+      "termine": "GRPO",
+      "tipo": "sigla",
+      "espansione_inglese": "Group Relative Policy Optimization",
+      "significato": "ottimizzazione della politica relativa al gruppo",
+      "spiegazione": "Una tecnica di apprendimento per rinforzo che addestra l'IA confrontando tra loro varie opzioni generate in gruppo.",
+      "usa": "spiegazione",
+      "pronuncia": "gì èr pì ò"
+    },
+    {
+      "termine": "Qwen2.5-VL-3B",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale per testo e video usato come base negli esperimenti.",
+      "usa": "termine",
+      "pronuncia": "Kùen due punto cinque vì elle tre bì"
+    }
+  ],
+  "soggetto_immagine": "a video timeline icon with checkmarks and small pause symbols on distinct segments",
+  "hashtag": [
+    "AI",
+    "StreamingVideo",
+    "TurnWise",
+    "ReinforcementLearning",
+    "AssistentiVirtuali"
+  ]
+}
