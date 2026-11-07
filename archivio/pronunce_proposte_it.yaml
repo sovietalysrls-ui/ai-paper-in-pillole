@@ -44,6 +44,7 @@ HunyuanVideo-13B: Huniuàn Vìdeo Tredìci Bi
 IDM: i di emme
 JEPA: gèpa
 JavisBench: giàvis bènch
+Jetson Thor: Gèt-son Tòr
 Jeva: Gèva
 KDFlow: Kéi di flòu
 KV-cache: Cài-Vi Càsh
@@ -63,6 +64,8 @@ MJev-Spatial: Emme-Gèi-Èv Spèiscial
 MLDR: èmme èlle di èrre
 MemFlow: Mèm Flòu
 MiniMax-H3: Mìnimacs àcca tre
+MolmoSpaces: Mòlmo Spèisis
+NAVSIM: Nàv-sim
 NVIDIA H100: En-vìdia Àcca-Cènto
 O*NET: O èt
 OmniCompass: Òmni Còmpas
@@ -107,6 +110,7 @@ TurnWise: Tèrn Wàis
 Unitree G1: Iùnitri gi ùno
 VABench: Vi Ei Bènch
 VBench: Vì-bènch
+VFlash: Vi Flèsh
 VGGSound: vi gi gi sàund
 ViStory: Vi-stòri
 Video-LLaVA: Vìdeo Liàva

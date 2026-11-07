@@ -1,0 +1,15 @@
+AI Paper in Pillole #86 - VFlash: come i robot calcolano i movimenti in un colpo solo
+
+Un braccio meccanico in una cucina deve afferrare una tazza e chiudere uno sportello. I robot calcolano questi movimenti nello spazio visivo un singolo punto per volta, come se scrivessero una parola lettera per lettera. Questo processo lento crea ritardi inaccettabili quando serve una reazione rapida per evitare ostacoli.
+
+Il sistema VFlash genera l'intera traiettoria in un unico istante invece di costruirla coordinata per coordinata. Un modello secondario molto leggero produce tutte le posizioni della figura in un solo passaggio rapido. Il percorso viene approvato subito se rispetta la corretta forma geometrica, senza costosi controlli punto per punto.
+
+Nei compiti complessi, la percentuale di successo raggiunge il 70,2%. I robot riescono a completare con successo le loro azioni molto più spesso di prima. Inoltre, il tempo complessivo per calcolare le traiettorie si riduce dell'80%. Il tempo necessario per decidere i movimenti cala di quasi quattro quinti, permettendo azioni immediate. Tuttavia, quando serve una sovrapposizione geometrica millimetrica e quasi perfetta, il metodo tradizionale resta superiore.
+
+Il paper è di Yu-Cheng Chou, Shihao Wang, Jin Huang e altri 16 autori.
+
+Link al paper: https://arxiv.org/abs/2611.08449
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #GuidaAutonoma #VisioneArtificiale #VFlash

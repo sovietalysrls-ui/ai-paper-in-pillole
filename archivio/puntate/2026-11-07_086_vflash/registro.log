@@ -1,0 +1,121 @@
+[03:16:22] ===== Avvio 2026-11-07 03:16 =====
+[03:16:22] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:23]    liste trovate: 2026-11-06 (32 paper), 2026-11-05 (39 paper), 2026-11-04 (50 paper), 2026-11-03 (45 paper), 2026-11-02 (38 paper)
+[03:16:23]    provo 2611.08449 (93 voti, lista del 2026-11-06): VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding
+[03:16:23] ✔ Scelta e lettura del paper — 2611.08449 · 93 voti · arxiv-html · 3352 parole utili
+[03:16:23] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:23] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Method + Experiment + Con
+[03:16:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:16:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:04] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:17:05]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:25]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:45] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:17:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:21]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:46] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:18:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:30] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[03:19:51] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:15] ✔ Scheda dei fatti — VFlash · 4 risultati · 4 termini
+[03:20:15] ▶ Dialogo — puntata #86
+[03:20:29] ✔ Dialogo — 28 battute, 528 parole
+[03:20:30] ▶ Controlli e correzioni
+[03:20:30]    giro 1: nessun problema (528 parole, massimo 736)
+[03:20:30] ✔ Controlli e correzioni — nessun problema residuo
+[03:20:30] ▶ Titolo, descrizione, articolo — titolo
+[03:20:38] ▶ Titolo, descrizione, articolo — descrizione
+[03:21:16] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:22:25] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #86 - VFlash: come i robot calcolano i m» · articolo 839 parole
+[03:22:25] ▶ Copertina
+[03:22:26] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:22:26]    limite al minuto raggiunto, aspetto 30 secondi
+[03:22:56] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:23:04] ✔ Copertina — disegnata da Gemini
+[03:23:04] ▶ Voce
+[03:23:04] ▶ Voce — turno 1 di 28 (Arianna)
+[03:23:15]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:23:19] ▶ Voce — turno 2 di 28 (Carlo)
+[03:23:31] ▶ Voce — turno 3 di 28 (Arianna)
+[03:23:44] ▶ Voce — turno 4 di 28 (Carlo)
+[03:23:57] ▶ Voce — turno 5 di 28 (Arianna)
+[03:24:12] ▶ Voce — turno 6 di 28 (Carlo)
+[03:24:33] ▶ Voce — turno 7 di 28 (Arianna)
+[03:24:48] ▶ Voce — turno 8 di 28 (Carlo)
+[03:25:00] ▶ Voce — turno 9 di 28 (Arianna)
+[03:25:14] ▶ Voce — turno 10 di 28 (Carlo)
+[03:25:25] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:25:35]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:27:35] ▶ Voce — turno 11 di 28 (Arianna)
+[03:27:47] ▶ Voce — turno 12 di 28 (Carlo)
+[03:27:59] ▶ Voce — turno 13 di 28 (Arianna)
+[03:28:54] ▶ Voce — turno 14 di 28 (Carlo)
+[03:29:20] ▶ Voce — turno 15 di 28 (Arianna)
+[03:29:33] ▶ Voce — turno 16 di 28 (Carlo)
+[03:29:45] ▶ Voce — turno 17 di 28 (Arianna)
+[03:29:58] ▶ Voce — turno 18 di 28 (Carlo)
+[03:30:10] ▶ Voce — turno 19 di 28 (Arianna)
+[03:30:23] ▶ Voce — turno 20 di 28 (Carlo)
+[03:30:35] ▶ Voce — turno 21 di 28 (Arianna)
+[03:30:48] ▶ Voce — turno 22 di 28 (Carlo)
+[03:31:00] ▶ Voce — turno 23 di 28 (Arianna)
+[03:31:10] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:31:20]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:31:25] ▶ Voce — turno 24 di 28 (Carlo)
+[03:31:38] ▶ Voce — turno 25 di 28 (Arianna)
+[03:31:52] ▶ Voce — turno 26 di 28 (Carlo)
+[03:32:05] ▶ Voce — turno 27 di 28 (Arianna)
+[03:32:18] ▶ Voce — turno 28 di 28 (Carlo)
+[03:32:34] ⚠ voce sospetta per Carlo (173 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:32:34] ▶ Voce — rifaccio turno_006_corpo_carlo.wav
+[03:32:48] ⚠ voce sospetta per Carlo (200 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:32:48] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:32:59] ⚠ voce sospetta per Carlo (179 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:32:59] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:33:11] ⚠ voce sospetta per Carlo (225 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:33:11] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:33:23] ⚠ voce sospetta per Carlo (210 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:33:23] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:33:35] ✖ Voce — ERRORE: turno_028_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (174 Hz). Puntata fermata per non pubblicare voci scambiate.
+Traceback (most recent call last):
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 536, in main
+    audio_e_sito(lingua[cod], cfg, motore_voce, esiti[cod], paper, out, lav / cod,
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 237, in audio_e_sito
+    g, c = voce.genera(motore_voce, battute, L, lav / "voce", per_blocco, avanz, p_voce,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 133, in genera
+    controlla_voci(motore, chi_file, toni, lingua, avanz, passo, tentativi_voci)
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 186, in controlla_voci
+    raise ErroreVoci(f"{p.name}: la voce di {lingua['conduttori'][chi]} risulta sbagliata anche dopo "
+kit.voce.ErroreVoci: turno_028_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (174 Hz). Puntata fermata per non pubblicare voci scambiate.
+
+[03:35:36] ===== Avvio 2026-11-07 03:35 =====
+[03:35:36] ↪ Scelta e lettura del paper — 2611.08449 (ripreso)
+[03:35:36] ↪ Scheda dei fatti — già fatto
+[03:35:36] ↪ Dialogo — già fatto
+[03:35:36] ↪ Controlli e correzioni — già fatto
+[03:35:36] ↪ Titolo, descrizione, articolo — già fatto
+[03:35:36] ↪ Copertina — già fatto
+[03:35:36] ▶ Voce
+[03:35:39] ⚠ voce sospetta per Carlo (174 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:35:39] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:35:50]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:35:51] ⚠ voce sospetta per Carlo (204 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:35:51] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:36:03] ⚠ voce sospetta per Carlo (217 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:36:03] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:36:16] ⚠ voce sospetta per Carlo (179 Hz, attesa sotto 153 Hz): rifaccio il turno
+[03:36:16] ▶ Voce — rifaccio turno_028_corpo_carlo.wav
+[03:36:26] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:36:36]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:36:52]    controllo voci: Carlo ~133 Hz, Arianna ~173 Hz, tutto in ordine
+[03:36:52] ✔ Voce — 28 turni, una voce per richiesta + frase finale
+[03:36:53] ▶ Montaggio audio
+[03:37:01] ✔ Montaggio audio — 4.1 minuti in tutto, voce 3.4 minuti, 153 parole al minuto
+[03:37:01] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:37:01] ▶ Consegna su Telegram
+[03:37:07] ✔ Consegna su Telegram — 5 file inviati
+[03:37:07] ▶ Registro e chiusura
+[03:37:07] Richieste al modello di testo: 0
+[03:37:07] memoria video non misurata (nvidia-smi assente)
