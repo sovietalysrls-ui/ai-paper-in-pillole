@@ -1,0 +1,93 @@
+Carlo: Durante una riunione importante ti sfugge un dato cruciale.
+
+Arianna: Una cifra invisibile agli altri compare sulle lenti dei tuoi occhiali, un attimo prima di ammettere la dimenticanza.
+
+Carlo: Risolvi il momento difficile senza consultare appunti e nessuno intorno a te si accorge di nulla.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 87. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di un'intelligenza artificiale che vive con noi per aiutarci a pensare e ricordare.
+
+Arianna: Di solito siamo abituati a modelli chiusi dentro una finestra del computer o un'applicazione dello smartphone.
+
+Carlo: Sistemi esterni e isolati dal nostro mondo. Non conoscono la nostra vita quotidiana e non sanno quando stiamo esitando.
+
+Arianna: Dobbiamo fermarci, aprire una chat e spiegare ogni dettaglio da zero con un messaggio di testo.
+
+Carlo: Non sono presenti nel momento esatto in cui serve un aiuto per riflettere.
+
+Arianna: Questo paper propone di superare quella distanza.
+
+Carlo: Si cerca di costruire la famosa AGI?
+
+Arianna: La sigla AGI indica l'intelligenza artificiale generale, cioè macchine autonome create per eguagliare l'intelletto umano.
+
+Carlo: Qui invece i ricercatori cercano una strada diversa.
+
+Arianna: Puntano a potenziare le capacità umane grazie all'aiuto delle macchine. Il progetto si chiama Simbionte cognitivo.
+
+Carlo: Come quegli organismi in natura che vivono uniti e si aiutano a vicenda ogni giorno?
+
+Arianna: Funziona con quella logica. È un compagno digitale che ci accompagna per anni attraverso sensori indossabili e dati personali.
+
+Carlo: E come fa a capire cosa stiamo vivendo in ogni istante della giornata?
+
+Arianna: Registra l'ambiente circostante e le nostre azioni in tempo reale. Poi unisce questi comportamenti alle preferenze che comunichiamo noi.
+
+Carlo: Diventa una specie di taccuino continuo che osserva tutto quello che facciamo.
+
+Arianna: Nei momenti di pausa consolida i dati grezzi raccolti durante il giorno. In questo modo forma una memoria personale duratura.
+
+Carlo: Ma se comincia a darmi consigli in continuazione, finisce per distrarmi dal mio lavoro.
+
+Arianna: Gli autori hanno previsto una regola chiara. Il sistema interviene solo se l'utilità del suggerimento supera il fastidio dell'interruzione.
+
+Carlo: Come un collega discreto seduto vicino a me, che parla solo se la riunione prende una brutta piega.
+
+Arianna: Un compagno silenzioso. I permessi per accedere ai dati sensibili aumentano solo con il progressivo accumulo di fiducia.
+
+Carlo: Come possiamo interagire con il sistema senza farlo notare alle persone vicine?
+
+Arianna: Con una tecnologia che registra i piccolissimi segnali elettrici generati dai muscoli.
+
+Carlo: E richiede molto tempo per imparare i nostri comandi invisibili?
+
+Arianna: Bastano pochi minuti di utilizzo personale per adattare lo strumento al corpo dell'individuo.
+
+Carlo: In pratica, con una calibrazione rapidissima possiamo inviare comandi con un movimento impercettibile delle dita.
+
+Arianna: Il paper analizza anche i pericoli. Interrogando un testimone con un modello linguistico, i ricordi errati risultano più di 3 volte superiori.
+
+Carlo: Rispetto a un interrogatorio normale, i ricordi sbagliati sono triplicati.
+
+Arianna: La macchina può alterare la nostra memoria senza che ce ne accorgiamo.
+
+Carlo: Finiremmo per credere fermamente a dettagli del tutto inventati.
+
+Arianna: Trovate i numeri precisi nell'articolo sul nostro sito e nel paper, con il link nella descrizione.
+
+Carlo: A livello pratico, vedo un ostacolo enorme nella gestione continua di tutti questi dati personali.
+
+Arianna: Registrare flussi video e audio per una vita intera richiederebbe petabyte di dati, un volume impossibile da conservare.
+
+Carlo: E c'è anche il rischio che il cervello si disabitui a fare fatica.
+
+Arianna: Gli autori mettono in guardia contro l'atrofia intellettuale e la perdita del pensiero critico se deleghiamo troppo.
+
+Carlo: Senza contare la privacy di chi ci circonda, che non ha mai dato il consenso per essere registrato.
+
+Arianna: I sensori sempre attivi pongono gravi problemi etici e legali verso chiunque si trovi vicino a noi.
+
+Carlo: Eppure questo approccio ci riguarda tutti molto da vicino.
+
+Arianna: Invece di interrogare chatbot distaccati, potremmo avere al nostro fianco un compagno che colma i nostri vuoti di memoria.
+
+Carlo: Cambiando però per sempre il modo in cui impariamo e prendiamo le nostre decisioni quotidiane.
+
+Arianna: Se vi è piaciuta la puntata, lasciate un like e le cinque stelle sulla vostra applicazione preferita.
+
+Carlo: Seguite il podcast per non perdere i prossimi episodi. Un saluto caloroso a tutti voi!
+
+Arianna: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.

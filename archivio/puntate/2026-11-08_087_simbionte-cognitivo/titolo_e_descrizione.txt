@@ -1,0 +1,15 @@
+AI Paper in Pillole #87 - Simbionte cognitivo: come l'AI può aiutarci a ricordare e pensare senza sostituirci
+
+Durante una presentazione di lavoro ti sfugge un dato cruciale. Una cifra invisibile agli altri compare sulle lenti dei tuoi occhiali prima che tu possa esitare. Oggi l'intelligenza artificiale lavora come un sistema esterno e isolato. La tecnologia non conosce il nostro vissuto quotidiano. Soprattutto, non è presente nel momento esatto in cui ci serve un supporto per pensare.
+
+Il paper propone di creare un compagno digitale che vive a stretto contatto con noi nel tempo. Il sistema registra la realtà tramite sensori indossabili. Durante le pause della giornata elabora le informazioni e forma una memoria a lungo termine. Il dispositivo impara le preferenze dell'individuo. Invia suggerimenti discreti solo quando l'utilità del consiglio supera il fastidio dell'interruzione.
+
+Gli esperimenti mostrano che bastano 20 minuti di registrazione per adattare lo strumento al corpo dell'individuo. Allo stesso tempo, 6 persone su 10 temono che l'uso di questi sistemi diventi quasi obbligatorio per non restare indietro. Resta anche un limite importante: un'assistenza cognitiva continua rischia di creare dipendenza e ridurre le nostre capacità di pensiero critico.
+
+Il paper è di Hao Fei, e conta 59 pagine con 21 figure.
+
+Link al paper: https://arxiv.org/abs/2611.05376
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #SimbiosiCognitiva #IntelligenzaAumentata #DispositiviIndossabili #MemoriaPersonale

@@ -1,0 +1,80 @@
+{
+  "nome_breve": "Simbionte cognitivo",
+  "problema": "Oggi le intelligenze artificiali lavorano come sistemi esterni e isolati, mentre le persone continuano a dimenticare nozioni ed esitare nelle decisioni quotidiane. La tecnologia attuale non conosce il nostro vissuto personale e non è presente nel momento esatto in cui serve un aiuto per pensare.",
+  "idea": "Gli autori propongono di creare un compagno digitale che vive a stretto contatto con noi e ci accompagna nel corso degli anni. Il sistema percepisce ciò che viviamo, modella la nostra memoria e interviene in modo discreto per potenziare le capacità della mente senza sostituirsi all'individuo.",
+  "come_funziona": [
+    "Registra l'ambiente circostante e le azioni dell'utente in tempo reale tramite sensori indossabili e dati digitali.",
+    "Costruisce un modello personale integrando i comportamenti osservati e le preferenze comunicate direttamente dalla persona.",
+    "Consolida offline i dati grezzi raccolti durante la giornata nei momenti di pausa per formare una memoria a lungo termine.",
+    "Interviene nei momenti opportuni tramite canali poco invasivi solo se l'utilità del suggerimento supera il fastidio dell'interruzione.",
+    "Estende i permessi per accedere ai dati sensibili e svolgere compiti operativi solo con il progressivo accumulo di fiducia."
+  ],
+  "risultati": [
+    {
+      "fatto": "Aumento dei falsi ricordi indotti rispetto alla situazione normale quando un testimone viene interrogato tramite un modello linguistico",
+      "numero": "more than three times",
+      "prima": "controllo",
+      "scala": "",
+      "in_pratica": "I ricordi errati sono triplicati rispetto a un interrogatorio tradizionale."
+    },
+    {
+      "fatto": "Tempo di registrazione dei dati personali dell'utente per calibrare e ottimizzare il modello di controllo del bracciale muscolare",
+      "numero": "twenty minutes",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Bastano pochi minuti di utilizzo personale per adattare lo strumento al corpo dell'individuo."
+    },
+    {
+      "fatto": "Frazione di cittadini che si aspetta pressioni sociali ad adottare ausili cognitivi se questi dovessero diffondersi",
+      "numero": "six in ten",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più della metà delle persone teme che l'adozione di questi sistemi diventi quasi obbligatoria per non restare indietro."
+    }
+  ],
+  "limiti": [
+    "L'archiviazione continua di flussi video e audio di una vita intera richiederebbe petabyte di spazio, un volume ingestibile da conservare integralmente.",
+    "L'assistenza cognitiva costante rischia di creare dipendenza e provocare l'atrofia delle capacità intellettuali e del pensiero critico.",
+    "I sensori sempre attivi pongono gravi problemi legali ed etici di tutela della privacy per chiunque si trovi vicino all'utente senza aver dato il consenso."
+  ],
+  "esempio_concreto": "Durante una presentazione di lavoro, una ricercatrice riceve un dato numerico passato direttamente sulla lente dei suoi occhiali smart, riuscendo a rispondere a una domanda difficile senza doversi fermare a consultare appunti.",
+  "perche_ti_riguarda": "Invece di interagire con chatbot distaccati, potresti avere al tuo fianco un dispositivo personale che compensa i tuoi vuoti di memoria in tempo reale, cambiando però il modo in cui impari e ricordi.",
+  "gancio": "Durante una riunione importante ti sfugge proprio quel dato cruciale, ma una cifra invisibile agli altri compare sulle lenti dei tuoi occhiali un attimo prima che tu debba ammettere di non ricordarla.",
+  "termini": [
+    {
+      "termine": "AHI",
+      "tipo": "sigla",
+      "espansione_inglese": "AI-augmented human intelligence",
+      "significato": "intelligenza umana aumentata dall'intelligenza artificiale",
+      "spiegazione": "L'approccio tecnologico che punta a rendere le persone più capaci e intelligenti grazie all'aiuto delle macchine, invece di creare software che lavorano da soli.",
+      "usa": "spiegazione",
+      "pronuncia": "a acca i"
+    },
+    {
+      "termine": "AGI",
+      "tipo": "sigla",
+      "espansione_inglese": "Artificial General Intelligence",
+      "significato": "intelligenza artificiale generale",
+      "spiegazione": "L'obiettivo ipotetico di realizzare macchine autonome capaci di eguagliare o superare l'intelletto umano in qualsiasi compito.",
+      "usa": "termine",
+      "pronuncia": "a gi i"
+    },
+    {
+      "termine": "EMG",
+      "tipo": "sigla",
+      "espansione_inglese": "Electromyography",
+      "significato": "elettromiografia",
+      "spiegazione": "La tecnologia che registra i piccolissimi segnali elettrici generati dai muscoli, consentendo di impartire comandi invisibili con impercettibili gesti della mano.",
+      "usa": "spiegazione",
+      "pronuncia": "e emme gi"
+    }
+  ],
+  "soggetto_immagine": "a minimalist pair of smart glasses connected by a thin line to a brain icon",
+  "hashtag": [
+    "AI",
+    "SimbiosiCognitiva",
+    "IntelligenzaAumentata",
+    "DispositiviIndossabili",
+    "MemoriaPersonale"
+  ]
+}
