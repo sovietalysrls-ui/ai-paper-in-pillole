@@ -1,0 +1,88 @@
+{
+  "nome_breve": "SLA",
+  "problema": "I robot guidati dall'intelligenza artificiale faticano a muoversi con precisione perché imparano a capire il mondo da immagini piatte a due dimensioni. La nozione di profondità e spazio tridimensionale viene spesso insegnata solo per compiti specifici, senza diventare una vera abilità generale del robot.",
+  "idea": "Insegnare la percezione dello spazio 3D già durante l'addestramento generale del robot, affiancandogli un modello esperto di geometria tridimensionale. Quando il robot ha imparato a orientarsi, questo aiuto esterno viene rimosso, lasciando il sistema capace di muoversi nello spazio reale senza appesantire i calcoli.",
+  "come_funziona": [
+    "Si raccolgono e uniformano le informazioni di movimento da diversi archivi di robotica, standardizzando posizioni e rotazioni nello spazio.",
+    "Un modello esperto di visione tridimensionale guida i livelli interni della rete neurale del robot a comprendere le coordinate 3D.",
+    "Un sistema di porte adattive seleziona in automatico da quali strati della rete prendere le informazioni visive più utili.",
+    "Durante l'apprendimento vengono nascosti a caso alcuni dati sullo stato del robot, costringendolo a guardare attentamente l'ambiente invece di affidarsi a scorciatoie.",
+    "Al termine dell'addestramento tutti i moduli ausiliari vengono scartati per lasciare il modello snello ed efficiente durante l'uso pratico."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo nelle prove di manipolazione con robot fisici nel mondo reale attraverso otto diverse condizioni operative",
+      "numero": "83.8%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più di otto volte su dieci il robot riesce ad afferrare e spostare gli oggetti anche in condizioni reali imprevedibili."
+    },
+    {
+      "fatto": "Tasso di successo complessivo registrato nelle prove del benchmark LIBERO-Plus in presenza di perturbazioni e disturbi",
+      "numero": "87.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi nove volte su dieci l'azione va a buon fine anche se avvengono interferenze durante il compito."
+    },
+    {
+      "fatto": "Tasso di successo medio registrato nel benchmark RoboCasa-Panda affrontando compiti dopo appena cinquanta dimostrazioni",
+      "numero": "68.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Oltre due volte su tre completa con successo il lavoro richiesto avendo a disposizione pochissimi esempi pratici da cui imparare."
+    }
+  ],
+  "limiti": [
+    "Nell'impostazione ordinata e senza variazioni Clean2Clean del benchmark RoboTwin 2.0, le prestazioni sono risultate inferiori al modello ME-Dex-1.0.",
+    "Sul robot ARX X5 all'interno delle prove di RoboDojo-Real ottiene punteggi inferiori rispetto al modello concorrente InternW0-Δ."
+  ],
+  "esempio_concreto": "Mentre un braccio robotico sta per prendere una mela appoggiata sul tavolo, una persona la sposta volontariamente o muove il piano di lavoro: il robot adatta istantaneamente il movimento nello spazio e riesce comunque ad afferrarla al volo.",
+  "perche_ti_riguarda": "Permetterà ai robot di uscire dalle gabbie industriali e svolgere compiti utili in case e ospedali, interagendo con noi senza bloccarsi al minimo imprevisto.",
+  "gancio": "Provate a spostare una mela mentre qualcuno cerca di prenderla: per un essere umano è un gioco da ragazzi correggere la mira, ma per un robot classico significa quasi sempre fallire la presa.",
+  "termini": [
+    {
+      "termine": "SLA",
+      "tipo": "sigla",
+      "espansione_inglese": "Spatial-Language-Action",
+      "significato": "spazio, linguaggio e azione",
+      "spiegazione": "Il modello di intelligenza artificiale presentato, che unisce comprensione dello spazio 3D, comandi a parole e movimenti fisici del robot.",
+      "usa": "termine",
+      "pronuncia": "esse elle a"
+    },
+    {
+      "termine": "VLA",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language-Action",
+      "significato": "visione, linguaggio e azione",
+      "spiegazione": "La categoria di intelligenze artificiali che convertono immagini della telecamera e istruzioni di testo in comandi motori per i robot.",
+      "usa": "spiegazione",
+      "pronuncia": "vi elle a"
+    },
+    {
+      "termine": "OmniVGGT",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello di visione artificiale usato durante l'addestramento come maestro per insegnare la geometria tridimensionale.",
+      "usa": "spiegazione",
+      "pronuncia": "Òmni Vi Ggi Ggi Ti"
+    },
+    {
+      "termine": "π0.5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello per robot di partenza su cui i ricercatori hanno costruito il nuovo sistema con capacità spaziali.",
+      "usa": "termine",
+      "pronuncia": "pi zèro punto cìnque"
+    }
+  ],
+  "soggetto_immagine": "a robotic gripper reaching for a floating geometric cube in three dimensions",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "Visione3D",
+    "Automazione",
+    "IntelligenzaArtificiale"
+  ]
+}

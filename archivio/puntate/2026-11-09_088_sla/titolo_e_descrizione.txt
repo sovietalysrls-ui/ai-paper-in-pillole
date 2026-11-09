@@ -1,0 +1,15 @@
+AI Paper in Pillole #88 - SLA: come i robot imparano a vedere in 3D per non sbagliare la presa
+
+Un braccio robotico cerca di prendere una mela sul tavolo, ma qualcuno sposta il frutto all'improvviso. Per una persona correggere la traiettoria è istintivo, mentre per una macchina significa quasi sempre sbagliare la presa. I robot faticano a muoversi con precisione perché interpretano l'ambiente da immagini piatte a due dimensioni. La percezione della profondità viene spesso insegnata solo per singoli compiti, senza diventare una vera abilità generale.
+
+I ricercatori hanno creato SLA, un sistema che unisce comprensione dello spazio, comandi a parole e movimenti fisici. Il metodo insegna la geometria tridimensionale fin dall'inizio, affiancando al robot un modello esperto di visione come maestro. Questa guida aiuta la rete neurale a comprendere le coordinate reali. Durante l'addestramento, alcuni dati interni vengono nascosti per costringere il robot a osservare bene l'ambiente. Al termine, il maestro viene rimosso per lasciare il sistema leggero ed efficiente.
+
+Nelle prove con robot fisici nel mondo reale, il modello ha ottenuto l'83,8 per cento di successo. Più di otto volte su dieci riesce ad afferrare e spostare gli oggetti anche in condizioni imprevedibili. Con disturbi e interferenze durante l'azione ha toccato l'87,4 per cento, portando a termine il compito quasi nove volte su dieci. Tuttavia, in ambienti del tutto ordinati e privi di variazioni, le sue prestazioni sono risultate inferiori a quelle di altri modelli concorrenti.
+
+Il paper è di Fuhao Li, Wenxuan Song, Qizhou Huang e altri 7 autori.
+
+Link al paper: https://arxiv.org/abs/2611.08373
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #Visione3D #Automazione #IntelligenzaArtificiale
