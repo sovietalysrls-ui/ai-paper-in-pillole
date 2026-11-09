@@ -87,6 +87,8 @@ piede:
   pagine_figure: ", e conta {p} pagine con {f} figure"
   solo_pagine: ", e conta {p} pagine"
   link: "Link al paper: {link}"
+  # Frase fissa nella descrizione della puntata, subito dopo il link al paper.
+  sito: "Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it"
   firma: "AI Paper in Pillole: un paper al giorno, in pillole, tra amici."
   firma_locale: "Voci e testi generati in locale con modelli open source."
   firma_cloud: "Voci e testi generati con l'intelligenza artificiale di Google Gemini."

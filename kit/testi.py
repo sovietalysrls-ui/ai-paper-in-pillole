@@ -292,7 +292,11 @@ def descrizione(llm, lingua, sk, paper, meta, link, cloud=False, avanz=None):
     if frase:
         righe += [frase.strip() + ".", ""]
     firma = L["firma"] + " " + L.get("firma_cloud" if cloud else "firma_locale", "")
-    righe += [L["link"].format(link=link), "", firma.strip(), "", _hashtag(sk.get("hashtag", []))]
+    righe += [L["link"].format(link=link), ""]
+    # Frase fissa con il sito, subito dopo il link al paper (se c'è in lingua.yaml).
+    if L.get("sito"):
+        righe += [L["sito"].strip(), ""]
+    righe += [firma.strip(), "", _hashtag(sk.get("hashtag", []))]
     return "\n".join(righe).strip()
 
 
