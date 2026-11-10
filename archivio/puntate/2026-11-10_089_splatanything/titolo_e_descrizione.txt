@@ -1,0 +1,17 @@
+AI Paper in Pillole #89 - SplatAnything: come trasformare semplici foto in modelli 3D senza errori di scala
+
+Scatti tre fotografie con lo smartphone a un monumento in una piazza per creare un modello tridimensionale. I metodi attuali faticano quando la scena contiene sia oggetti vicini sia grandi spazi. La distanza tra i punti che compongono l'ambiente varia enormemente. Questa variazione crea ambiguità durante l'apprendimento del modello. Il risultato finale presenta ricostruzioni imprecise ed errori di proporzione.
+
+Gli autori del paper propongono il sistema SplatAnything. Il programma riceve una o più immagini della scena. Un modello geometrico stima la profondità e la posizione della fotocamera. SplatAnything calcola poi la distanza mediana tra i centri dei punti tridimensionali. Questa misura funziona come un unico righello digitale universale per stabilire la scala corretta. Infine, il sistema genera la scena tridimensionale completa ed esplorabile da nuove angolazioni.
+
+I risultati mostrano un netto miglioramento rispetto al passato. Con la tecnica precedente, la discrepanza nelle distanze tra i punti era 4,5 volte superiore rispetto a una misura uniforme. Il modello presenta tuttavia alcuni limiti. La qualità finale può degradarsi quando le fotografie di partenza sono scarse o troppo complesse. Inoltre, il sistema ricostruisce solo le parti visibili nelle foto originali.
+
+Il paper è di Hao Yu, Zhenwei Wang, Yongzhen Hu e altri 7 autori.
+
+Link al paper: https://arxiv.org/abs/2611.08264
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #SplatAnything #GaussianSplatting #Ricostruzione3D #ComputerVision
