@@ -1,0 +1,17 @@
+AI Paper in Pillole #90 - LingBot-Touch: come insegnare alle dita dei robot a sentire ciò che toccano
+
+Estrarre una minuscola scheda di memoria da un computer o togliere il tappo a una penna senza schiacciarla sono gesti banali per le dita umane. Per una mano robotica sono invece azioni quasi impossibili. I sensori tattili attuali sfruttano tecnologie fisiche diverse e non comunicano tra loro. Questo impedisce a una macchina di riutilizzare l'esperienza accumulata, costringendo a ripartire da zero per ogni nuovo strumento.
+
+I ricercatori hanno quindi creato LingBot-Touch, un sistema che unifica questi segnali dentro una mappa geometrica comune sul polpastrello. Il modello impara da migliaia di ore di manipolazioni registrate con guanti sensoriali e robot telecomandati. Durante la fase di studio, gli autori nascondono gran parte dei dati per costringere il programma a ricostruire l'intera sensazione. Si ottengono così informazioni tattili universali, subito utilizzabili su corpi meccanici differenti.
+
+Nei test, il modello collega la sensazione tattile al video corrispondente nel 72,6 per cento dei casi, indovinando la corrispondenza corretta in quasi tre situazioni su quattro. Inoltre, nelle prove di manipolazione simulata raggiunge il 69 per cento di successo, portando a termine l'azione in più di due tentativi su tre. Esiste però un limite. In una piccola parte dei compiti eseguiti su robot reali, il sistema ha ottenuto risultati peggiori rispetto all'uso del segnale tattile grezzo.
+
+Il paper è di Bing Han, Yichuan Peng, Haoyu Dong e altri 16 autori.
+
+Link al paper: https://arxiv.org/abs/2611.12806
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #TattoRobotico #ManipolazioneRobot #RoboticaUmanoide

@@ -1,0 +1,81 @@
+{
+  "nome_breve": "LingBot-Touch",
+  "problema": "I sensori che danno il senso del tatto ai robot sono basati su tecnologie fisiche molto differenti e non comunicano tra loro. Questo impedisce a un robot di sfruttare l'esperienza tattile accumulata con sensori diversi, costringendo a ripartire da zero per ogni nuovo dispositivo.",
+  "idea": "Un modello fondamentale che unifica i segnali di sensori tattili diversi all'interno di una mappa spaziale comune per le dita del robot. In questo modo i dati tattili diventano universali e possono essere integrati facilmente in molti cervelli robotici differenti.",
+  "come_funziona": [
+    "Colloca i singoli punti di contatto dei diversi sensori all'interno di uno schema geometrico standard a cinque dimensioni sul polpastrello.",
+    "Nasconde fino all'80 percento dei dati durante l'addestramento, spingendo il sistema a ricostruire internamente la sensazione complessiva.",
+    "Impara da un archivio di quasi cinquemila ore di manipolazioni registrate tramite guanti tattili e robot telecomandati.",
+    "Estrae pacchetti di dati tattili universali pronti all'uso, senza bisogno di ricalibrare il modello principale per i nuovi compiti."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riconoscimento dell'abbinamento corretto tra la sensazione tattile registrata da una mano robotica e il relativo video",
+      "numero": "72.6%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Indovina la corrispondenza corretta tra ciò che il robot tocca e ciò che si vede in quasi tre casi su quattro."
+    },
+    {
+      "fatto": "Tasso di successo nelle prove di abilità e manipolazione svolte in simulazione su dodici compiti diversi",
+      "numero": "69%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riesce a portare a termine con successo l'azione assegnata in più di due tentativi su tre."
+    }
+  ],
+  "limiti": [
+    "In 9 compiti su 104 eseguiti su robot reali, il sistema ha ottenuto risultati peggiori rispetto all'uso del segnale tattile grezzo senza elaborazione.",
+    "Addestrare il sistema su molti sensori differenti insieme riduce la precisione spaziale rispetto a un modello creato appositamente per un singolo sensore.",
+    "Se il modello è molto compatto, oltre le 4.000 ore di addestramento si satura e le sue prestazioni iniziano a calare anziché migliorare."
+  ],
+  "esempio_concreto": "Un robot domestico che deve afferrare delicatamente una minuscola scheda SD per estrarla da un computer o togliere il tappo a una penna senza schiacciarla.",
+  "perche_ti_riguarda": "Rende i robot capaci di maneggiare oggetti delicati o scivolosi della vita quotidiana con una sensibilità simile a quella umana, evitando che si rompano o cadano.",
+  "gancio": "Estrarre una minuscola scheda di memoria o chiudere una cerniera lampo senza guardare sono gesti banali per le dita umane, ma finora quasi impossibili per i robot.",
+  "termini": [
+    {
+      "termine": "LingBot-Touch",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di intelligenza artificiale sviluppato per interpretare il tatto dei robot a prescindere dal tipo di sensore utilizzato.",
+      "usa": "termine",
+      "pronuncia": "Ling-Bòt Tàcc"
+    },
+    {
+      "termine": "Tactile-JEPA",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un metodo di apprendimento che insegna al computer a prevedere le informazioni tattili mancanti a livello astratto.",
+      "usa": "spiegazione",
+      "pronuncia": "Tàctail Gèpa"
+    },
+    {
+      "termine": "LingBot-VLA",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language-Action",
+      "significato": "visione linguaggio azione",
+      "spiegazione": "Un modello per robot capace di unire immagini, comandi verbali e movimenti fisici.",
+      "usa": "spiegazione",
+      "pronuncia": "Ling-Bòt Vi-Elle-A"
+    },
+    {
+      "termine": "Diffusion Policy",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una tecnica che guida le braccia robotiche generando traiettorie di movimento morbide e progressive.",
+      "usa": "spiegazione",
+      "pronuncia": "Difiùscion Pòlisi"
+    }
+  ],
+  "soggetto_immagine": "a robotic fingertip touching a textured cube with subtle contact grid lines",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "TattoRobotico",
+    "ManipolazioneRobot",
+    "RoboticaUmanoide"
+  ]
+}
