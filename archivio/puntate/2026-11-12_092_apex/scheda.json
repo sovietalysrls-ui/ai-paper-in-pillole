@@ -1,0 +1,103 @@
+{
+  "nome_breve": "APEX",
+  "problema": "Generare video lunghi e continui richiede un enorme dispendio di memoria e calcolo. I metodi attuali usano una seconda rete di controllo separata, che rallenta l'intero processo e appesantisce l'addestramento.",
+  "idea": "Invece di aggiungere una seconda rete, si usa lo stesso modello sia per generare il video sia per scovare i propri errori. Basta invertire o spostare il comando di testo per fargli svolgere entrambi i compiti con le stesse risorse.",
+  "come_funziona": [
+    "Il modello legge il testo iniziale per iniziare a generare i fotogrammi del video.",
+    "Una versione modificata dello stesso comando istruisce la rete a valutare la qualità dell'immagine appena creata.",
+    "I parametri interni vengono condivisi per entrambi i compiti senza ricorrere a reti ausiliarie.",
+    "Un modello di riferimento preesistente guida il processo per mantenere il risultato coerente."
+  ],
+  "risultati": [
+    {
+      "fatto": "Preferenza umana nel rispetto delle istruzioni fornite via testo rispetto al modello precedente",
+      "numero": "+30.0%",
+      "prima": "S2-Avatar",
+      "scala": "",
+      "in_pratica": "I giudici umani hanno trovato il nuovo sistema molto più preciso nel seguire i comandi rispetto a prima."
+    },
+    {
+      "fatto": "Riduzione del tempo medio necessario per ogni ciclo di addestramento rispetto alla tecnica precedente",
+      "numero": "9.2%",
+      "prima": "DMD",
+      "scala": "",
+      "in_pratica": "Il processo di addestramento è diventato sensibilmente più veloce."
+    },
+    {
+      "fatto": "Riduzione del picco massimo di memoria grafica consumata rispetto alla tecnica precedente",
+      "numero": "4.4%",
+      "prima": "DMD",
+      "scala": "",
+      "in_pratica": "Il modello richiede meno memoria sulla scheda grafica durante l'apprendimento."
+    },
+    {
+      "fatto": "Percentuale di sequenze video che hanno soddisfatto pienamente i requisiti di usabilità pratica",
+      "numero": "88.6%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi nove video su dieci sono risultati abbastanza stabili e adatti all'uso."
+    }
+  ],
+  "limiti": [
+    "La qualità e la naturalezza del movimento sono risultate inferiori rispetto al modello precedente.",
+    "Si è verificato un lieve peggioramento nella sincronizzazione tra traccia audio e immagini a video."
+  ],
+  "esempio_concreto": "In una clip in cui un personaggio deve prendere un tubetto e passarlo da una mano all'altra, il sistema esegue l'azione corretta e mantiene gli oggetti visibili fino al termine della scena.",
+  "perche_ti_riguarda": "In prospettiva permetterà di creare avatar parlanti, animazioni e sequenze video interattive in tempo reale dal computer di casa, con consumi energetici inferiori.",
+  "gancio": "Generare un video continuo di tre minuti in cui un personaggio sposta un oggetto da una mano all'altra rischia di mandare in crisi la memoria del computer. Una modifica al testo permette ora a un solo modello di creare la scena e controllarsi da solo.",
+  "termini": [
+    {
+      "termine": "APEX",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema per la generazione rapida di video in streaming presentato nello studio.",
+      "usa": "termine",
+      "pronuncia": "Èipex"
+    },
+    {
+      "termine": "S2-Avatar",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello precedente usato come termine di paragone per la creazione di avatar e video.",
+      "usa": "termine",
+      "pronuncia": "Èsse Due Àvatar"
+    },
+    {
+      "termine": "DMD",
+      "tipo": "sigla",
+      "espansione_inglese": "Distribution Matching Distillation",
+      "significato": "distillazione per allineamento della distribuzione",
+      "spiegazione": "Una tecnica che usa una rete separata per insegnare al generatore a creare video con pochi passaggi.",
+      "usa": "spiegazione",
+      "pronuncia": "di emme di"
+    },
+    {
+      "termine": "StreamAV-Bench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una suite di 320 test usata per valutare la qualità di audio e video generati in tempo reale.",
+      "usa": "spiegazione",
+      "pronuncia": "Strìm Ei-Vu Bènch"
+    },
+    {
+      "termine": "NFE",
+      "tipo": "sigla",
+      "espansione_inglese": "Number of Function Evaluations",
+      "significato": "numero di valutazioni della funzione",
+      "spiegazione": "Il conteggio dei passaggi di calcolo necessari al computer per produrre un fotogramma.",
+      "usa": "spiegazione",
+      "pronuncia": "enne effe e"
+    }
+  ],
+  "soggetto_immagine": "A film reel looping smoothly around a single illuminated computer microchip icon",
+  "hashtag": [
+    "AI",
+    "GenerazioneVideo",
+    "StreamingVideo",
+    "MachineLearning",
+    "ComputerVision"
+  ]
+}

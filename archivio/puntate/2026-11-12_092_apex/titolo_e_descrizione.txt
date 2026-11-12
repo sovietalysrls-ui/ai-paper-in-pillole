@@ -1,0 +1,17 @@
+AI Paper in Pillole #92 - APEX: come l'AI genera video continui correggendosi da sola
+
+Un personaggio deve prendere un tubetto e passarlo da una mano all'altra in un video continuo. Generare una scena del genere richiede una quantità enorme di memoria e di calcolo. I sistemi attuali usano una seconda rete di supporto per controllare il risultato visivo. Questa aggiunta rallenta l'intero processo. Inoltre, appesantisce molto il lavoro del computer.
+
+Il sistema APEX propone di eliminare questa seconda rete. Lo stesso modello crea il video e individua da solo i propri errori. Il computer legge prima il testo iniziale per iniziare a generare i fotogrammi. Subito dopo, riceve una versione modificata dello stesso comando. Questa variazione gli permette di valutare la qualità dell'immagine appena creata. In questo modo, il sistema condivide le stesse risorse interne per entrambi i compiti.
+
+Nelle valutazioni umane, APEX ha ottenuto il 30 per cento di preferenze in più rispetto a S2-Avatar. I giudici hanno trovato il nuovo sistema molto più preciso nel seguire i comandi rispetto a prima. Inoltre, l'88,6 per cento dei video ha soddisfatto pienamente i requisiti pratici: quasi nove video su dieci sono risultati abbastanza stabili e adatti all'uso. Come limite, la naturalezza del movimento è risultata inferiore rispetto al modello precedente.
+
+Il paper è di Deyuan Liu, Jungang Li, Kaiwen Zheng e altri 8 autori.
+
+Link al paper: https://arxiv.org/abs/2611.14033
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GenerazioneVideo #StreamingVideo #MachineLearning #ComputerVision

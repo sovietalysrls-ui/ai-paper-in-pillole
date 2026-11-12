@@ -1,0 +1,94 @@
+[09:11:28] ===== Avvio 2026-11-12 09:11 =====
+[09:11:28] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[09:11:28]    provo 2611.14033 (0 voti, lista del manuale): Few-Step Streaming Video Generation via Condition Shifting
+[09:11:29] ✔ Scelta e lettura del paper — 2611.14033 · 0 voti · arxiv-html · 1709 parole utili
+[09:11:29] ▶ Scheda dei fatti — 1 pezzi da leggere
+[09:11:29] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Condition Shifting for St
+[09:11:36]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:12:12]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:12:34] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[09:13:34]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:17:46] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[09:17:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:18:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:18:27] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[09:18:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:18:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:19:07] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[09:19:08]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:19:28]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:19:48] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[09:20:15] ✔ Scheda dei fatti — APEX · 4 risultati · 5 termini
+[09:20:15] ▶ Dialogo — puntata #92
+[09:20:32] ✔ Dialogo — 33 battute, 625 parole
+[09:20:32] ▶ Controlli e correzioni
+[09:20:32]    giro 1: nessun problema (625 parole, massimo 736)
+[09:20:32] ✔ Controlli e correzioni — nessun problema residuo
+[09:20:32] ▶ Titolo, descrizione, articolo — titolo
+[09:20:39] ▶ Titolo, descrizione, articolo — descrizione
+[09:21:17] ▶ Titolo, descrizione, articolo — articolo per il sito
+[09:22:30] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #92 - APEX: come l'AI genera video conti» · articolo 820 parole
+[09:22:30] ▶ Copertina
+[09:22:31] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[09:22:31]    limite al minuto raggiunto, aspetto 30 secondi
+[09:23:01] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[09:23:09] ✔ Copertina — disegnata da Gemini
+[09:23:09] ▶ Voce
+[09:23:09] ▶ Voce — turno 1 di 33 (Carlo)
+[09:23:19]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:23:23] ▶ Voce — turno 2 di 33 (Arianna)
+[09:23:36] ▶ Voce — turno 3 di 33 (Carlo)
+[09:23:49] ▶ Voce — turno 4 di 33 (Arianna)
+[09:24:02] ▶ Voce — turno 5 di 33 (Carlo)
+[09:24:16] ▶ Voce — turno 6 di 33 (Arianna)
+[09:24:30] ▶ Voce — turno 7 di 33 (Carlo)
+[09:24:44] ▶ Voce — turno 8 di 33 (Arianna)
+[09:24:57] ▶ Voce — turno 9 di 33 (Carlo)
+[09:25:09] ▶ Voce — turno 10 di 33 (Arianna)
+[09:25:24] ▶ Voce — turno 11 di 33 (Carlo)
+[09:25:37] ▶ Voce — turno 12 di 33 (Arianna)
+[09:25:48] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[09:25:58]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:26:00] ▶ Voce — turno 13 di 33 (Carlo)
+[09:26:12] ▶ Voce — turno 14 di 33 (Arianna)
+[09:26:25] ▶ Voce — turno 15 di 33 (Carlo)
+[09:26:38] ▶ Voce — turno 16 di 33 (Arianna)
+[09:26:49]    limite al minuto raggiunto, aspetto 10 secondi
+[09:27:01] ▶ Voce — turno 17 di 33 (Carlo)
+[09:27:14] ▶ Voce — turno 18 di 33 (Arianna)
+[09:27:26] ▶ Voce — turno 19 di 33 (Carlo)
+[09:27:39] ▶ Voce — turno 20 di 33 (Arianna)
+[09:27:49]    limite al minuto raggiunto, aspetto 10 secondi
+[09:28:02] ▶ Voce — turno 21 di 33 (Carlo)
+[09:28:12] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[09:28:22]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:28:24] ▶ Voce — turno 22 di 33 (Arianna)
+[09:28:39] ▶ Voce — turno 23 di 33 (Carlo)
+[09:28:51] ▶ Voce — turno 24 di 33 (Arianna)
+[09:29:06] ▶ Voce — turno 25 di 33 (Carlo)
+[09:29:18] ▶ Voce — turno 26 di 33 (Arianna)
+[09:29:32] ▶ Voce — turno 27 di 33 (Carlo)
+[09:29:45] ▶ Voce — turno 28 di 33 (Arianna)
+[09:30:00] ▶ Voce — turno 29 di 33 (Carlo)
+[09:30:13] ▶ Voce — turno 30 di 33 (Arianna)
+[09:30:27] ▶ Voce — turno 31 di 33 (Carlo)
+[09:30:41] ▶ Voce — turno 32 di 33 (Arianna)
+[09:30:53] ▶ Voce — turno 33 di 33 (Carlo)
+[09:31:08] ⚠ voce sospetta per Carlo (176 Hz, attesa sotto 155 Hz): rifaccio il turno
+[09:31:08] ▶ Voce — rifaccio turno_019_corpo_carlo.wav
+[09:31:21] ⚠ voce sospetta per Carlo (192 Hz, attesa sotto 155 Hz): rifaccio il turno
+[09:31:21] ▶ Voce — rifaccio turno_023_corpo_carlo.wav
+[09:31:34] ⚠ voce sospetta per Carlo (177 Hz, attesa sotto 155 Hz): rifaccio il turno
+[09:31:34] ▶ Voce — rifaccio turno_033_corpo_carlo.wav
+[09:31:46] ⚠ voce sospetta per Carlo (177 Hz, attesa sotto 155 Hz): rifaccio il turno
+[09:31:46] ▶ Voce — rifaccio turno_033_corpo_carlo.wav
+[09:31:58]    controllo voci: Carlo ~132 Hz, Arianna ~179 Hz, tutto in ordine
+[09:31:58] ✔ Voce — 33 turni, una voce per richiesta + frase finale
+[09:31:59] ▶ Montaggio audio
+[09:32:04] ✔ Montaggio audio — 4.6 minuti in tutto, voce 3.9 minuti, 159 parole al minuto
+[09:32:04] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[09:32:04] ▶ Consegna su Telegram
+[09:32:11] ✔ Consegna su Telegram — 5 file inviati
+[09:32:11] ▶ Registro e chiusura
+[09:32:11] Richieste al modello di testo: 9 (usata anche la chiave a pagamento)
+[09:32:11] memoria video non misurata (nvidia-smi assente)

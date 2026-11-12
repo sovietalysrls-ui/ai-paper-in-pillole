@@ -1,6 +1,7 @@
 # Pronunce proposte dal modello. Copia in lingue/it/pronuncia.yaml quelle giuste (correggendole se serve).
 AGI: a gi i
 ALFWorld: Àlf uòrld
+APEX: Èipex
 ARC-AGI-3: A-Erre-Ci A-Gi-I tre
 ATAS: à-tas
 AV-TFGridNet: a vi ti effe grid net
@@ -102,6 +103,7 @@ RoboDojo: Ròbodiògio
 RoboTwin: Ròbo-Tuìn
 RoboTwin 2.0: Robotuìn due punto zero
 Route Anything: Rùut Ènithing
+S2-Avatar: Èsse Due Àvatar
 SGLang: Èsse Gi Èl Lèng
 SLA: esse elle a
 ST-Bench: Èsse Ti Bènch
@@ -111,6 +113,7 @@ SimCT: Sim si ti
 Sora: Sòra
 SplatAnything: Splàt Ènithing
 SpreadsheetBench II: sprèd shiit bèntch sècondo
+StreamAV-Bench: Strìm Ei-Vu Bènch
 StreamEval: Strìm Ivàl
 Tactile-JEPA: Tàctail Gèpa
 Tau2: Tàu dùe
