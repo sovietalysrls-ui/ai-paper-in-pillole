@@ -1,0 +1,95 @@
+[04:21:24] ===== Avvio 2026-11-12 04:21 =====
+[04:21:25] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[04:21:26]    liste trovate: 2026-11-11 (39 paper), 2026-11-10 (39 paper), 2026-11-09 (34 paper), 2026-11-06 (32 paper), 2026-11-05 (39 paper)
+[04:21:26]    provo 2611.14210 (77 voti, lista del 2026-11-11): Tree-Ising: Repairing Language Models with Bit-Level Ising Edits
+[04:21:26] ✔ Scelta e lettura del paper — 2611.14210 · 77 voti · arxiv-html · 5623 parole utili
+[04:21:26] ▶ Scheda dei fatti — 1 pezzi da leggere
+[04:21:26] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Method: the repair as a s
+[04:21:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:21:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:22:07] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[04:22:08]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:22:28]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:22:49] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[04:23:04] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[04:23:33] ✔ Scheda dei fatti — Tree-Ising · 4 risultati · 8 termini
+[04:23:33] ▶ Dialogo — puntata #91
+[04:24:32] ✔ Dialogo — 41 battute, 601 parole
+[04:24:32] ▶ Controlli e correzioni
+[04:24:32]    giro 1: nessun problema (601 parole, massimo 736)
+[04:24:32] ✔ Controlli e correzioni — nessun problema residuo
+[04:24:32] ▶ Titolo, descrizione, articolo — titolo
+[04:24:32]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:24:53]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:25:13] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[04:25:13]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:25:34]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:25:54] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[04:26:05] ▶ Titolo, descrizione, articolo — descrizione
+[04:26:37] ▶ Titolo, descrizione, articolo — articolo per il sito
+[04:27:23]    rivedi articolo: 1 problemi, correggo (giro 1)
+[04:28:32] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #91 - Tree-Ising: come sbloccare l'AI ch» · articolo 903 parole
+[04:28:33] ▶ Copertina
+[04:28:33] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[04:28:33] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:28:41] ✔ Copertina — disegnata da Gemini
+[04:28:41] ▶ Voce
+[04:28:41] ▶ Voce — turno 1 di 40 (Arianna)
+[04:28:52]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:28:56] ▶ Voce — turno 2 di 40 (Carlo)
+[04:29:10] ▶ Voce — turno 3 di 40 (Arianna)
+[04:29:24] ▶ Voce — turno 4 di 40 (Carlo)
+[04:29:38] ▶ Voce — turno 5 di 40 (Arianna)
+[04:29:52] ▶ Voce — turno 6 di 40 (Carlo)
+[04:30:05] ▶ Voce — turno 7 di 40 (Arianna)
+[04:30:19] ▶ Voce — turno 8 di 40 (Carlo)
+[04:30:33] ▶ Voce — turno 9 di 40 (Arianna)
+[04:30:47] ▶ Voce — turno 10 di 40 (Carlo)
+[04:31:00] ▶ Voce — turno 11 di 40 (Arianna)
+[04:31:14] ▶ Voce — turno 12 di 40 (Carlo)
+[04:31:25] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:31:35]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:31:37] ▶ Voce — turno 13 di 40 (Arianna)
+[04:31:50] ▶ Voce — turno 14 di 40 (Carlo)
+[04:32:03] ▶ Voce — turno 15 di 40 (Arianna)
+[04:32:16] ▶ Voce — turno 16 di 40 (Carlo)
+[04:32:29] ▶ Voce — turno 17 di 40 (Arianna)
+[04:32:42] ▶ Voce — turno 18 di 40 (Carlo)
+[04:32:55] ▶ Voce — turno 19 di 40 (Arianna)
+[04:33:05] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:33:16]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:33:19] ▶ Voce — turno 20 di 40 (Carlo)
+[04:33:32] ▶ Voce — turno 21 di 40 (Arianna)
+[04:33:46] ▶ Voce — turno 22 di 40 (Carlo)
+[04:33:59] ▶ Voce — turno 23 di 40 (Arianna)
+[04:34:13] ▶ Voce — turno 24 di 40 (Carlo)
+[04:34:26] ▶ Voce — turno 25 di 40 (Arianna)
+[04:34:41] ▶ Voce — turno 26 di 40 (Carlo)
+[04:34:55] ▶ Voce — turno 27 di 40 (Arianna)
+[04:35:09] ▶ Voce — turno 28 di 40 (Carlo)
+[04:35:23] ▶ Voce — turno 29 di 40 (Arianna)
+[04:35:37] ▶ Voce — turno 30 di 40 (Carlo)
+[04:35:50] ▶ Voce — turno 31 di 40 (Arianna)
+[04:36:03] ▶ Voce — turno 32 di 40 (Carlo)
+[04:36:17] ▶ Voce — turno 33 di 40 (Arianna)
+[04:36:31] ▶ Voce — turno 34 di 40 (Carlo)
+[04:36:44] ▶ Voce — turno 35 di 40 (Arianna)
+[04:36:58] ▶ Voce — turno 36 di 40 (Carlo)
+[04:37:11] ▶ Voce — turno 37 di 40 (Arianna)
+[04:37:25] ▶ Voce — turno 38 di 40 (Carlo)
+[04:37:40] ▶ Voce — turno 39 di 40 (Arianna)
+[04:37:54] ▶ Voce — turno 40 di 40 (Carlo)
+[04:38:09] ⚠ voce sospetta per Carlo (166 Hz, attesa sotto 156 Hz): rifaccio il turno
+[04:38:09] ▶ Voce — rifaccio turno_026_corpo_carlo.wav
+[04:38:23] ⚠ voce sospetta per Carlo (168 Hz, attesa sotto 156 Hz): rifaccio il turno
+[04:38:23] ▶ Voce — rifaccio turno_036_corpo_carlo.wav
+[04:38:36]    controllo voci: Carlo ~138 Hz, Arianna ~173 Hz, tutto in ordine
+[04:38:36] ✔ Voce — 40 turni, una voce per richiesta + frase finale
+[04:38:36] ▶ Montaggio audio
+[04:38:42] ✔ Montaggio audio — 4.6 minuti in tutto, voce 3.9 minuti, 153 parole al minuto
+[04:38:43] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:38:43] ▶ Consegna su Telegram
+[04:38:52] ✔ Consegna su Telegram — 5 file inviati
+[04:38:53] ▶ Registro e chiusura
+[04:38:53] Richieste al modello di testo: 10 (usata anche la chiave a pagamento)
+[04:38:53] memoria video non misurata (nvidia-smi assente)

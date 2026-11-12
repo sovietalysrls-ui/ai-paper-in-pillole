@@ -1,0 +1,17 @@
+AI Paper in Pillole #91 - Tree-Ising: come sbloccare l'AI che si ripete modificando singoli bit
+
+Un utente chiede a un assistente virtuale di risolvere un problema matematico complesso, ma l'intelligenza artificiale si blocca e ripete la stessa identica frase all'infinito. Questo accade perché il sistema si incastra in un ciclo di ragionamento difettoso. Correggere simili errori richiede solitamente un enorme dispendio di tempo e risorse per riaddestrare l'intera rete.
+
+Il metodo Tree-Ising risolve il guasto modificando direttamente i singoli bit della memoria interna del modello. Il processo trasforma la riparazione in un problema matematico di ottimizzazione. Il sistema organizza le modifiche con strutture ad albero per non perdere precisione nei numeri. Infine, scompone l'obiettivo in compiti indipendenti e trova la combinazione ideale tramite normali schede grafiche.
+
+Nei test con problemi matematici complessi, l'accuratezza sale al 54,6%: il modello passa dal fallire quasi sempre a risolvere più di metà delle sfide. L'intervento richiede appena 31 minuti, sbloccando il sistema senza dover ripartire da zero. Come limite, lo studio ha esaminato solo i blocchi dovuti al testo ripetitivo, senza verificare le capacità linguistiche generali al di fuori della matematica.
+
+Il paper è di Hadi Salloum e Ammar Ali.
+
+Link al paper: https://arxiv.org/abs/2611.14210
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #TreeIsing #MachineLearning #QuantumComputing #Optimization

@@ -34,6 +34,7 @@ GDPVal: gi di pi vàl
 GLM-5.2: Gi Elle Èm cinque virgola due
 GPT-6 Astra: Gi-Pi-Ti Sèis Àstra
 GPT-6-Astra: Gipi-tì sèi Àstra
+GSM8K: Gi Esse Emme òtto kà
 GenEval: jen evàl
 Genie: Gìni
 Granite-4.1-8B: Grànait quattro punto uno òtto bi
@@ -43,6 +44,7 @@ HappyHorse 1.0: Èppi Hòrs uno punto zero
 Harness: Hàrnes
 HexaShell: Ècsascièl
 HunyuanVideo-13B: Huniuàn Vìdeo Tredìci Bi
+IBM Heron: I Bi Em Hèron
 IDM: i di emme
 JEPA: gèpa
 JavisBench: giàvis bènch
@@ -62,6 +64,7 @@ LingBot-Touch: Ling-Bòt Tàcc
 Llama-3.2-3B-Instruct: Liàma tre punto due tre bi instràct
 LoRA: Lò-ra
 LongText-Bench: long tekst bench
+MATH-500: Mèth cinqueceènto
 ME-Dex: Èmme-È Dècs
 MJev-Spatial: Emme-Gèi-Èv Spèiscial
 MLDR: èmme èlle di èrre
@@ -86,6 +89,7 @@ Qwen3: Kùen trè
 Qwen3-8B: Kùen tre òtto bi
 Qwen3-Omni: Cuèn tri òmni
 Qwen3-VL: Cùen trè vì èlle
+Qwen3.5-0.8B: Kùen tre punto cinque zero punto otto bi
 Qwen3.5-4B: Kiù-uen tre punto cinque quattro bi
 Qwen3.6-27B: Cuèn tre punto sèi ventisètte bi
 Qwen3.8-27B: Cuèn tre punto òtto ventisètte bi
@@ -113,6 +117,7 @@ Tau2: Tàu dùe
 The Trinity: Dhe Trìniti
 ToolRet: Tùl-ret
 Trajectory2Gym: Tragèttori tù Dgìm
+Tree-Ising: Trì Àising
 TurnWise: Tèrn Wàis
 Unitree G1: Iùnitri gi ùno
 VABench: Vi Ei Bènch
