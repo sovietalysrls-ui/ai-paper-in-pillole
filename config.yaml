@@ -103,7 +103,7 @@ gemini_voce:
   # Voci predefinite di Gemini. Altre possibili: Charon, Fenrir, Orus
   # (maschili), Kore, Leda, Aoede, Erinome (femminili).
   voci:
-    CARLO: Sadaltager
+    CARLO: Sadaltager   # scelta da Andrea il 13/11/2026: NON cambiare senza chiederglielo
     ARIANNA: Aoede
   # Controllo automatico: Carlo deve avere la voce più bassa, Arianna la più alta.
   # Se un turno risulta con la voce sbagliata si rifà; se resta sbagliato la puntata si ferma.
