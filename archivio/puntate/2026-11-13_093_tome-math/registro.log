@@ -1,0 +1,104 @@
+[03:16:43] ===== Avvio 2026-11-13 03:16 =====
+[03:16:43] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:44]    liste trovate: 2026-11-12 (21 paper), 2026-11-11 (39 paper), 2026-11-10 (39 paper), 2026-11-09 (34 paper), 2026-11-06 (32 paper)
+[03:16:44]    provo 2610.40394 (39 voti, lista del 2026-11-12): Scaling Mathematical Proof Supervision from Structured Textbooks
+[03:16:45] ✔ Scelta e lettura del paper — 2610.40394 · 39 voti · arxiv-html · 632 parole utili
+[03:16:45] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:45] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Didascalie di figure e ta
+[03:16:45]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:05]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:26] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:27:56]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:28:16]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:28:37] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:28:37]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:29:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:29:32] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:29:50] ✔ Scheda dei fatti — TOME-Math · 2 risultati · 2 termini
+[03:29:50] ▶ Dialogo — puntata #93
+[03:31:22] ✔ Dialogo — 50 battute, 620 parole
+[03:31:22] ▶ Controlli e correzioni
+[03:31:22]    giro 1: 2 battute da sistemare, 1 problemi generali (620 parole)
+[03:32:10]    giro 2: 5 battute da sistemare, 1 problemi generali (667 parole)
+[03:32:10]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:32:30]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:32:51] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:32:51]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:33:59]    giro 3: 5 battute da sistemare, 1 problemi generali (667 parole)
+[03:34:14]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:35:21] ⚠ [it] dialogo, battuta 1: ha una frase di 29 parole: spezzala in frasi più corte
+[03:35:21] ⚠ [it] dialogo, battuta 2: ha una frase di 29 parole: spezzala in frasi più corte
+[03:35:21] ⚠ [it] dialogo, battuta 14: scrive un numero in lettere («duemila»): scrivilo in cifre, oppure toglilo e dì a parole cosa significa
+[03:35:21] ⚠ [it] dialogo, battuta 15: scrive un numero in lettere («trecentottantamila»): scrivilo in cifre, oppure toglilo e dì a parole cosa significa
+[03:35:21] ⚠ [it] dialogo, battuta 44: è la terza battuta di fila della stessa persona: falla dire all'altro conduttore, o uniscila a quella prima
+[03:35:21] ⚠ [it] dialogo, battuta 45: è la terza battuta di fila della stessa persona: falla dire all'altro conduttore, o uniscila a quella prima; contiene il numero 5, ma la puntata ha già troppi numeri: toglilo e dì a parole cosa significa
+[03:35:21] ⚠ [it] dialogo, battuta 33: contiene il numero 30, ma la puntata ha già troppi numeri: toglilo e dì a parole cosa significa
+[03:35:21] ⚠ [it] dialogo, nella chiusura manca: like|mi piace, stell
+[03:35:21] ✔ Controlli e correzioni — 8 problemi residui
+[03:35:21] ▶ Titolo, descrizione, articolo — titolo
+[03:36:40] ▶ Titolo, descrizione, articolo — descrizione
+[03:36:41]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:37:01]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:37:21] ⚠ Gemini testo: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:37:39]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[03:40:27] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:41:51] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #93 - TOME-Math: come insegnare la matem» · articolo 774 parole
+[03:41:52] ▶ Copertina
+[03:41:52] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:41:52] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:41:59] ✔ Copertina — disegnata da Gemini
+[03:41:59] ▶ Voce
+[03:41:59] ▶ Voce — turno 1 di 39 (Carlo)
+[03:42:09]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:42:13] ▶ Voce — turno 2 di 39 (Arianna)
+[03:42:29] ▶ Voce — turno 3 di 39 (Carlo)
+[03:42:42] ▶ Voce — turno 4 di 39 (Carlo)
+[03:42:53] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:43:03]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:43:05] ▶ Voce — turno 5 di 39 (Arianna)
+[03:43:19] ▶ Voce — turno 6 di 39 (Carlo)
+[03:43:29] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:43:39]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:43:42] ▶ Voce — turno 7 di 39 (Arianna)
+[03:43:56] ▶ Voce — turno 8 di 39 (Carlo)
+[03:44:09] ▶ Voce — turno 9 di 39 (Arianna)
+[03:44:23] ▶ Voce — turno 10 di 39 (Carlo)
+[03:44:36] ▶ Voce — turno 11 di 39 (Arianna)
+[03:44:51] ▶ Voce — turno 12 di 39 (Carlo)
+[03:45:04] ▶ Voce — turno 13 di 39 (Arianna)
+[03:45:18] ▶ Voce — turno 14 di 39 (Carlo)
+[03:45:30] ▶ Voce — turno 15 di 39 (Arianna)
+[03:45:44] ▶ Voce — turno 16 di 39 (Carlo)
+[03:45:57] ▶ Voce — turno 17 di 39 (Arianna)
+[03:46:10] ▶ Voce — turno 18 di 39 (Carlo)
+[03:46:23] ▶ Voce — turno 19 di 39 (Arianna)
+[03:46:39] ▶ Voce — turno 20 di 39 (Carlo)
+[03:46:53] ▶ Voce — turno 21 di 39 (Arianna)
+[03:47:07] ▶ Voce — turno 22 di 39 (Carlo)
+[03:47:21] ▶ Voce — turno 23 di 39 (Arianna)
+[03:47:33] ▶ Voce — turno 24 di 39 (Carlo)
+[03:47:46] ▶ Voce — turno 25 di 39 (Arianna)
+[03:48:00] ▶ Voce — turno 26 di 39 (Carlo)
+[03:48:12] ▶ Voce — turno 27 di 39 (Arianna)
+[03:48:26] ▶ Voce — turno 28 di 39 (Carlo)
+[03:48:39] ▶ Voce — turno 29 di 39 (Arianna)
+[03:48:53] ▶ Voce — turno 30 di 39 (Carlo)
+[03:49:06] ▶ Voce — turno 31 di 39 (Arianna)
+[03:49:21] ▶ Voce — turno 32 di 39 (Carlo)
+[03:49:34] ▶ Voce — turno 33 di 39 (Arianna)
+[03:49:47] ▶ Voce — turno 34 di 39 (Carlo)
+[03:50:00] ▶ Voce — turno 35 di 39 (Arianna)
+[03:50:16] ▶ Voce — turno 36 di 39 (Carlo)
+[03:50:30] ▶ Voce — turno 37 di 39 (Carlo)
+[03:50:43] ▶ Voce — turno 38 di 39 (Arianna)
+[03:50:56] ▶ Voce — turno 39 di 39 (Carlo)
+[03:51:12]    controllo voci: Carlo ~126 Hz, Arianna ~176 Hz, tutto in ordine
+[03:51:12] ✔ Voce — 39 turni, una voce per richiesta + frase finale
+[03:51:12] ▶ Montaggio audio
+[03:51:24] ✔ Montaggio audio — 5.5 minuti in tutto, voce 4.8 minuti, 150 parole al minuto
+[03:51:24] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:51:24] ▶ Consegna su Telegram
+[03:51:33] ✔ Consegna su Telegram — 5 file inviati
+[03:51:33] ▶ Registro e chiusura
+[03:51:33] Richieste al modello di testo: 13 (usata anche la chiave a pagamento)
+[03:51:33] memoria video non misurata (nvidia-smi assente)

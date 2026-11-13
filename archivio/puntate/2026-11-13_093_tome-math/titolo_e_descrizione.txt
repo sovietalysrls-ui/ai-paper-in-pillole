@@ -1,0 +1,17 @@
+AI Paper in Pillole #93 - TOME-Math: come insegnare la matematica all'AI seguendo i libri di testo
+
+Un docente universitario usa un assistente virtuale per mostrare agli studenti come un teorema complesso si colleghi ai concetti spiegati prima. Spesso questi sistemi falliscono. I modelli di intelligenza artificiale imparano solitamente la matematica da elenchi piatti di problemi e soluzioni isolate. Questo approccio cancella la struttura dei manuali. In questo modo si perdono l'ordine dei capitoli e le dipendenze logiche tra le dimostrazioni.
+
+I ricercatori hanno creato TOME-Math, una raccolta di dati ricavata da libri universitari. Il sistema raccoglie oltre duemila testi dedicati a ventinove materie matematiche. Da essi estrae circa trecentottantamila coppie di domande e risposte guidate dalle dimostrazioni. Il metodo conserva la sequenza dei capitoli e i legami logici tra i teoremi. Il modello viene poi addestrato mostrandogli questi esempi corretti da imitare, seguendo un percorso logico e ordinato.
+
+Nei test matematici complessivi, il punteggio medio è salito dal 29,17 per cento al 45,83 per cento. Si tratta di un netto salto in avanti nelle prestazioni generali rispetto al modello di partenza. Inoltre, il successo al primo tentativo nelle dimostrazioni ha registrato un incremento evidente nella capacità di azzeccare la dimostrazione corretta subito. Come limite, la sperimentazione ha finora riguardato un unico modello base da 30 miliardi di parametri.
+
+Il paper è di Youqing Fang, Zhouqi Hua, Yinhao Tang e altri 7 autori, e conta 35 pagine con 18 figure.
+
+Link al paper: https://arxiv.org/abs/2610.40394
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #TOMEMath #Matematica #ApprendimentoAutomatico #Dataset

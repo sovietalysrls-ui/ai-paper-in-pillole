@@ -1,0 +1,61 @@
+{
+  "nome_breve": "TOME-Math",
+  "problema": "I modelli di intelligenza artificiale imparano solitamente la matematica attraverso elenchi piatti di problemi e soluzioni isolate. Questo approccio cancella la struttura dei manuali, perdendo l'ordine dei capitoli e le dipendenze logiche tra le varie dimostrazioni.",
+  "idea": "Gli autori hanno creato TOME-Math, una vasta raccolta di dati estratta da libri di testo universitari che conserva la struttura dei capitoli e i legami logici tra i teoremi. Questo permette di addestrare le intelligenze artificiali rispettando il naturale percorso d'apprendimento della matematica.",
+  "come_funziona": [
+    "Si raccolgono oltre duemila libri di testo dedicati a ventinove materie matematiche di livello universitario.",
+    "Si estraggono circa trecentottantamila coppie di domande e risposte guidate dalle dimostrazioni.",
+    "Si conservano l'ordine dei capitoli, i collegamenti tra proposizioni e dimostrazioni e le dipendenze tra teoremi.",
+    "Si esegue l'addestramento del modello di intelligenza artificiale sfruttando questa struttura ordinata."
+  ],
+  "risultati": [
+    {
+      "fatto": "La media dei punteggi ottenuti dal modello nei test di valutazione matematica complessivi dopo l'addestramento.",
+      "numero": "45.83%",
+      "prima": "29.17%",
+      "scala": "",
+      "in_pratica": "Un netto salto in avanti nelle prestazioni generali nei test matematici rispetto al modello di partenza."
+    },
+    {
+      "fatto": "Il punteggio di successo al primo tentativo nella generazione di dimostrazioni con recupero guidato dalla struttura.",
+      "numero": "17.38%",
+      "prima": "13.25%",
+      "scala": "",
+      "in_pratica": "Un incremento evidente nella capacità di azzeccare la dimostrazione corretta al primo tentativo."
+    }
+  ],
+  "limiti": [
+    "Il metodo è stato sperimentato ed esaminato finora effettuando il fine-tuning su un singolo modello base da 30 miliardi di parametri."
+  ],
+  "esempio_concreto": "Un docente universitario che utilizza un assistente virtuale per mostrare agli studenti come un teorema complesso si colleghi ai concetti spiegati nei capitoli precedenti del libro di testo.",
+  "perche_ti_riguarda": "Insegna ai futuri assistenti basati su intelligenza artificiale a ragionare con sequenzialità e logica anziché sparare risposte isolate, rendendoli molto più affidabili nello studio e nel lavoro.",
+  "gancio": "Imparare la matematica saltando da un esercizio all'altro senza seguire un libro di testo rende le cose difficili sia agli studenti che alle intelligenze artificiali. Riordinare il materiale secondo la struttura nativa dei libri ha permesso a un modello virtuale di fare un salto di oltre quindici punti percentuali nei test.",
+  "termini": [
+    {
+      "termine": "TOME-Math",
+      "tipo": "nome",
+      "espansione_inglese": "Textbook-Oriented Mathematical Evidence",
+      "significato": "prove matematiche orientate ai libri di testo",
+      "spiegazione": "Un grande insieme di dati ricavato da libri universitari che conserva capitoli e collegamenti logici per addestrare i modelli di intelligenza artificiale.",
+      "usa": "termine",
+      "pronuncia": "Tòm Màth"
+    },
+    {
+      "termine": "SFT",
+      "tipo": "sigla",
+      "espansione_inglese": "Supervised Fine-Tuning",
+      "significato": "affinamento supervisionato",
+      "spiegazione": "Una fase di addestramento in cui un modello viene perfezionato mostrandogli esempi corretti da imitare.",
+      "usa": "spiegazione",
+      "pronuncia": "esse effe ti"
+    }
+  ],
+  "soggetto_immagine": "an open math textbook connected to a structured logical tree diagram",
+  "hashtag": [
+    "AI",
+    "TOME-Math",
+    "Matematica",
+    "ApprendimentoAutomatico",
+    "Dataset"
+  ]
+}
