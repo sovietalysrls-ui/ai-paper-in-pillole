@@ -1,0 +1,29 @@
+# Provini per la voce di Carlo, mandati su Telegram. Non pubblica niente.
+name: Provini voce Carlo
+on:
+  workflow_dispatch:
+jobs:
+  provini:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          command -v ffmpeg >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          pip install -q -r requirements.txt
+      - env:
+          GEMINI_API_KEY_GRATIS: ${{ secrets.GEMINI_API_KEY_GRATIS }}
+          GEMINI_API_KEY_PAGAMENTO: ${{ secrets.GEMINI_API_KEY_PAGAMENTO }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python provini_carlo.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: provini-carlo
+          path: provini_carlo/*.mp3
+          if-no-files-found: ignore
