@@ -1,0 +1,89 @@
+{
+  "nome_breve": "SO-Arena",
+  "problema": "I modelli veloci detti System One prendono decisioni all'istante, ma i test tradizionali guardano solo alla media dei risultati corretti. Questo impedisce di capire quanto siano davvero affidabili o se cambino idea per motivi futili. Spesso un modello che sembra il migliore sbaglia appena le opzioni vengono rimescolate.",
+  "idea": "I ricercatori hanno creato un nuovo banco di prova per testare sia le reali abilità dei modelli rapidi sia la loro affidabilità decisionale. Il sistema mette alla prova le intelligenze artificiali su compiti realistici e verifica se sanno mantenere una risposta coerente o ammettere quando una risposta non esiste.",
+  "come_funziona": [
+    "Raccoglie compiti di vario tipo da quaranta fonti pubbliche diverse, con risposte verificate a mano.",
+    "Suddivide le prove su diversi livelli di difficoltà per misurare il limite effettivo di ciascun modello.",
+    "Mette i modelli in ambienti interattivi simulati dove devono compiere azioni una dopo l'altra.",
+    "Rimescola l'ordine delle opzioni di scelta per controllare se il modello mantiene la stessa decisione.",
+    "Rimuove la risposta corretta per verificare se il modello si accorge dell'assenza di soluzioni valide."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tempo massimo impiegato da ciascun modello veloce aperto per completare una decisione su scheda grafica avanzata.",
+      "numero": "0.3 seconds",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Le decisioni vengono prese in una frazione di secondo, decine di volte più velocemente rispetto ai modelli che simulano un lungo ragionamento."
+    },
+    {
+      "fatto": "Numero complessivo di compiti usati per esaminare a fondo le capacità dei modelli in undici ambiti diversi.",
+      "numero": "2,919",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Una collezione vastissima di prove pratiche che copre sia domande a risposta fissa sia simulazioni interattive."
+    },
+    {
+      "fatto": "Numero di permutazioni nell'ordine delle opzioni presentate al modello per verificare se cambia idea a caso.",
+      "numero": "12",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "La stessa identica domanda viene riproposta decine di volte variando solo l'ordine delle risposte per smascherare l'incostanza del sistema."
+    }
+  ],
+  "limiti": [
+    "La difficoltà dei test è calibrata solo all'interno del singolo dominio e non permette un confronto diretto tra materie diverse.",
+    "Nei compiti più complessi e interattivi le prestazioni dei modelli veloci crollano rapidamente.",
+    "Nelle sfide che richiedono passaggi logici consecutivi, come matematica e scienze, questi modelli restano molto indietro rispetto a quelli capaci di ragionare a lungo."
+  ],
+  "esempio_concreto": "Un programma aziendale usa un assistente rapido per smistare automaticamente le richieste dei clienti verso il reparto giusto o attivare gli strumenti interni. Se le opzioni vengono presentate in ordine leggermente diverso o manca la categoria adatta, il sistema potrebbe scegliere a caso anziché segnalare che la richiesta richiede un controllo manuale.",
+  "perche_ti_riguarda": "Molti servizi digitali che usi ogni giorno impiegano modelli veloci per darti risposte immediate. Sapere se queste risposte sono stabili evita che un cambio banale di contesto produca errori inaspettati nelle decisioni automatiche.",
+  "gancio": "Il modello di intelligenza artificiale più veloce e brillante della classe è arrivato solo settimo quando gli hanno chiesto semplicemente di non contraddirsi.",
+  "termini": [
+    {
+      "termine": "SO-Arena",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di test ideato per valutare la varietà di abilità e la costanza decisionale dei modelli rapidi.",
+      "usa": "termine",
+      "pronuncia": "Èsse O Arìna"
+    },
+    {
+      "termine": "System One",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modelli o processi di intelligenza artificiale progettati per prendere decisioni istantanee e dirette, senza passaggi lenti di ragionamento.",
+      "usa": "termine",
+      "pronuncia": "Sìstem Uàn"
+    },
+    {
+      "termine": "System Two",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modelli che generano sequenze di passaggi logici prima di rispondere, più lenti ma più approfonditi.",
+      "usa": "termine",
+      "pronuncia": "Sìstem Tù"
+    },
+    {
+      "termine": "BFCL",
+      "tipo": "sigla",
+      "espansione_inglese": "Berkeley Function Calling Leaderboard",
+      "significato": "banco di prova per l'invocazione di funzioni sviluppato a Berkeley",
+      "spiegazione": "Un ambiente di prova per verificare se un modello sa scegliere e usare correttamente gli strumenti informatici.",
+      "usa": "spiegazione",
+      "pronuncia": "bi èffe ci èlle"
+    }
+  ],
+  "soggetto_immagine": "a stopclock next to balancing scales with randomized blocks on both sides",
+  "hashtag": [
+    "AI",
+    "IntelligenzaArtificiale",
+    "BenchmarkAI",
+    "AffidabilitaAI",
+    "ModelliLinguistici"
+  ]
+}

@@ -1,0 +1,137 @@
+[03:16:40] ===== Avvio 2026-11-14 03:16 =====
+[03:16:40] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:41]    liste trovate: 2026-11-13 (34 paper), 2026-11-12 (21 paper), 2026-11-11 (39 paper), 2026-11-10 (39 paper), 2026-11-09 (34 paper)
+[03:16:41]    provo 2611.15777 (75 voti, lista del 2026-11-13): SO-Arena: Benchmarking the Capability Spectrum and Reliability of Syst
+[03:16:42] ✔ Scelta e lettura del paper — 2611.15777 · 75 voti · arxiv-html · 2839 parole utili
+[03:16:42] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:42] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Benchmark Design + Experi
+[03:16:42]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:03]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:23] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:17:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:38] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:22:49] ✔ Scheda dei fatti — SO-Arena · 3 risultati · 4 termini
+[03:22:49] ▶ Dialogo — puntata #94
+[03:53:09] ✔ Dialogo — 41 battute, 607 parole
+[03:53:09] ▶ Controlli e correzioni
+[03:53:09]    giro 1: nessun problema (607 parole, massimo 736)
+[03:53:09] ✔ Controlli e correzioni — nessun problema residuo
+[03:53:09] ▶ Titolo, descrizione, articolo — titolo
+[03:58:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:59:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:59:29] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:59:34] ▶ Titolo, descrizione, articolo — descrizione
+[03:59:56] ▶ Titolo, descrizione, articolo — articolo per il sito
+[04:00:43] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #94 - SO-Arena: quando le AI veloci camb» · articolo 764 parole
+[04:00:43] ▶ Copertina
+[04:00:44]    limite al minuto raggiunto, aspetto 30 secondi
+[04:01:14] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[04:01:14]    limite al minuto raggiunto, aspetto 30 secondi
+[04:01:44]    limite al minuto raggiunto, aspetto 30 secondi
+[04:02:14]    limite al minuto raggiunto, aspetto 30 secondi
+[04:02:44] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:02:52] ✔ Copertina — disegnata da Gemini
+[04:02:52] ▶ Voce
+[04:02:52] ▶ Voce — turno 1 di 41 (Carlo)
+[04:03:02]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:03:06] ▶ Voce — turno 2 di 41 (Arianna)
+[04:03:19] ▶ Voce — turno 3 di 41 (Carlo)
+[04:03:32] ▶ Voce — turno 4 di 41 (Arianna)
+[04:03:43] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:03:53]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:03:55] ▶ Voce — turno 5 di 41 (Carlo)
+[04:04:08] ▶ Voce — turno 6 di 41 (Arianna)
+[04:04:20] ▶ Voce — turno 7 di 41 (Carlo)
+[04:04:30] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:04:40]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:04:43] ▶ Voce — turno 8 di 41 (Arianna)
+[04:04:56] ▶ Voce — turno 9 di 41 (Carlo)
+[04:05:09] ▶ Voce — turno 10 di 41 (Arianna)
+[04:05:22] ▶ Voce — turno 11 di 41 (Carlo)
+[04:05:34] ▶ Voce — turno 12 di 41 (Arianna)
+[04:05:48] ▶ Voce — turno 13 di 41 (Carlo)
+[04:06:00] ▶ Voce — turno 14 di 41 (Arianna)
+[04:06:13] ▶ Voce — turno 15 di 41 (Carlo)
+[04:06:25] ▶ Voce — turno 16 di 41 (Arianna)
+[04:06:39] ▶ Voce — turno 17 di 41 (Carlo)
+[04:06:52] ▶ Voce — turno 18 di 41 (Arianna)
+[04:07:05] ▶ Voce — turno 19 di 41 (Carlo)
+[04:07:17] ▶ Voce — turno 20 di 41 (Arianna)
+[04:07:30] ▶ Voce — turno 21 di 41 (Carlo)
+[04:07:42] ▶ Voce — turno 22 di 41 (Arianna)
+[04:07:55] ▶ Voce — turno 23 di 41 (Carlo)
+[04:08:08] ▶ Voce — turno 24 di 41 (Arianna)
+[04:08:22] ▶ Voce — turno 25 di 41 (Carlo)
+[04:08:35] ▶ Voce — turno 26 di 41 (Arianna)
+[04:08:48] ▶ Voce — turno 27 di 41 (Carlo)
+[04:09:00] ▶ Voce — turno 28 di 41 (Arianna)
+[04:09:14] ▶ Voce — turno 29 di 41 (Carlo)
+[04:09:26] ▶ Voce — turno 30 di 41 (Arianna)
+[04:09:40] ▶ Voce — turno 31 di 41 (Carlo)
+[04:09:54] ▶ Voce — turno 32 di 41 (Arianna)
+[04:10:07] ▶ Voce — turno 33 di 41 (Carlo)
+[04:10:19] ▶ Voce — turno 34 di 41 (Arianna)
+[04:10:32] ▶ Voce — turno 35 di 41 (Carlo)
+[04:10:45] ▶ Voce — turno 36 di 41 (Arianna)
+[04:11:01] ▶ Voce — turno 37 di 41 (Carlo)
+[04:11:13] ▶ Voce — turno 38 di 41 (Arianna)
+[04:11:27] ▶ Voce — turno 39 di 41 (Carlo)
+[04:11:40] ▶ Voce — turno 40 di 41 (Arianna)
+[04:11:53] ▶ Voce — turno 41 di 41 (Carlo)
+[04:12:08] ⚠ voce sospetta per Carlo (163 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:12:08] ▶ Voce — rifaccio turno_001_apertura_carlo.wav
+[04:12:22] ⚠ voce sospetta per Carlo (176 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:12:22] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[04:12:34] ⚠ voce sospetta per Carlo (166 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:12:34] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[04:12:47] ⚠ voce sospetta per Carlo (218 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:12:47] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[04:13:00] ⚠ voce sospetta per Carlo (185 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:13:00] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[04:13:13] ✖ Voce — ERRORE: turno_029_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (193 Hz). Puntata fermata per non pubblicare voci scambiate.
+Traceback (most recent call last):
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 536, in main
+    audio_e_sito(lingua[cod], cfg, motore_voce, esiti[cod], paper, out, lav / cod,
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 237, in audio_e_sito
+    g, c = voce.genera(motore_voce, battute, L, lav / "voce", per_blocco, avanz, p_voce,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 133, in genera
+    controlla_voci(motore, chi_file, toni, lingua, avanz, passo, tentativi_voci)
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 186, in controlla_voci
+    raise ErroreVoci(f"{p.name}: la voce di {lingua['conduttori'][chi]} risulta sbagliata anche dopo "
+kit.voce.ErroreVoci: turno_029_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (193 Hz). Puntata fermata per non pubblicare voci scambiate.
+
+[04:15:14] ===== Avvio 2026-11-14 04:15 =====
+[04:15:14] ↪ Scelta e lettura del paper — 2611.15777 (ripreso)
+[04:15:14] ↪ Scheda dei fatti — già fatto
+[04:15:14] ↪ Dialogo — già fatto
+[04:15:14] ↪ Controlli e correzioni — già fatto
+[04:15:14] ↪ Titolo, descrizione, articolo — già fatto
+[04:15:14] ↪ Copertina — già fatto
+[04:15:14] ▶ Voce
+[04:15:17] ⚠ voce sospetta per Carlo (193 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:15:17] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[04:15:28]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:15:28] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:15:38]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:15:40] ⚠ voce sospetta per Carlo (196 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:15:40] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[04:15:50] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:16:00]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:16:03] ⚠ voce sospetta per Carlo (219 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:16:03] ▶ Voce — rifaccio turno_035_corpo_carlo.wav
+[04:16:16] ⚠ voce sospetta per Carlo (251 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:16:16] ▶ Voce — rifaccio turno_035_corpo_carlo.wav
+[04:16:28] ⚠ voce sospetta per Carlo (185 Hz, attesa sotto 153 Hz): rifaccio il turno
+[04:16:28] ▶ Voce — rifaccio turno_041_corpo_carlo.wav
+[04:16:40]    controllo voci: Carlo ~127 Hz, Arianna ~178 Hz, tutto in ordine
+[04:16:40] ✔ Voce — 41 turni, una voce per richiesta + frase finale
+[04:16:41] ▶ Montaggio audio
+[04:16:49] ✔ Montaggio audio — 4.6 minuti in tutto, voce 4.0 minuti, 153 parole al minuto
+[04:16:49] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:16:49] ▶ Consegna su Telegram
+[04:16:59] ✔ Consegna su Telegram — 5 file inviati
+[04:16:59] ▶ Registro e chiusura
+[04:16:59] Richieste al modello di testo: 0
+[04:16:59] memoria video non misurata (nvidia-smi assente)

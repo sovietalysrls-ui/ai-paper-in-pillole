@@ -1,0 +1,17 @@
+AI Paper in Pillole #94 - SO-Arena: quando le AI veloci cambiano idea appena mescoli le opzioni
+
+Un programma aziendale usa un assistente digitale rapido per smistare le richieste dei clienti. Se le opzioni cambiano ordine o manca la categoria adatta, il sistema sceglie a caso invece di segnalare un controllo manuale. I test tradizionali misurano solo la media dei risultati corretti. Questo impedisce di capire se un modello cambia idea per motivi futili.
+
+I ricercatori hanno ideato SO-Arena. È un sistema di test per valutare la costanza decisionale dei modelli veloci che rispondono all'istante. La prova mette le intelligenze artificiali in contesti pratici e simulazioni interattive. Il sistema rimescola l'ordine delle scelte. Inoltre elimina la soluzione corretta per verificare se il modello nota l'assenza di risposte valide.
+
+Questi modelli completano una decisione in massimo 0,3 secondi. Prendono decisioni in una frazione di secondo, decine di volte più velocemente dei modelli che simulano un lungo ragionamento. La stessa domanda viene riproposta in 12 ordini diversi per smascherare l'incostanza delle risposte. Nelle sfide interattive più complesse, però, le prestazioni dei modelli veloci crollano rapidamente.
+
+Il paper è di Lichen Li, Ziping Dong, Sicheng Feng, Qi Li e Xinchao Wang, e conta 32 pagine con 10 figure.
+
+Link al paper: https://arxiv.org/abs/2611.15777
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #IntelligenzaArtificiale #BenchmarkAI #AffidabilitaAI #ModelliLinguistici
