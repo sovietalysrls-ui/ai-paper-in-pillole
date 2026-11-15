@@ -1,0 +1,17 @@
+AI Paper in Pillole #95 - BirdDreams: come l'AI impara a simulare il traffico guardando la strada dall'alto
+
+A un incrocio complesso un'automobile taglia la strada all'improvviso. Frenare per evitare l'incidente è una reazione istintiva. Insegnare ai simulatori virtuali a far reagire le altre vetture era finora una sfida irrisolta. Nei video tradizionali i movimenti dei veicoli si confondono con l'aspetto visivo. Inoltre le macchine si coprono a vicenda. Per controllare la scena bisognava conoscere in anticipo le traiettorie esatte di tutti i veicoli.
+
+Il modello BirdDreams parte da una singola fotografia scattata dalla telecamera dell'auto. Genera in parallelo il video del conducente e una mappa schematica vista dall'alto. La mappa inquadrata dall'alto mostra strade e vetture come figure geometriche semplici. Questa vista elimina i dettagli superflui. I due flussi visivi rimangono in costante comunicazione tra loro. Spostando la mappa dall'alto il sistema guida l'evoluzione della scena visiva.
+
+Gli esaminatori umani hanno preferito questo realismo nel 57% dei casi. In pratica le persone hanno giudicato le reazioni delle altre vetture realistiche più del doppio delle volte rispetto al metodo precedente. L'errore di posizione a tre secondi è di soli 0,295 metri. Dopo tre secondi di manovra lo scarto dalla rotta reale rimane inferiore a trenta centimetri. Tuttavia, nelle zone nascoste dalla foto iniziale, la forma delle strade create può discostarsi da quella reale.
+
+Il paper è di Junyoung Seo, Jaewoo Seo, Seungryong Kim, Laura Leal-Taixé, Xiuming Zhang e Seung Wook Kim.
+
+Link al paper: https://arxiv.org/abs/2611.14815
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GuidaAutonoma #Simulazione #VisioneArtificiale #ModelliDiMondo

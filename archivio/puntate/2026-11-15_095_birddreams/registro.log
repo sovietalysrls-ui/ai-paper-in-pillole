@@ -1,0 +1,90 @@
+[03:17:01] ===== Avvio 2026-11-15 03:17 =====
+[03:17:02] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:17:03]    liste trovate: 2026-11-13 (34 paper), 2026-11-12 (21 paper), 2026-11-11 (39 paper), 2026-11-10 (39 paper), 2026-11-09 (34 paper)
+[03:17:03]    provo 2611.14815 (50 voti, lista del 2026-11-13): BirdDreams: Joint Perspective and BEV Video Generation for a Plausible
+[03:17:03]    (i paper più votati erano già stati usati)
+[03:17:03] ✔ Scelta e lettura del paper — 2611.14815 · 50 voti · arxiv-html · 4470 parole utili
+[03:17:03] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:17:03] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Method + Experiments + Co
+[03:17:08]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:28:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:33:39] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:33:42]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:39:23]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:53:44] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:56:57] ✔ Scheda dei fatti — BirdDreams · 5 risultati · 4 termini
+[03:56:58] ▶ Dialogo — puntata #95
+[03:56:59]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:57:22]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:04:54] ✔ Dialogo — 37 battute, 691 parole
+[04:04:54] ▶ Controlli e correzioni
+[04:04:54]    giro 1: nessun problema (691 parole, massimo 736)
+[04:04:54] ✔ Controlli e correzioni — nessun problema residuo
+[04:04:54] ▶ Titolo, descrizione, articolo — titolo
+[04:10:23]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:15:58] ⚠ Gemini testo: finite le richieste di oggi per gemini-3.7-flash (chiave gratuita), passo a gemini-3.6-flash
+[04:16:05] ▶ Titolo, descrizione, articolo — descrizione
+[04:16:36] ▶ Titolo, descrizione, articolo — articolo per il sito
+[04:17:43] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #95 - BirdDreams: come l'AI impara a sim» · articolo 854 parole
+[04:17:44] ▶ Copertina
+[04:17:44]    limite al minuto raggiunto, aspetto 30 secondi
+[04:18:14]    limite al minuto raggiunto, aspetto 30 secondi
+[04:18:45] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[04:18:45] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:18:53] ✔ Copertina — disegnata da Gemini
+[04:18:53] ▶ Voce
+[04:18:53] ▶ Voce — turno 1 di 37 (Carlo)
+[04:19:03]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:19:06] ▶ Voce — turno 2 di 37 (Arianna)
+[04:19:20] ▶ Voce — turno 3 di 37 (Carlo)
+[04:19:33] ▶ Voce — turno 4 di 37 (Arianna)
+[04:19:46] ▶ Voce — turno 5 di 37 (Carlo)
+[04:19:59] ▶ Voce — turno 6 di 37 (Arianna)
+[04:20:14] ▶ Voce — turno 7 di 37 (Carlo)
+[04:20:27] ▶ Voce — turno 8 di 37 (Arianna)
+[04:20:41] ▶ Voce — turno 9 di 37 (Carlo)
+[04:20:54] ▶ Voce — turno 10 di 37 (Arianna)
+[04:21:09] ▶ Voce — turno 11 di 37 (Carlo)
+[04:21:22] ▶ Voce — turno 12 di 37 (Arianna)
+[04:21:33] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:21:43]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:21:46] ▶ Voce — turno 13 di 37 (Carlo)
+[04:21:58] ▶ Voce — turno 14 di 37 (Arianna)
+[04:22:12] ▶ Voce — turno 15 di 37 (Carlo)
+[04:22:25] ▶ Voce — turno 16 di 37 (Arianna)
+[04:22:35]    limite al minuto raggiunto, aspetto 24 secondi
+[04:23:02] ▶ Voce — turno 17 di 37 (Carlo)
+[04:23:14] ▶ Voce — turno 18 di 37 (Arianna)
+[04:23:28] ▶ Voce — turno 19 di 37 (Carlo)
+[04:23:41] ▶ Voce — turno 20 di 37 (Arianna)
+[04:23:51] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:24:01]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:24:06] ▶ Voce — turno 21 di 37 (Carlo)
+[04:24:20] ▶ Voce — turno 22 di 37 (Arianna)
+[04:24:34] ▶ Voce — turno 23 di 37 (Carlo)
+[04:24:47] ▶ Voce — turno 24 di 37 (Arianna)
+[04:25:02] ▶ Voce — turno 25 di 37 (Carlo)
+[04:25:15] ▶ Voce — turno 26 di 37 (Arianna)
+[04:25:29] ▶ Voce — turno 27 di 37 (Carlo)
+[04:25:42] ▶ Voce — turno 28 di 37 (Arianna)
+[04:25:57] ▶ Voce — turno 29 di 37 (Carlo)
+[04:26:10] ▶ Voce — turno 30 di 37 (Arianna)
+[04:26:25] ▶ Voce — turno 31 di 37 (Carlo)
+[04:26:38] ▶ Voce — turno 32 di 37 (Arianna)
+[04:26:52] ▶ Voce — turno 33 di 37 (Carlo)
+[04:27:05] ▶ Voce — turno 34 di 37 (Arianna)
+[04:27:20] ▶ Voce — turno 35 di 37 (Carlo)
+[04:27:34] ▶ Voce — turno 36 di 37 (Arianna)
+[04:27:47] ▶ Voce — turno 37 di 37 (Carlo)
+[04:28:02] ⚠ voce sospetta per Carlo (210 Hz, attesa sotto 149 Hz): rifaccio il turno
+[04:28:02] ▶ Voce — rifaccio turno_025_corpo_carlo.wav
+[04:28:15]    controllo voci: Carlo ~125 Hz, Arianna ~174 Hz, tutto in ordine
+[04:28:15] ✔ Voce — 37 turni, una voce per richiesta + frase finale
+[04:28:15] ▶ Montaggio audio
+[04:28:22] ✔ Montaggio audio — 5.1 minuti in tutto, voce 4.4 minuti, 155 parole al minuto
+[04:28:22] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:28:22] ▶ Consegna su Telegram
+[04:28:32] ✔ Consegna su Telegram — 5 file inviati
+[04:28:33] ▶ Registro e chiusura
+[04:28:33] Richieste al modello di testo: 9
+[04:28:33] memoria video non misurata (nvidia-smi assente)
