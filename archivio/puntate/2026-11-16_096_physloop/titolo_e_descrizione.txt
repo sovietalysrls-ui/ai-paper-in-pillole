@@ -1,0 +1,17 @@
+AI Paper in Pillole #96 - PhysLoop: come l'AI usa la fisica per correggere i video generati
+
+Chiedi a un'intelligenza artificiale il video di una partita a biliardo. Dopo il tiro di apertura, sul tavolo compaiono sfere dal nulla che violano ogni legge naturale. I modelli attuali generano spesso errori assurdi. La gravità non funziona oppure gli oggetti si moltiplicano. Questo accade perché i sistemi faticano a capire le regole del mondo reale basandosi soltanto sulle immagini.
+
+Il progetto PhysLoop risolve il problema unendo l'intelligenza artificiale a un simulatore. Un modello addestrato sul linguaggio scrive il codice per descrivere la scena. Un simulatore calcola i movimenti e gli urti seguendo la fisica vera. Un modulo automatico controlla che ogni azione rispetti le regole. Se nota difetti, il sistema corregge la simulazione prima di rifinire l'aspetto visivo del filmato.
+
+PhysLoop corregge gli errori fisici nei video nell'86,00 per cento dei casi. In pratica ripara le scene quasi sempre, mentre i sistemi precedenti fallivano quattro volte su cinque. Inoltre crea video corretti al primo colpo nell'85 per cento dei tentativi, cioè più di otto volte su dieci. Tuttavia, l'efficacia del metodo dipende ancora interamente dalla precisione e dalla varietà di oggetti supportati dal simulatore fisico.
+
+Il paper è di Yuxuan Chen, Xiaojie Li, Hao Chen e altri 11 autori.
+
+Link al paper: https://arxiv.org/abs/2611.16748
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GenerazioneVideo #FisicaDigitale #Simulazione3D #PhysLoop
