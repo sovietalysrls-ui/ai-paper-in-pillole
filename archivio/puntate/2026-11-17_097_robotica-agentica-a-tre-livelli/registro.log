@@ -1,0 +1,100 @@
+[03:16:52] ===== Avvio 2026-11-17 03:16 =====
+[03:16:52] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:53]    liste trovate: 2026-11-16 (40 paper), 2026-11-13 (34 paper), 2026-11-12 (21 paper), 2026-11-11 (39 paper), 2026-11-10 (39 paper)
+[03:16:53]    provo 2611.18359 (110 voti, lista del 2026-11-16): Envisioning Agentic Robotics: A New Era of Robotic Systems
+[03:16:54] ✔ Scelta e lettura del paper — 2611.18359 · 110 voti · arxiv-html · 11003 parole utili
+[03:16:54] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:54] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Overview of Agentic Robot
+[03:17:00]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:38]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:01] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:23:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:32:04] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:37:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:46:32] ✔ Scheda dei fatti — Robotica agentica a tre livelli · 4 risultati · 4 termini
+[03:46:33] ▶ Dialogo — puntata #97
+[03:46:33]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:46:53]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:47:13] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:48:01] ✔ Dialogo — 45 battute, 681 parole
+[03:48:02] ▶ Controlli e correzioni
+[03:48:02]    giro 1: nessun problema (681 parole, massimo 736)
+[03:48:02] ✔ Controlli e correzioni — nessun problema residuo
+[03:48:02] ▶ Titolo, descrizione, articolo — titolo
+[03:48:45] ▶ Titolo, descrizione, articolo — descrizione
+[03:49:13] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:50:50] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #97 - Robotica agentica a tre livelli: c» · articolo 777 parole
+[03:50:50] ▶ Copertina
+[03:50:50] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:50:50] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:50:56] ✔ Copertina — disegnata da Gemini
+[03:50:57] ▶ Voce
+[03:50:57] ▶ Voce — turno 1 di 45 (Carlo)
+[03:51:07]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:51:10] ▶ Voce — turno 2 di 45 (Arianna)
+[03:51:24] ▶ Voce — turno 3 di 45 (Carlo)
+[03:51:37] ▶ Voce — turno 4 di 45 (Arianna)
+[03:51:52] ▶ Voce — turno 5 di 45 (Carlo)
+[03:52:03]    limite al minuto raggiunto, aspetto 56 secondi
+[03:53:02] ▶ Voce — turno 6 di 45 (Arianna)
+[03:53:16] ▶ Voce — turno 7 di 45 (Carlo)
+[03:54:12] ▶ Voce — turno 8 di 45 (Arianna)
+[03:54:26] ▶ Voce — turno 9 di 45 (Carlo)
+[03:54:39] ▶ Voce — turno 10 di 45 (Arianna)
+[03:54:49] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:54:59]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:55:01] ▶ Voce — turno 11 di 45 (Carlo)
+[03:55:14] ▶ Voce — turno 12 di 45 (Arianna)
+[03:55:27] ▶ Voce — turno 13 di 45 (Carlo)
+[03:56:22] ▶ Voce — turno 14 di 45 (Arianna)
+[03:56:37] ▶ Voce — turno 15 di 45 (Carlo)
+[03:57:27] ▶ Voce — turno 16 di 45 (Arianna)
+[03:57:39] ▶ Voce — turno 17 di 45 (Carlo)
+[03:57:56] ▶ Voce — turno 18 di 45 (Arianna)
+[03:58:09] ▶ Voce — turno 19 di 45 (Carlo)
+[03:58:21] ▶ Voce — turno 20 di 45 (Arianna)
+[03:58:36] ▶ Voce — turno 21 di 45 (Carlo)
+[03:58:47] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:58:57]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:59:00] ▶ Voce — turno 22 di 45 (Arianna)
+[03:59:14] ▶ Voce — turno 23 di 45 (Carlo)
+[03:59:27] ▶ Voce — turno 24 di 45 (Arianna)
+[03:59:41] ▶ Voce — turno 25 di 45 (Carlo)
+[03:59:54] ▶ Voce — turno 26 di 45 (Arianna)
+[04:00:07] ▶ Voce — turno 27 di 45 (Carlo)
+[04:00:20] ▶ Voce — turno 28 di 45 (Arianna)
+[04:00:33] ▶ Voce — turno 29 di 45 (Carlo)
+[04:00:46] ▶ Voce — turno 30 di 45 (Arianna)
+[04:01:00] ▶ Voce — turno 31 di 45 (Carlo)
+[04:01:13] ▶ Voce — turno 32 di 45 (Arianna)
+[04:01:27] ▶ Voce — turno 33 di 45 (Carlo)
+[04:01:40] ▶ Voce — turno 34 di 45 (Arianna)
+[04:01:54] ▶ Voce — turno 35 di 45 (Carlo)
+[04:02:06] ▶ Voce — turno 36 di 45 (Arianna)
+[04:02:20] ▶ Voce — turno 37 di 45 (Carlo)
+[04:02:33] ▶ Voce — turno 38 di 45 (Arianna)
+[04:02:46] ▶ Voce — turno 39 di 45 (Carlo)
+[04:02:59] ▶ Voce — turno 40 di 45 (Arianna)
+[04:03:13] ▶ Voce — turno 41 di 45 (Carlo)
+[04:03:26] ▶ Voce — turno 42 di 45 (Arianna)
+[04:03:39] ▶ Voce — turno 43 di 45 (Carlo)
+[04:03:53] ▶ Voce — turno 44 di 45 (Arianna)
+[04:04:06] ▶ Voce — turno 45 di 45 (Carlo)
+[04:04:21] ⚠ voce sospetta per Carlo (170 Hz, attesa sotto 149 Hz): rifaccio il turno
+[04:04:21] ▶ Voce — rifaccio turno_017_corpo_carlo.wav
+[04:04:34] ⚠ voce sospetta per Carlo (197 Hz, attesa sotto 149 Hz): rifaccio il turno
+[04:04:34] ▶ Voce — rifaccio turno_017_corpo_carlo.wav
+[04:04:46] ⚠ voce sospetta per Carlo (193 Hz, attesa sotto 149 Hz): rifaccio il turno
+[04:04:46] ▶ Voce — rifaccio turno_037_corpo_carlo.wav
+[04:04:59] ⚠ voce sospetta per Carlo (169 Hz, attesa sotto 149 Hz): rifaccio il turno
+[04:04:59] ▶ Voce — rifaccio turno_043_corpo_carlo.wav
+[04:05:12]    controllo voci: Carlo ~125 Hz, Arianna ~173 Hz, tutto in ordine
+[04:05:12] ✔ Voce — 45 turni, una voce per richiesta + frase finale
+[04:05:13] ▶ Montaggio audio
+[04:05:21] ✔ Montaggio audio — 5.1 minuti in tutto, voce 4.4 minuti, 155 parole al minuto
+[04:05:22] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:05:22] ▶ Consegna su Telegram
+[04:05:31] ✔ Consegna su Telegram — 5 file inviati
+[04:05:31] ▶ Registro e chiusura
+[04:05:31] Richieste al modello di testo: 9
+[04:05:31] memoria video non misurata (nvidia-smi assente)

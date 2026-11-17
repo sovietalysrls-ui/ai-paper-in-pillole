@@ -1,0 +1,17 @@
+AI Paper in Pillole #97 - Robotica agentica a tre livelli: come unire il ragionamento dell'AI ai riflessi veloci dei robot
+
+Un braccio robotico sta per afferrare una tazza rossa sul bancone. All'improvviso l'utente cambia idea e chiede la tazza blu. I robot attuali faticano ad adattarsi agli imprevisti fisici a metà azione. Se l'ambiente cambia o arriva un nuovo comando, il sistema rischia di bloccarsi o di sbagliare.
+
+Il paper propone di collegare un grande modello di intelligenza artificiale a moduli fisici veloci. Il livello decisionale analizza l'ambiente e pianifica l'obiettivo generale. Il livello intermedio trasforma il piano in movimenti coordinati. I controlli di base gestiscono i motori ad altissima frequenza. Un modulo di sicurezza separato blocca le traiettorie pericolose in modo immediato.
+
+Cambiando l'architettura di collegamento, il tasso di successo dello stesso sistema varia dal 22 per cento all'85 per cento. La stessa intelligenza artificiale può fallire spesso oppure funzionare quasi sempre. In una prova di piegatura del bucato in case mai viste, un robot ha raggiunto il 99,1 per cento di tentativi riusciti, sbagliando meno di una volta su cento. Un limite resta il tempo di calcolo: i modelli decisionali più potenti richiedono diversi secondi per ogni scelta.
+
+Il paper è di Grid Robotics, :, Qingfeng Lan e altri 11 autori.
+
+Link al paper: https://arxiv.org/abs/2611.18359
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #AgenticAI #Automazione #Innovazione

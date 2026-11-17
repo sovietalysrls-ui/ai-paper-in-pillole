@@ -1,0 +1,96 @@
+{
+  "nome_breve": "Robotica agentica a tre livelli",
+  "problema": "Oggi i robot vengono addestrati separatamente per ogni singolo compito e faticano ad adattarsi a imprevisti fisici. Se l'ambiente cambia o l'utente dà un nuovo comando a metà azione, il robot rischia di bloccarsi o di sbagliare.",
+  "idea": "Usare un grande modello di intelligenza artificiale come cervello decisionale e collegarlo a moduli fisici veloci. In questo modo il sistema ragiona sugli obiettivi generali, mentre riflessi immediati gestiscono la sicurezza e i movimenti del corpo.",
+  "come_funziona": [
+    "Il livello decisionale riceve la richiesta dell'utente e osserva l'ambiente per pianificare la strategia.",
+    "Il livello intermedio traduce il piano in abilità pratiche e movimenti coordinati.",
+    "I controlli fisici di base regolano i motori a frequenza elevatissima per garantire stabilità.",
+    "Un monitor di sicurezza intercetta blocchi o interruzioni immediate senza attendere i tempi lunghi del ragionamento.",
+    "Il sistema verifica gli esiti delle azioni fisiche e adatta il piano per completare l'obiettivo."
+  ],
+  "risultati": [
+    {
+      "fatto": "Il tasso di successo ottenuto da un modello avanzato varia drasticamente a seconda dell'impalcatura software e del protocollo di controllo utilizzati.",
+      "numero": "22% to 85%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "La stessa intelligenza artificiale può fallire spesso oppure funzionare quasi sempre solo cambiando l'architettura che la collega al robot."
+    },
+    {
+      "fatto": "Percentuale di successo raggiunta da un robot specializzato nel piegare capi di bucato in abitazioni mai viste prima.",
+      "numero": "99.1%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Praticamente la quasi totalità dei tentativi va a buon fine, sbagliando meno di una volta su cento."
+    },
+    {
+      "fatto": "Aumento del successo medio nei compiti di manipolazione aggiungendo informazioni sul tatto alle dimostrazioni.",
+      "numero": "15.75% to 24.00%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Dotare le mani meccaniche della sensibilità tattile aumenta l'efficacia delle azioni in modo netto."
+    },
+    {
+      "fatto": "Quota di traiettorie pericolose non rilevate quando la valutazione di sicurezza è affidata a un modello linguistico.",
+      "numero": "nearly 83%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più di quattro volte su cinque i controlli basati solo sul testo non vedono pericoli fisici evidenti."
+    }
+  ],
+  "limiti": [
+    "I modelli decisionali più potenti richiedono diversi secondi o decine di secondi per calcolare una scelta.",
+    "I sistemi di verifica visiva tendono a dare per riuscita un'azione anche davanti a prove ambigue o incerte.",
+    "Nessun sistema attuale è in grado di svolgere un intero ruolo lavorativo continuativo senza l'aiuto dell'essere umano."
+  ],
+  "esempio_concreto": "Chiedi al robot di prendere una tazza rossa sul bancone, ma mentre allunga il braccio cambi idea e vuoi quella blu: il robot frena subito in sicurezza e ripianifica la presa.",
+  "perche_ti_riguarda": "Permetterà ai robot domestici e di assistenza di capire comandi espressi a parole e di muoversi in casa senza rompere oggetti o farsi fermare dal disordine.",
+  "gancio": "Mentre un braccio robotico sta per afferrare un bicchiere, l'utente grida di fermarsi: senza riflessi dedicati, l'intelligenza artificiale ci metterebbe diversi secondi solo per decidere di frenare.",
+  "termini": [
+    {
+      "termine": "GPT-6 Astra",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello avanzato di intelligenza artificiale usato come nucleo per ragionare e pianificare.",
+      "usa": "termine",
+      "pronuncia": "gi-pi-ti sèi Àstra"
+    },
+    {
+      "termine": "Embodied S2",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modulo di ragionamento lento e riflessivo calato dentro un corpo fisico robotico.",
+      "usa": "spiegazione",
+      "pronuncia": "embòdid èsse dùe"
+    },
+    {
+      "termine": "VLA",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language-Action",
+      "significato": "visione, linguaggio e azione",
+      "spiegazione": "Modelli che collegano ciò che il robot vede e le istruzioni ricevute con i comandi motori diretti.",
+      "usa": "spiegazione",
+      "pronuncia": "vi elle à"
+    },
+    {
+      "termine": "RoboDojo",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una piattaforma di test per verificare le capacità operative dei robot guidati da intelligenza artificiale.",
+      "usa": "termine",
+      "pronuncia": "Ròbo Dògio"
+    }
+  ],
+  "soggetto_immagine": "a robotic mechanical arm holding a mug next to a layered control tower diagram",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "AgenticAI",
+    "Automazione",
+    "Innovazione"
+  ]
+}
