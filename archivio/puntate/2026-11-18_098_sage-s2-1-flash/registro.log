@@ -1,0 +1,101 @@
+[03:16:37] ===== Avvio 2026-11-18 03:16 =====
+[03:16:37] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:38]    liste trovate: 2026-11-17 (42 paper), 2026-11-16 (40 paper), 2026-11-13 (34 paper), 2026-11-12 (21 paper), 2026-11-11 (39 paper)
+[03:16:38]    provo 2611.21072 (86 voti, lista del 2026-11-17): Sage S2.1 Flash Technical Report
+[03:16:39] ✔ Scelta e lettura del paper — 2611.21072 · 86 voti · arxiv-html · 4908 parole utili
+[03:16:39] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:39] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Architecture + Post Train
+[03:20:01] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:36:17]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:36:40]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:42:17] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:42:19]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:42:42]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:43:03] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:43:03]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:43:23]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:43:43] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:43:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:44:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:44:24] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[03:45:00] ✔ Scheda dei fatti — Sage S2.1 Flash · 3 risultati · 5 termini
+[03:45:01] ▶ Dialogo — puntata #98
+[03:45:13] ✔ Dialogo — 32 battute, 622 parole
+[03:45:13] ▶ Controlli e correzioni
+[03:45:13]    giro 1: 2 battute da sistemare, 0 problemi generali (622 parole)
+[03:45:26]    giro 2: nessun problema (614 parole, massimo 736)
+[03:45:26] ✔ Controlli e correzioni — nessun problema residuo
+[03:45:26] ▶ Titolo, descrizione, articolo — titolo
+[03:45:33] ▶ Titolo, descrizione, articolo — descrizione
+[03:46:08] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:46:34]    rivedi articolo: 1 problemi, correggo (giro 1)
+[03:47:51] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #98 - Sage S2.1 Flash: quando l'AI usa s» · articolo 851 parole
+[03:47:51] ▶ Copertina
+[03:47:51]    limite al minuto raggiunto, aspetto 30 secondi
+[03:48:21] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:48:22]    limite al minuto raggiunto, aspetto 30 secondi
+[03:48:52]    limite al minuto raggiunto, aspetto 30 secondi
+[03:49:22] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:49:29] ✔ Copertina — disegnata da Gemini
+[03:49:29] ▶ Voce
+[03:49:29] ▶ Voce — turno 1 di 32 (Arianna)
+[03:49:39]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:49:43] ▶ Voce — turno 2 di 32 (Carlo)
+[03:49:56] ▶ Voce — turno 3 di 32 (Arianna)
+[03:50:10] ▶ Voce — turno 4 di 32 (Carlo)
+[03:50:23] ▶ Voce — turno 5 di 32 (Arianna)
+[03:50:37] ▶ Voce — turno 6 di 32 (Carlo)
+[03:50:51] ▶ Voce — turno 7 di 32 (Arianna)
+[03:51:06] ▶ Voce — turno 8 di 32 (Carlo)
+[03:51:19] ▶ Voce — turno 9 di 32 (Arianna)
+[03:51:34] ▶ Voce — turno 10 di 32 (Carlo)
+[03:51:47] ▶ Voce — turno 11 di 32 (Arianna)
+[03:52:02] ▶ Voce — turno 12 di 32 (Carlo)
+[03:52:15] ▶ Voce — turno 13 di 32 (Arianna)
+[03:52:30] ▶ Voce — turno 14 di 32 (Carlo)
+[03:52:43] ▶ Voce — turno 15 di 32 (Arianna)
+[03:52:57] ▶ Voce — turno 16 di 32 (Carlo)
+[03:53:07] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:53:17]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:53:20] ▶ Voce — turno 17 di 32 (Arianna)
+[03:53:33] ▶ Voce — turno 18 di 32 (Carlo)
+[03:53:45] ▶ Voce — turno 19 di 32 (Arianna)
+[03:53:58] ▶ Voce — turno 20 di 32 (Carlo)
+[03:54:10] ▶ Voce — turno 21 di 32 (Arianna)
+[03:54:23] ▶ Voce — turno 22 di 32 (Carlo)
+[03:54:36] ▶ Voce — turno 23 di 32 (Arianna)
+[03:54:49] ▶ Voce — turno 24 di 32 (Carlo)
+[03:55:01] ▶ Voce — turno 25 di 32 (Arianna)
+[03:55:14] ▶ Voce — turno 26 di 32 (Carlo)
+[03:55:26] ▶ Voce — turno 27 di 32 (Arianna)
+[03:55:37] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:55:47]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:55:50] ▶ Voce — turno 28 di 32 (Carlo)
+[03:56:03] ▶ Voce — turno 29 di 32 (Arianna)
+[03:56:17] ▶ Voce — turno 30 di 32 (Carlo)
+[03:56:31] ▶ Voce — turno 31 di 32 (Arianna)
+[03:56:44] ▶ Voce — turno 32 di 32 (Carlo)
+[03:56:58] ⚠ voce sospetta per Carlo (187 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:56:58] ▶ Voce — rifaccio turno_020_corpo_carlo.wav
+[03:57:11] ⚠ voce sospetta per Carlo (197 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:57:11] ▶ Voce — rifaccio turno_020_corpo_carlo.wav
+[03:57:24] ⚠ voce sospetta per Carlo (176 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:57:24] ▶ Voce — rifaccio turno_020_corpo_carlo.wav
+[03:57:37] ⚠ voce sospetta per Carlo (178 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:57:37] ▶ Voce — rifaccio turno_020_corpo_carlo.wav
+[03:57:50] ⚠ voce sospetta per Carlo (174 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:57:50] ▶ Voce — rifaccio turno_024_corpo_carlo.wav
+[03:58:03] ⚠ voce sospetta per Carlo (200 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:58:03] ▶ Voce — rifaccio turno_032_corpo_carlo.wav
+[03:58:15] ⚠ voce sospetta per Carlo (225 Hz, attesa sotto 154 Hz): rifaccio il turno
+[03:58:15] ▶ Voce — rifaccio turno_032_corpo_carlo.wav
+[03:58:28]    controllo voci: Carlo ~133 Hz, Arianna ~175 Hz, tutto in ordine
+[03:58:28] ✔ Voce — 32 turni, una voce per richiesta + frase finale
+[03:58:28] ▶ Montaggio audio
+[03:58:34] ✔ Montaggio audio — 4.5 minuti in tutto, voce 3.9 minuti, 158 parole al minuto
+[03:58:34] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:58:34] ▶ Consegna su Telegram
+[03:58:42] ✔ Consegna su Telegram — 5 file inviati
+[03:58:42] ▶ Registro e chiusura
+[03:58:42] Richieste al modello di testo: 11 (usata anche la chiave a pagamento)
+[03:58:42] memoria video non misurata (nvidia-smi assente)

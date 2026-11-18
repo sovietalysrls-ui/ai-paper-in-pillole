@@ -1,4 +1,5 @@
 # Pronunce proposte dal modello. Copia in lingue/it/pronuncia.yaml quelle giuste (correggendole se serve).
+3D Slicer: Tri Dì Slàiser
 AGI: a gi i
 ALFWorld: Àlf uòrld
 APEX: Èipex
@@ -113,6 +114,8 @@ SLA: esse elle a
 SO-Arena: Èsse O Arìna
 ST-Bench: Èsse Ti Bènch
 STEPQuant: Stèp Cuònt
+Sage S2.1 Flash: Sèig S due punto uno Flèsh
+Sage Sci-Perception: Sèig Sài Persèpscion
 Seedance 2.5: Sìdans dùe punto cìnque
 Seedream5-Pro: Si-drim fàiv pro
 SimCT: Sim si ti
@@ -128,6 +131,7 @@ Tactile-JEPA: Tàctail Gèpa
 Tau2: Tàu dùe
 The Trinity: Dhe Trìniti
 ToolRet: Tùl-ret
+ToolSpace: Tùl Spèis
 Trajectory2Gym: Tragèttori tù Dgìm
 Tree-Ising: Trì Àising
 TurnWise: Tèrn Wàis

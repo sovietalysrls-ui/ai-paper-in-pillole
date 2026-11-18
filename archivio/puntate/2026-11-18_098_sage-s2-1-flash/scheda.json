@@ -1,0 +1,97 @@
+{
+  "nome_breve": "Sage S2.1 Flash",
+  "problema": "I sistemi di intelligenza artificiale attuali faticano a comprendere direttamente dati scientifici complessi come molecole e spettri. Spesso non riescono a interagire con programmi informatici reali e non verificano se le loro azioni hanno funzionato davvero.",
+  "idea": "Un modello unificato capace di elaborare dati scientifici, testi e immagini nello stesso spazio comune. Il sistema impara a usare software reali verificando in autonomia la correttezza di ogni operazione svolta.",
+  "come_funziona": [
+    "Speciali convertitori traducono grafi molecolari, sequenze biologiche e spettri in un formato leggibile dalla rete.",
+    "Un cervello centrale unico analizza contemporaneamente il testo, le immagini e le informazioni scientifiche proiettate.",
+    "Il modello si addestra ad adoperare strumenti software complessi tramite ambienti che ne tracciano i passaggi.",
+    "Ogni compito viene controllato verificando i risultati effettivi di esecuzione e i file creati."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio ottenuto nello svolgimento di compiti avanzati di apprendimento automatico rispetto a professionisti umani",
+      "numero": "90.3",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Risolve problemi complessi di apprendimento automatico raggiungendo il primo posto rispetto ai sistemi di confronto."
+    },
+    {
+      "fatto": "Percentuale di successo nel controllare un intero sistema operativo per completare flussi di lavoro",
+      "numero": "85.2",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a guidare un computer quasi come un utente umano, basandosi sulle immagini dello schermo."
+    },
+    {
+      "fatto": "Efficienza nel recuperare segnali ottici in un esperimento di memoria quantistica",
+      "numero": "62%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Recupera con successo più della metà del segnale durante l'esperimento scientifico."
+    }
+  ],
+  "limiti": [
+    "Richiede miglioramenti nella gestione e scrittura di codice su progetti software complessi.",
+    "Presenta margini di perfezionamento nelle ricerche estese e prolungate sul web.",
+    "Può mostrare discrepanze tra i conteggi generali e i dettagli nei report di lavoro."
+  ],
+  "esempio_concreto": "Un tecnico in laboratorio deve esaminare migliaia di scansioni tomografiche, isolare le sole immagini necessarie e usare un software specialistico per ricostruire il modello tridimensionale di un osso.",
+  "perche_ti_riguarda": "Automatizzare l'uso di software scientifici e l'analisi di dati complessi velocizza la diagnostica medica e la progettazione industriale, riducendo gli errori umani.",
+  "gancio": "Un'intelligenza artificiale ha cercato tra oltre dodicimila immagini cliniche, ha isolato le scansioni giuste e ha ricostruito da sola un osso in tre dimensioni sul computer.",
+  "termini": [
+    {
+      "termine": "Sage S2.1 Flash",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale specializzato in compiti scientifici e uso di strumenti digitali.",
+      "usa": "termine",
+      "pronuncia": "Sèig S due punto uno Flèsh"
+    },
+    {
+      "termine": "MoE",
+      "tipo": "sigla",
+      "espansione_inglese": "Mixture of Experts",
+      "significato": "miscela di esperti",
+      "spiegazione": "Un'architettura che attiva solo le parti specializzate del modello più adatte al compito.",
+      "usa": "spiegazione",
+      "pronuncia": "emme o e"
+    },
+    {
+      "termine": "ToolSpace",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema che addestra l'intelligenza artificiale a collegare e usare software diversi in sequenza.",
+      "usa": "termine",
+      "pronuncia": "Tùl Spèis"
+    },
+    {
+      "termine": "Sage Sci-Perception",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il componente che permette al modello di comprendere molecole, sequenze biologiche e spettri.",
+      "usa": "termine",
+      "pronuncia": "Sèig Sài Persèpscion"
+    },
+    {
+      "termine": "3D Slicer",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un programma per computer usato in medicina per visualizzare ed elaborare immagini tridimensionali.",
+      "usa": "termine",
+      "pronuncia": "Tri Dì Slàiser"
+    }
+  ],
+  "soggetto_immagine": "a computer monitor displaying a 3d bone reconstruction and molecular graphs in line art",
+  "hashtag": [
+    "AI",
+    "SageFlash",
+    "ScienzaDigitale",
+    "ModelliScientifici",
+    "Automazione"
+  ]
+}

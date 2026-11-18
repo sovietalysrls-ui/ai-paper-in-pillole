@@ -1,0 +1,17 @@
+AI Paper in Pillole #98 - Sage S2.1 Flash: quando l'AI usa software reali per analizzare dati scientifici
+
+In laboratorio, un tecnico deve esaminare migliaia di scansioni cliniche. Deve isolare le immagini utili e usare un programma specialistico per ricostruire un osso in tre dimensioni. I sistemi attuali di intelligenza artificiale faticano davanti a dati scientifici complessi. Spesso non riescono a interagire con programmi informatici reali e non verificano se le loro azioni hanno funzionato davvero.
+
+I ricercatori hanno sviluppato un modello unico capace di comprendere dati scientifici, testi e immagini. Speciali convertitori traducono grafi molecolari, sequenze biologiche e spettri in un formato leggibile. Una mente centrale analizza queste informazioni tutte insieme. Il sistema impara a usare software reali e controlla in piena autonomia se i file creati sono corretti.
+
+Nei compiti avanzati, il modello ottiene il primo posto rispetto ai sistemi di confronto. Raggiunge anche l'85,2 per cento di successo nel guidare un intero sistema operativo. In pratica, usa il computer quasi come un essere umano basandosi sulle immagini dello schermo. Mostra però ancora delle difficoltà nella gestione e scrittura di codice per progetti informatici complessi.
+
+Il paper è di Kun Cai, Haodong Chen, Guangran Cheng e altri 203 autori.
+
+Link al paper: https://arxiv.org/abs/2611.21072
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #SageFlash #ScienzaDigitale #ModelliScientifici #Automazione
