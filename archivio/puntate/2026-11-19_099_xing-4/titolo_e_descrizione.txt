@@ -1,0 +1,17 @@
+AI Paper in Pillole #99 - Xing 4: come addestrare agenti autonomi su chip alternativi
+
+Un ingegnere software affida a un assistente digitale un intero archivio aziendale. Il programma deve trovare un errore critico nel codice, riscrivere la funzione corretta e avviare da solo i controlli di sicurezza. Oggi quasi tutti questi sistemi funzionano solo sui chip dei produttori dominanti del mercato. Addestrare modelli autonomi così grandi su componenti alternativi crea però gravi problemi di efficienza e forti rallentamenti.
+
+I ricercatori hanno riprogettato l'architettura della rete e la gestione della memoria per adattarle a questi processori diversi. Il modello distribuisce le proprie funzioni tra esperti specializzati. In questo modo attiva solo una piccola frazione dei parametri per ciascuna parola generata. Per rispondere più rapidamente, un piccolo modello di supporto propone blocchi interi di parole. Il sistema principale convalida queste proposte tutte insieme, invece di elaborare un termine alla volta.
+
+Grazie a questa strategia, il sistema risponde a una velocità da 2,67 a 3,77 volte superiore rispetto alla configurazione iniziale. Inoltre, eliminare le attese tra le schede riduce il tempo di calcolo del 12,6 per cento per ogni ciclo di addestramento. Come limite, la produzione delle risposte rallenta comunque quando il testo diventa estremamente lungo, poiché il modello deve consultare una quantità enorme di informazioni storiche.
+
+Il paper è di Xingchen AGI Lab, :, Baotian Hu e altri 137 autori.
+
+Link al paper: https://arxiv.org/abs/2611.22115
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Xing4 #Ascend910C #MindSpore #AgentiAI

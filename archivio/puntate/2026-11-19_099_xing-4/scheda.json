@@ -1,0 +1,98 @@
+{
+  "nome_breve": "Xing 4",
+  "problema": "La maggior parte dei grandi modelli di intelligenza artificiale viene addestrata su schede grafiche tradizionali di produttori occidentali. Addestrare modelli enormi capaci di agire in autonomia su chip e sistemi operativi alternativi presenta gravissimi problemi di efficienza e colli di bottiglia.",
+  "idea": "Ripensare l'intera architettura del modello e la gestione della memoria su misura per i processori Ascend, ottimizzando il modo in cui i computer cooperano per evitare sprechi e velocizzare sia l'addestramento sia le risposte.",
+  "come_funziona": [
+    "Si suddivide la memoria in esperti specializzati attivando solo una piccola parte dei parametri per ciascuna parola generata.",
+    "Si riduce il consumo di memoria nei testi lunghi comprimendo e condividendo le informazioni storiche tra i livelli della rete.",
+    "Si distribuiscono i calcoli su migliaia di schede senza pause a vuoto, coordinando in parallelo l'uso dei processori.",
+    "Si velocizza la risposta usando un piccolo modello bozzatore che propone gruppi di token poi convalidati dal modello principale.",
+    "Si fa allenare il sistema a risolvere problemi complessi all'interno di una piattaforma simulata che gestisce azioni e verifiche continue."
+  ],
+  "risultati": [
+    {
+      "fatto": "Aumento della velocità di generazione delle parole grazie alla decodifica speculativa a blocchi",
+      "numero": "2.67x–3.77x",
+      "prima": "configurazione base",
+      "scala": "",
+      "in_pratica": "il sistema risponde a una velocità fino a quasi quattro volte superiore rispetto a prima"
+    },
+    {
+      "fatto": "Riduzione del tempo di calcolo per ogni ciclo di addestramento eliminando il parallelismo di pipeline",
+      "numero": "12.6%",
+      "prima": "con parallelismo di pipeline",
+      "scala": "",
+      "in_pratica": "ogni ciclo di calcolo richiede oltre un decimo di tempo in meno tagliando le attese a vuoto"
+    },
+    {
+      "fatto": "Incremento della velocità complessiva di addestramento su un cluster da oltre ottomila schede isolando i core del processore",
+      "numero": "5–10%",
+      "prima": "senza isolamento dei core e CPU pinning",
+      "scala": "",
+      "in_pratica": "il supercomputer lavora con un passo più spedito ed evita rallentamenti dovuti alla disorganizzazione interna"
+    }
+  ],
+  "limiti": [
+    "Le prestazioni calcolate tramite simulatori software potrebbero essere più ottimistiche rispetto all'uso reale in ambienti di produzione.",
+    "Se la suddivisione manuale dei processori assegna troppe poche risorse a un compito specifico, si formano code di attesa mentre altri circuiti restano inutilizzati.",
+    "Con testi estremamente lunghi la generazione finale subisce comunque rallentamenti per la necessità di consultare un archivio enorme di dati storici."
+  ],
+  "esempio_concreto": "Un ingegnere software affida a un assistente digitale il compito di analizzare un intero archivio aziendale, rintracciare un errore critico nel codice, riscrivere la funzione corretta e avviare in autonomia i controlli di sicurezza prima del rilascio.",
+  "perche_ti_riguarda": "Mostra che è possibile costruire sistemi di intelligenza artificiale all'avanguardia e veloci anche senza affidarsi ai chip dominanti del mercato, garantendo alternative concrete in uno scenario tecnologico diviso.",
+  "gancio": "Per addestrare un'intelligenza artificiale da centinaia di miliardi di parametri su oltre ottomila chip alternativi, gli ingegneri hanno dovuto reinventare il modo in cui le macchine dialogano tra loro senza bloccarsi.",
+  "termini": [
+    {
+      "termine": "Xing 4",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Serie di modelli di intelligenza artificiale per agenti sviluppata su chip e software cinesi.",
+      "usa": "termine",
+      "pronuncia": "Scing Quàttro"
+    },
+    {
+      "termine": "Ascend 910C",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Processore per calcoli di intelligenza artificiale prodotto come alternativa ai componenti commerciali più diffusi.",
+      "usa": "termine",
+      "pronuncia": "Ascènd nòve cènto dièci ci"
+    },
+    {
+      "termine": "MindSpore",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Programma di base che gestisce e coordina l'addestramento dei modelli su cluster di schede dedicate.",
+      "usa": "termine",
+      "pronuncia": "Màind Spòr"
+    },
+    {
+      "termine": "TeleGym",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Piattaforma in cui i modelli si allenano a compiere azioni reali e a verificare i propri risultati.",
+      "usa": "termine",
+      "pronuncia": "Tèle Gim"
+    },
+    {
+      "termine": "DSpark",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Metodo di scrittura rapida che propone blocchi interi di parole controllandoli tutti insieme anziché uno alla volta.",
+      "usa": "spiegazione",
+      "pronuncia": "Di Spàrk"
+    }
+  ],
+  "soggetto_immagine": "a computer chip connected to multiple branched pathways and stacked memory blocks",
+  "hashtag": [
+    "AI",
+    "Xing4",
+    "Ascend910C",
+    "MindSpore",
+    "AgentiAI"
+  ]
+}

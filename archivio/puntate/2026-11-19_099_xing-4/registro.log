@@ -1,0 +1,94 @@
+[03:34:56] ===== Avvio 2026-11-19 03:34 =====
+[03:34:57] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:34:58]    liste trovate: 2026-11-18 (39 paper), 2026-11-17 (42 paper), 2026-11-16 (40 paper), 2026-11-13 (34 paper), 2026-11-12 (21 paper)
+[03:34:58]    provo 2611.22115 (150 voti, lista del 2026-11-18): TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips
+[03:34:58] ✔ Scelta e lettura del paper — 2611.22115 · 150 voti · arxiv-html · 6959 parole utili
+[03:34:58] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:34:58] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Model Architecture and De
+[03:45:29]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:45:59]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:46:42] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:47:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:47:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:48:06] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:48:07]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:48:28]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:48:55] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:48:57]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:49:36]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:50:04] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[03:50:25] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:51:02] ✔ Scheda dei fatti — Xing 4 · 3 risultati · 5 termini
+[03:51:02] ▶ Dialogo — puntata #99
+[03:51:19] ✔ Dialogo — 35 battute, 587 parole
+[03:51:20] ▶ Controlli e correzioni
+[03:51:20]    giro 1: nessun problema (587 parole, massimo 736)
+[03:51:20] ✔ Controlli e correzioni — nessun problema residuo
+[03:51:20] ▶ Titolo, descrizione, articolo — titolo
+[03:51:34] ▶ Titolo, descrizione, articolo — descrizione
+[03:52:08] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:53:06] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #99 - Xing 4: come addestrare agenti aut» · articolo 990 parole
+[03:53:06] ▶ Copertina
+[03:53:06]    limite al minuto raggiunto, aspetto 30 secondi
+[03:53:37]    limite al minuto raggiunto, aspetto 30 secondi
+[03:54:07]    limite al minuto raggiunto, aspetto 30 secondi
+[03:54:37] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:54:37]    limite al minuto raggiunto, aspetto 30 secondi
+[03:55:07]    limite al minuto raggiunto, aspetto 30 secondi
+[03:55:37]    limite al minuto raggiunto, aspetto 30 secondi
+[03:56:08] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:56:15] ✔ Copertina — disegnata da Gemini
+[03:56:15] ▶ Voce
+[03:56:15] ▶ Voce — turno 1 di 35 (Carlo)
+[03:56:25]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:56:29] ▶ Voce — turno 2 di 35 (Arianna)
+[03:56:43] ▶ Voce — turno 3 di 35 (Carlo)
+[03:56:57] ▶ Voce — turno 4 di 35 (Arianna)
+[03:57:11] ▶ Voce — turno 5 di 35 (Carlo)
+[03:57:21]    limite al minuto raggiunto, aspetto 38 secondi
+[03:58:03] ▶ Voce — turno 6 di 35 (Arianna)
+[03:58:18] ▶ Voce — turno 7 di 35 (Carlo)
+[03:58:32] ▶ Voce — turno 8 di 35 (Arianna)
+[03:58:45] ▶ Voce — turno 9 di 35 (Carlo)
+[03:59:00] ▶ Voce — turno 10 di 35 (Arianna)
+[03:59:14] ▶ Voce — turno 11 di 35 (Carlo)
+[03:59:28] ▶ Voce — turno 12 di 35 (Arianna)
+[03:59:42] ▶ Voce — turno 13 di 35 (Carlo)
+[03:59:53] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:00:03]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:00:05] ▶ Voce — turno 14 di 35 (Arianna)
+[04:00:19] ▶ Voce — turno 15 di 35 (Carlo)
+[04:00:31] ▶ Voce — turno 16 di 35 (Arianna)
+[04:00:44] ▶ Voce — turno 17 di 35 (Carlo)
+[04:00:55]    limite al minuto raggiunto, aspetto 5 secondi
+[04:01:00]    limite al minuto raggiunto, aspetto 59 secondi
+[04:02:01] ▶ Voce — turno 18 di 35 (Arianna)
+[04:02:14] ▶ Voce — turno 19 di 35 (Carlo)
+[04:02:27] ▶ Voce — turno 20 di 35 (Arianna)
+[04:02:40] ▶ Voce — turno 21 di 35 (Carlo)
+[04:02:52] ▶ Voce — turno 22 di 35 (Arianna)
+[04:03:05] ▶ Voce — turno 23 di 35 (Carlo)
+[04:03:18] ▶ Voce — turno 24 di 35 (Arianna)
+[04:03:29] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:03:39]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:03:42] ▶ Voce — turno 25 di 35 (Carlo)
+[04:03:56] ▶ Voce — turno 26 di 35 (Arianna)
+[04:04:10] ▶ Voce — turno 27 di 35 (Carlo)
+[04:04:24] ▶ Voce — turno 28 di 35 (Arianna)
+[04:04:38] ▶ Voce — turno 29 di 35 (Carlo)
+[04:04:51] ▶ Voce — turno 30 di 35 (Arianna)
+[04:05:06] ▶ Voce — turno 31 di 35 (Carlo)
+[04:05:19] ▶ Voce — turno 32 di 35 (Arianna)
+[04:05:33] ▶ Voce — turno 33 di 35 (Carlo)
+[04:05:47] ▶ Voce — turno 34 di 35 (Arianna)
+[04:06:01] ▶ Voce — turno 35 di 35 (Carlo)
+[04:06:15]    controllo voci: Carlo ~127 Hz, Arianna ~172 Hz, tutto in ordine
+[04:06:16] ✔ Voce — 35 turni, una voce per richiesta + frase finale
+[04:06:16] ▶ Montaggio audio
+[04:06:22] ✔ Montaggio audio — 4.4 minuti in tutto, voce 3.7 minuti, 159 parole al minuto
+[04:06:23] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:06:23] ▶ Consegna su Telegram
+[04:06:32] ✔ Consegna su Telegram — 5 file inviati
+[04:06:32] ▶ Registro e chiusura
+[04:06:32] Richieste al modello di testo: 9 (usata anche la chiave a pagamento)
+[04:06:32] memoria video non misurata (nvidia-smi assente)
