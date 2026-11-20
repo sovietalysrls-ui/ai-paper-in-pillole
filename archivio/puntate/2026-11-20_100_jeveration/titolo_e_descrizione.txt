@@ -1,0 +1,17 @@
+AI Paper in Pillole #100 - Jeveration: come l'AI genera un'immagine completa in un colpo solo
+
+Un illustratore carica lo schizzo a matita di un drago dentro una tazza da tè. Vorrebbe ottenere subito una tavola a colori in stile acquerello. I modelli attuali che generano immagini impiegano molti passaggi consecutivi e risultano lenti. Produrre un'intera scena in un colpo solo rischia però di creare parti sconnesse tra loro, perché il sistema deve scegliere tutti i dettagli contemporaneamente.
+
+Il sistema Jeveration crea un'intera immagine in un solo passaggio rapido. Alla base c'è un'intelligenza artificiale capace di comprendere contemporaneamente testi scritti e immagini. Il modello viene arricchito con moduli leggeri senza essere riaddestrato da zero. Durante la creazione, tutte le posizioni della figura attingono a una variabile casuale comune. Questo legame coordina le varie zone del disegno ed evita contrasti visivi.
+
+Il tempo totale per creare un'immagine completa è di 77,8 millisecondi. Il risultato viene prodotto in una frazione infinitesima di secondo, molto più veloce del battito di ciglia. Questo approccio è 122 volte più veloce rispetto a un modello unificato precedente, risultando oltre cento volte più rapido. Come limite del sistema, la precisione geometrica sulle superfici fini risulta inferiore, a causa della suddivisione delle risorse su compiti diversi.
+
+Il paper è di Yuhe Liu, Qi Li, Shihua Zhang e Xinchao Wang.
+
+Link al paper: https://arxiv.org/abs/2611.24738
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GenerazioneImmagini #Jeveration #ComputerVision #DeepLearning

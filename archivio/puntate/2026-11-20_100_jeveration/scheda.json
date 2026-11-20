@@ -1,0 +1,131 @@
+{
+  "nome_breve": "Jeveration",
+  "problema": "I modelli attuali che generano immagini o svolgono più compiti visivi impiegano molti passaggi consecutivi e risultano lenti. Produrre un'intera scena in un colpo solo rischia però di creare parti sconnesse tra loro, perché il sistema deve scegliere tutti i dettagli contemporaneamente.",
+  "idea": "Jeveration sfrutta un modello visivo già esistente per creare un'intera immagine in un solo passaggio istantaneo. Per evitare che i dettagli vadano in contrasto tra loro, coordina tutte le parti del disegno condividendo uno stato casuale unico.",
+  "come_funziona": [
+    "Si parte da un modello visivo e linguistico già addestrato e lo si arricchisce con moduli leggeri per i nuovi compiti.",
+    "Si insegna al modello a comprendere la struttura generale delle immagini mediante predizione mascherata.",
+    "Durante la creazione, tutte le posizioni dell'immagine attingono a una variabile casuale comune per coordinarsi.",
+    "Un unico passaggio rapido calcola contemporaneamente tutti i punti della figura finale.",
+    "Lo stesso identico modello gestisce la creazione da testo, la modifica tra immagini e l'analisi geometrica."
+  ],
+  "risultati": [
+    {
+      "fatto": "Velocità di creazione delle immagini rispetto a un modello unificato precedente",
+      "numero": "122 \\times",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Oltre cento volte più veloce rispetto a modelli unificati di riferimento."
+    },
+    {
+      "fatto": "Tempo totale per creare un'immagine completa a risoluzione standard",
+      "numero": "77.8 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "L'immagine viene prodotta in una frazione infinitesima di secondo, molto più veloce del battito di ciglia."
+    },
+    {
+      "fatto": "Valutazione della qualità e fedeltà visiva nella generazione da testo",
+      "numero": "0.74",
+      "prima": "",
+      "scala": "su 1",
+      "in_pratica": "Raggiunge un'alta precisione nel seguire le istruzioni fornite nel testo."
+    },
+    {
+      "fatto": "Tempo richiesto per elaborare una richiesta di modifica o controllo da immagine a immagine",
+      "numero": "91.7 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Modifica o adatta un'immagine esistente in meno di un decimo di secondo."
+    }
+  ],
+  "limiti": [
+    "Se si esclude lo stato casuale condiviso, il calcolo parallelo produce parti slegate e visivamente incompatibili.",
+    "La precisione geometrica sulle superfici fini risulta inferiore, a causa della suddivisione delle risorse su compiti diversi."
+  ],
+  "esempio_concreto": "Un illustratore carica lo schizzo a matita di un drago dentro una tazza da tè e ottiene all'istante una tavola a colori in stile acquerello senza alcuna attesa.",
+  "perche_ti_riguarda": "Presto la creazione e la modifica istantanea di immagini e contenuti grafici potranno avvenire in tempo reale senza dover aspettare secondi per ogni singolo fotogramma.",
+  "gancio": "Generare un'illustrazione complessa come una fenice di vetro colorato richiede di solito decine di passaggi e diversi secondi, ma oggi un unico modello riesce a sfornarla in appena 78 millisecondi.",
+  "termini": [
+    {
+      "termine": "Jeveration",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il nuovo sistema che genera immagini complete e predizioni visive in un solo passaggio rapido.",
+      "usa": "termine",
+      "pronuncia": "Gev-er-èis-cion"
+    },
+    {
+      "termine": "Qwen3.5-4B",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello linguistico e visivo di base, dotato di quattro miliardi di parametri.",
+      "usa": "termine",
+      "pronuncia": "Cuèn tre punto cinque quattro bi"
+    },
+    {
+      "termine": "VLM",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language Model",
+      "significato": "Modello visione-linguaggio",
+      "spiegazione": "Un'intelligenza artificiale capace di comprendere contemporaneamente testi scritti e immagini.",
+      "usa": "spiegazione",
+      "pronuncia": "vi elle emme"
+    },
+    {
+      "termine": "LoRA",
+      "tipo": "sigla",
+      "espansione_inglese": "Low-Rank Adaptation",
+      "significato": "Adattamento a basso rango",
+      "spiegazione": "Tecnica efficiente per adattare un modello aggiungendo pochi parametri senza riaddestrarlo da zero.",
+      "usa": "spiegazione",
+      "pronuncia": "Lò-ra"
+    },
+    {
+      "termine": "TA-TiTok",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modulo compatto che trasforma le immagini in una serie di tasselli digitali sintetici.",
+      "usa": "termine",
+      "pronuncia": "Ti A Ti-Tòk"
+    },
+    {
+      "termine": "GenEval",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un test di riferimento standard che valuta la fedeltà delle immagini generate rispetto alle istruzioni testuali.",
+      "usa": "termine",
+      "pronuncia": "Gèn-I-val"
+    },
+    {
+      "termine": "NYUv2",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un insieme di dati ed esempi usato per misurare quanto bene un modello comprende gli ambienti interni.",
+      "usa": "termine",
+      "pronuncia": "Enne I U vi due"
+    },
+    {
+      "termine": "HPSv2.1",
+      "tipo": "sigla",
+      "espansione_inglese": "Human Preference Score version 2.1",
+      "significato": "Punteggio di preferenza umana versione 2.1",
+      "spiegazione": "Un parametro che misura quanto un'immagine risulti gradevole e convincente secondo il gusto delle persone.",
+      "usa": "spiegazione",
+      "pronuncia": "Acca Pi Esse vi due punto uno"
+    }
+  ],
+  "soggetto_immagine": "a lightning bolt striking an empty photo frame to reveal an instant picture",
+  "hashtag": [
+    "AI",
+    "GenerazioneImmagini",
+    "Jeveration",
+    "ComputerVision",
+    "DeepLearning"
+  ]
+}
