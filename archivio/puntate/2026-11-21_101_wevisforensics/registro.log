@@ -1,0 +1,107 @@
+[03:16:49] ===== Avvio 2026-11-21 03:16 =====
+[03:16:50] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:51]    liste trovate: 2026-11-20 (50 paper), 2026-11-19 (50 paper), 2026-11-18 (39 paper), 2026-11-17 (42 paper), 2026-11-16 (40 paper)
+[03:16:51]    provo 2611.21373 (49 voti, lista del 2026-11-20): WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detect
+[03:16:51] ✔ Scelta e lettura del paper — 2611.21373 · 49 voti · arxiv-html · 7260 parole utili
+[03:16:51] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:51] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + WeVisForensics Agent Fram
+[03:19:58] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:00]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:21]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:25:57] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:25:58]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:19]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:42] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:27:15] ✔ Scheda dei fatti — WeVisForensics · 3 risultati · 5 termini
+[03:27:16] ▶ Dialogo — puntata #101
+[03:28:32] ✔ Dialogo — 57 battute, 693 parole
+[03:28:33] ▶ Controlli e correzioni
+[03:28:33]    giro 1: nessun problema (693 parole, massimo 736)
+[03:28:33] ✔ Controlli e correzioni — nessun problema residuo
+[03:28:33] ▶ Titolo, descrizione, articolo — titolo
+[03:29:04] ▶ Titolo, descrizione, articolo — descrizione
+[03:29:54] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:32:01] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #101 - WeVisForensics: come una squadra » · articolo 722 parole
+[03:32:01] ▶ Copertina
+[03:32:01] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:32:02]    limite al minuto raggiunto, aspetto 30 secondi
+[03:32:32] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:32:41] ✔ Copertina — disegnata da Gemini
+[03:32:42] ▶ Voce
+[03:32:42] ▶ Voce — turno 1 di 57 (Arianna)
+[03:32:52]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:32:56] ▶ Voce — turno 2 di 57 (Carlo)
+[03:33:09] ▶ Voce — turno 3 di 57 (Arianna)
+[03:33:23] ▶ Voce — turno 4 di 57 (Carlo)
+[03:33:37] ▶ Voce — turno 5 di 57 (Arianna)
+[03:33:50] ▶ Voce — turno 6 di 57 (Carlo)
+[03:34:03] ▶ Voce — turno 7 di 57 (Arianna)
+[03:34:17] ▶ Voce — turno 8 di 57 (Carlo)
+[03:34:30] ▶ Voce — turno 9 di 57 (Arianna)
+[03:34:44] ▶ Voce — turno 10 di 57 (Carlo)
+[03:34:57] ▶ Voce — turno 11 di 57 (Arianna)
+[03:35:08] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:35:18]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:35:21] ▶ Voce — turno 12 di 57 (Carlo)
+[03:35:34] ▶ Voce — turno 13 di 57 (Arianna)
+[03:35:46] ▶ Voce — turno 14 di 57 (Carlo)
+[03:35:59] ▶ Voce — turno 15 di 57 (Arianna)
+[03:36:10]    limite al minuto raggiunto, aspetto 49 secondi
+[03:37:01] ▶ Voce — turno 16 di 57 (Carlo)
+[03:37:14] ▶ Voce — turno 17 di 57 (Arianna)
+[03:37:27] ▶ Voce — turno 18 di 57 (Carlo)
+[03:37:40] ▶ Voce — turno 19 di 57 (Arianna)
+[03:37:53] ▶ Voce — turno 20 di 57 (Carlo)
+[03:38:06] ▶ Voce — turno 21 di 57 (Arianna)
+[03:38:19] ▶ Voce — turno 22 di 57 (Carlo)
+[03:38:29] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:38:39]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:38:42] ▶ Voce — turno 23 di 57 (Arianna)
+[03:38:56] ▶ Voce — turno 24 di 57 (Carlo)
+[03:39:10] ▶ Voce — turno 25 di 57 (Arianna)
+[03:39:23] ▶ Voce — turno 26 di 57 (Carlo)
+[03:39:36] ▶ Voce — turno 27 di 57 (Arianna)
+[03:39:51] ▶ Voce — turno 28 di 57 (Carlo)
+[03:40:04] ▶ Voce — turno 29 di 57 (Arianna)
+[03:40:17] ▶ Voce — turno 30 di 57 (Carlo)
+[03:40:30] ▶ Voce — turno 31 di 57 (Arianna)
+[03:40:43] ▶ Voce — turno 32 di 57 (Carlo)
+[03:40:57] ▶ Voce — turno 33 di 57 (Arianna)
+[03:41:10] ▶ Voce — turno 34 di 57 (Carlo)
+[03:41:23] ▶ Voce — turno 35 di 57 (Arianna)
+[03:41:37] ▶ Voce — turno 36 di 57 (Carlo)
+[03:41:50] ▶ Voce — turno 37 di 57 (Arianna)
+[03:42:04] ▶ Voce — turno 38 di 57 (Carlo)
+[03:42:18] ▶ Voce — turno 39 di 57 (Arianna)
+[03:42:32] ▶ Voce — turno 40 di 57 (Carlo)
+[03:42:46] ▶ Voce — turno 41 di 57 (Arianna)
+[03:43:00] ▶ Voce — turno 42 di 57 (Carlo)
+[03:43:14] ▶ Voce — turno 43 di 57 (Arianna)
+[03:43:27] ▶ Voce — turno 44 di 57 (Carlo)
+[03:43:41] ▶ Voce — turno 45 di 57 (Arianna)
+[03:43:54] ▶ Voce — turno 46 di 57 (Carlo)
+[03:44:07] ▶ Voce — turno 47 di 57 (Arianna)
+[03:44:20] ▶ Voce — turno 48 di 57 (Carlo)
+[03:44:34] ▶ Voce — turno 49 di 57 (Arianna)
+[03:44:47] ▶ Voce — turno 50 di 57 (Carlo)
+[03:45:00] ▶ Voce — turno 51 di 57 (Arianna)
+[03:45:14] ▶ Voce — turno 52 di 57 (Carlo)
+[03:45:28] ▶ Voce — turno 53 di 57 (Arianna)
+[03:45:42] ▶ Voce — turno 54 di 57 (Carlo)
+[03:45:55] ▶ Voce — turno 55 di 57 (Arianna)
+[03:46:08] ▶ Voce — turno 56 di 57 (Carlo)
+[03:46:21] ▶ Voce — turno 57 di 57 (Arianna)
+[03:46:37] ⚠ voce sospetta per Carlo (186 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:46:37] ▶ Voce — rifaccio turno_030_corpo_carlo.wav
+[03:46:50] ⚠ voce sospetta per Carlo (158 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:46:50] ▶ Voce — rifaccio turno_056_corpo_carlo.wav
+[03:47:04]    controllo voci: Carlo ~121 Hz, Arianna ~173 Hz, tutto in ordine
+[03:47:04] ✔ Voce — 57 turni, una voce per richiesta + frase finale
+[03:47:04] ▶ Montaggio audio
+[03:47:11] ✔ Montaggio audio — 5.7 minuti in tutto, voce 5.0 minuti, 139 parole al minuto
+[03:47:12] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:47:12] ▶ Consegna su Telegram
+[03:47:21] ✔ Consegna su Telegram — 5 file inviati
+[03:47:21] ▶ Registro e chiusura
+[03:47:21] Richieste al modello di testo: 9
+[03:47:21] memoria video non misurata (nvidia-smi assente)

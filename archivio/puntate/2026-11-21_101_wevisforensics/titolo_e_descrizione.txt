@@ -1,0 +1,17 @@
+AI Paper in Pillole #101 - WeVisForensics: come una squadra di detective AI smaschera i video falsi
+
+In un video condiviso in rete, un testo scritto a mano appare perfetto all'inizio. A metà riproduzione la scrittura si deforma soltanto per un secondo. I metodi attuali per identificare i video creati dall'intelligenza artificiale ignorano spesso questi dettagli piccoli o temporanei. Inoltre, i sistemi rigidi non sanno adattare l'analisi al tipo di filmato.
+
+WeVisForensics introduce un investigatore principale guidato da intelligenza artificiale. Questo investigatore coordina una squadra di ispettori specializzati in vari aspetti visivi e sonori. L'investigatore analizza il filmato e decide quali ispettori attivare e su quali secondi concentrarsi. Gli esperti controllano dettagli specifici come la fisica, il testo a schermo o l'audio. L'investigatore impara rapidamente dalle interazioni, mentre gli ispettori aggiornano più lentamente le proprie regole. Quando raccoglie abbastanza prove, l'investigatore conclude l'analisi fornendo un verdetto motivato.
+
+Il sistema raggiunge un'accuratezza media del 95,2 per cento. Riconosce quasi la totalità dei video creati artificialmente, superando i sistemi precedenti. L'accuratezza sale al 97,5 per cento quando analizza video creati da modelli mai visti. Mantiene un'efficacia quasi perfetta anche con strumenti del tutto nuovi. Un limite riguarda l'aggiornamento continuo della libreria di ispettori, che rappresenta la voce di costo principale durante l'addestramento.
+
+Il paper è di Yipeng Du, Yuxi Li, Ying Zhang, Chong Sun, Chen Li, Jing Lyu e Ying Tai.
+
+Link al paper: https://arxiv.org/abs/2611.21373
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #DeepfakeVideo #SicurezzaDigitale #IntelligenzaArtificiale #ComputerVision

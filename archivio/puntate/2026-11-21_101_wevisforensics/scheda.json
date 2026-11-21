@@ -1,0 +1,97 @@
+{
+  "nome_breve": "WeVisForensics",
+  "problema": "I metodi attuali per identificare i video creati dall'intelligenza artificiale spesso ignorano difetti piccoli o temporanei. Inoltre, i sistemi rigidi non sanno adattare l'analisi al tipo di filmato e non riescono a migliorare le capacità dei propri esperti interni.",
+  "idea": "WeVisForensics introduce un investigatore principale guidato da intelligenza artificiale che coordina una squadra di ispettori specializzati in vari aspetti visivi e sonori. L'investigatore impara dove e cosa cercare, e l'esperienza condivisa fa evolvere nel tempo gli ispettori stessi.",
+  "come_funziona": [
+    "L'investigatore principale analizza il video e decide quali ispettori specializzati attivare e su quali secondi concentrarsi.",
+    "Gli ispettori analizzano dettagli specifici come l'aspetto visivo, le leggi della fisica, il testo a schermo o l'audio.",
+    "L'investigatore impara rapidamente dalle interazioni, mentre gli ispettori aggiornano più lentamente le proprie regole interne.",
+    "L'investigatore decide quando ha raccolto abbastanza prove e conclude l'ispezione fornendo un verdetto motivato."
+  ],
+  "risultati": [
+    {
+      "fatto": "Accuratezza media complessiva nel rilevare video generati da intelligenza artificiale in vari scenari di prova.",
+      "numero": "95.2%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riconosce quasi la totalità dei video creati artificialmente, superando i sistemi precedenti."
+    },
+    {
+      "fatto": "Accuratezza nel rilevamento di video falsi provenienti da modelli mai visti durante l'addestramento.",
+      "numero": "97.5%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Mantiene un'efficacia quasi perfetta anche quando analizza video generati da strumenti del tutto nuovi."
+    },
+    {
+      "fatto": "Riduzione del numero di chiamate necessarie agli ispettori rispetto al modello di partenza.",
+      "numero": "12.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Lancia meno controlli superflui, arrivando alla conclusione in modo più diretto e rapido."
+    }
+  ],
+  "limiti": [
+    "Il continuo aggiornamento della libreria di ispettori rappresenta la voce di costo computazionale principale durante l'addestramento.",
+    "Aggiornare i sotto-agenti troppo frequentemente durante la raccolta dati rischia di peggiorare le prestazioni sui video mai visti prima.",
+    "Gli strumenti dedicati all'audio e alla lettura automatica dei testi rimangono fissi e non si evolvono insieme agli altri."
+  ],
+  "esempio_concreto": "In un filmato condiviso in rete, un testo manoscritto appare perfetto all'inizio ma si deforma per un singolo secondo a metà riproduzione. L'investigatore richiede un controllo mirato della scrittura e individua immediatamente la falsificazione visiva.",
+  "perche_ti_riguarda": "I video generati da intelligenza artificiale stanno diventando sempre più realistici e difficili da distinguere a occhio nudo. Questo sistema permette di verificare i filmati trovando le prove concrete dei difetti, aiutando a contrastare la disinformazione.",
+  "gancio": "Un getto di vernice che cambia colore all'improvviso o una parola scritta a mano che si deforma soltanto per un secondo. Sono questi microscopici indizi che rivelano se un video è stato creato da un'intelligenza artificiale.",
+  "termini": [
+    {
+      "termine": "WeVisForensics",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema basato su agenti intelligenti per analizzare ed evidenziare le falsificazioni nei video.",
+      "usa": "termine",
+      "pronuncia": "Uì Vis Forènsiks"
+    },
+    {
+      "termine": "DTPO",
+      "tipo": "sigla",
+      "espansione_inglese": "Dual-Timescale Policy Optimization",
+      "significato": "ottimizzazione della strategia a due scale temporali",
+      "spiegazione": "L'algoritmo che fa evolvere l'investigatore principale in modo rapido e gli ispettori più lentamente.",
+      "usa": "spiegazione",
+      "pronuncia": "di ti pi o"
+    },
+    {
+      "termine": "FSL",
+      "tipo": "sigla",
+      "espansione_inglese": "Forensic Sub-agent Library",
+      "significato": "libreria di sotto-agenti forensi",
+      "spiegazione": "L'insieme degli ispettori specializzati nell'analisi di dettagli specifici come fisica, testo e audio.",
+      "usa": "spiegazione",
+      "pronuncia": "effe esse elle"
+    },
+    {
+      "termine": "ForenCue-30K",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La banca dati con migliaia di annotazioni dettagliate usata per addestrare i vari agenti del sistema.",
+      "usa": "spiegazione",
+      "pronuncia": "Forèn Kiù trenta kà"
+    },
+    {
+      "termine": "PaddleOCR",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno strumento software per leggere ed estrarre automaticamente il testo dalle immagini.",
+      "usa": "spiegazione",
+      "pronuncia": "Pàddel o ci erre"
+    }
+  ],
+  "soggetto_immagine": "a film strip with a magnifying glass zooming into a single modified frame",
+  "hashtag": [
+    "AI",
+    "DeepfakeVideo",
+    "SicurezzaDigitale",
+    "IntelligenzaArtificiale",
+    "ComputerVision"
+  ]
+}
