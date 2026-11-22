@@ -1,0 +1,104 @@
+{
+  "nome_breve": "Mind2Act World",
+  "problema": "Oggi quando un robot fallisce un compito, non è chiaro se abbia sbagliato a ragionare o se sia stato goffo nei movimenti. I test attuali valutano queste capacità insieme o del tutto separate, senza misurare come il robot sappia adattare le azioni alle risposte dell'ambiente.",
+  "idea": "Un nuovo banco di prova virtuale scompone la valutazione in tre viste distinte: solo ragionamento, solo esecuzione fisica e la loro unione continua. In questo modo si scopre esattamente in quale passaggio un sistema robotico fallisce.",
+  "come_funziona": [
+    "I modelli controllano due bracci robotici simulati su un tavolo di lavoro per affrontare trenta compiti diversi.",
+    "I compiti sono divisi tra prove di memoria visiva, prove di pura destrezza fisica e prove miste a circuito chiuso.",
+    "Ciascun esercizio viene proposto su tre livelli di difficoltà sia su banchi ordinati sia in ambienti disordinati e con luci variabili.",
+    "Un sistema diagnostico analizza gli errori e identifica la causa principale del fallimento per ciascun tentativo."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo del miglior modello nei compiti combinati che richiedono di unire ragionamento e azione",
+      "numero": "12.0%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il robot migliore riesce a completare il compito poco più di una volta su dieci quando deve coordinare pensiero e movimento continuo."
+    },
+    {
+      "fatto": "Tasso di successo del miglior modello nei compiti di solo ragionamento basato su osservazioni passate",
+      "numero": "52.7%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quando deve soltanto ragionare e ricordare cosa è successo senza doversi coordinare al volo, il sistema supera la prova circa la metà delle volte."
+    },
+    {
+      "fatto": "Tasso di successo del miglior modello nei compiti di sola esecuzione fisica e tempestiva",
+      "numero": "39.0%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Nelle prove di sola precisione meccanica, il modello ha successo circa quattro volte su dieci."
+    },
+    {
+      "fatto": "Tasso di successo massimo ottenuto dalle policy end-to-end nei compiti combinati",
+      "numero": "3.6%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "I modelli addestrati a collegare direttamente sensori e motori falliscono quasi sempre, riuscendo meno di quattro volte su cento."
+    }
+  ],
+  "limiti": [
+    "I test sono stati svolti unicamente all'interno di un simulatore al computer, senza alcuna verifica su robot fisici reali.",
+    "La simulazione viene messa in pausa durante i calcoli del modello, misurando la prontezza nel tempo virtuale e non in tempo reale.",
+    "Il sistema valuta solo bracci da banco con pinze parallele, escludendo mani articolate, basi mobili o robot umanoidi."
+  ],
+  "esempio_concreto": "Un robot da cucina che prepara una ricetta memorizzata: versa gli ingredienti nella sequenza corretta e deve abbassare la fiamma nell'istante esatto in cui il sensore misura ottanta gradi.",
+  "perche_ti_riguarda": "Prima di poter accogliere robot aiutanti nelle case o negli ospedali, è fondamentale capire perché commettono errori anche quando sembrano aver capito cosa fare.",
+  "gancio": "Un robot può ricordare perfettamente cosa deve fare ed essere capace di muovere le braccia con precisione, ma fallire quasi sempre appena deve adattare i movimenti a ciò che vede accadere.",
+  "termini": [
+    {
+      "termine": "Isaac Sim",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un software di simulazione realistica per progettare e collaudare robot in ambienti virtuali.",
+      "usa": "termine",
+      "pronuncia": "Àisac Sim"
+    },
+    {
+      "termine": "ARX X5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di braccio robotico a pinza utilizzato nella simulazione bimanuale del test.",
+      "usa": "termine",
+      "pronuncia": "A Erre Ics Ics Cinque"
+    },
+    {
+      "termine": "GPT-6 Astra",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale multimodale più avanzato tra quelli valutati nello studio.",
+      "usa": "termine",
+      "pronuncia": "Gi Pi Ti sèi Àstra"
+    },
+    {
+      "termine": "VLAs",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision-Language-Action models",
+      "significato": "modelli di visione, linguaggio e azione",
+      "spiegazione": "Modelli di intelligenza artificiale che elaborano immagini e parole per produrre direttamente movimenti fisici del robot.",
+      "usa": "spiegazione",
+      "pronuncia": "vi elle a"
+    },
+    {
+      "termine": "WAMs",
+      "tipo": "sigla",
+      "espansione_inglese": "World-Action Models",
+      "significato": "modelli del mondo e dell'azione",
+      "spiegazione": "Sistemi che prevedono le conseguenze fisiche delle azioni nell'ambiente prima di inviare comandi al robot.",
+      "usa": "spiegazione",
+      "pronuncia": "vu a emme"
+    }
+  ],
+  "soggetto_immagine": "two robotic arms over a workbench assembling a small toy structure",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "ManipolazioneRobotica",
+    "IntelligenzaIncarnata",
+    "Simulazione"
+  ]
+}

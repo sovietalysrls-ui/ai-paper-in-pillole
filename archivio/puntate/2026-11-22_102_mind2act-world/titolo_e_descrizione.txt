@@ -1,0 +1,17 @@
+AI Paper in Pillole #102 - Mind2Act World: come capire se un robot sbaglia a pensare o a muoversi
+
+Un robot da cucina prepara una ricetta memorizzata. Versa gli ingredienti nell'ordine corretto. Deve anche abbassare la fiamma nell'istante esatto in cui un sensore misura ottanta gradi. Quando il robot fallisce, spesso non si capisce il motivo. Potrebbe aver ragionato male oppure potrebbe essere stato goffo nei movimenti. Le valutazioni attuali non distinguono queste due capacità.
+
+I ricercatori propongono un banco di prova virtuale che scompone le abilità del robot. Due bracci simulati affrontano trenta compiti differenti su un tavolo da lavoro. I test separano la memoria visiva, la pura destrezza fisica e l'azione coordinata continua. Ciascun esercizio viene proposto su banchi ordinati oppure in scenari disordinati con luci variabili. Un programma diagnostico esamina gli errori e individua la causa principale di ogni fallimento.
+
+Nelle prove di solo ragionamento, il modello migliore ottiene il 52,7 per cento di successo, completando la prova circa la metà delle volte. Quando deve coordinare pensiero e movimento continuo, il risultato scende al 12 per cento, riuscendo poco più di una volta su dieci. Come limite, tutti i test si sono svolti all'interno di una simulazione al computer, senza alcuna prova su robot fisici reali.
+
+Il paper è di Yuzhi Huang, Jie Wu, Fanding Huang e altri 40 autori.
+
+Link al paper: https://arxiv.org/abs/2611.26444
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #ManipolazioneRobotica #IntelligenzaIncarnata #Simulazione
