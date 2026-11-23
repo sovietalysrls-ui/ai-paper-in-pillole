@@ -1,0 +1,17 @@
+AI Paper in Pillole #103 - WeMM-Video: quando l'AI impara a guardare e ascoltare i video insieme
+
+Durante una diretta streaming di vendita, un commerciante descrive un oggetto a voce. Un sistema di intelligenza artificiale deve verificare se la spiegazione corrisponde al prodotto mostrato a schermo. I modelli attuali faticano a comprendere contemporaneamente audio e video nei filmati. I dati per insegnare a ragionare su immagini e suoni insieme sono rari. I modelli rischiano anche di ripetere le stesse parole all'infinito.
+
+Gli autori hanno creato WeMM-Video. Questa famiglia di modelli elabora insieme testo, immagini, audio e video. Il sistema divide l'audio in piccole finestre temporali di 0,1 secondi. L'utente può scegliere tra risposte immediate o un ragionamento approfondito passo dopo passo. Il gruppo di ricerca usa un metodo per trasferire le capacità da più modelli esperti a un unico modello. Applica inoltre una tecnica specifica per evitare che il sistema ripeta le stesse frasi senza fermarsi.
+
+Il 45,4% del materiale d'addestramento unisce contemporaneamente suoni e immagini. Quasi la metà di tutti i dati combina la vista con l'udito. Il 37,7% dei dati serve a insegnare al modello a spiegare a parole ciò che vede e sente. Come limite, il modello di base manca nativamente di una percezione acustica diretta.
+
+Il paper è di Changli Tang, Jie Yang, Tianyi Wang e altri 9 autori.
+
+Link al paper: https://arxiv.org/abs/2611.26409
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #WeMMVideo #OmniModal #VideoUnderstanding #OpenSource

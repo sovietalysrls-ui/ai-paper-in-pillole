@@ -1,0 +1,107 @@
+{
+  "nome_breve": "WeMM-Video",
+  "problema": "I modelli attuali di intelligenza artificiale faticano a comprendere contemporaneamente audio e video nei filmati. Inoltre, i dati per insegnare al sistema a ragionare su immagini e suoni insieme sono rari e i modelli rischiano di ripetere le stesse parole all'infinito.",
+  "idea": "Gli autori hanno creato WeMM-Video, una famiglia di modelli open-source capaci di elaborare insieme testo, immagini, audio e video. Il sistema offre sia risposte veloci dirette, sia una modalità di ragionamento approfondito passo dopo passo.",
+  "come_funziona": [
+    "Gli audio vengono campionati a 16.000 Hz e convertiti in 10 token al secondo con finestre temporali di 0,1 secondi.",
+    "Il modello viene pre-addestrato su un enorme corpus multimodale per apprendere la relazione tra vista e udito.",
+    "La fase di post-addestramento usa la distillazione da più modelli esperti e l'apprendimento per rinforzo.",
+    "Viene applicata una tecnica specifica per eliminare le risposte ripetitive ed infinite.",
+    "Il sistema permette di scegliere tra risposte immediate a bassa latenza e un ragionamento esteso e dettagliato."
+  ],
+  "risultati": [
+    {
+      "fatto": "Quota di dati audio-visivi congiunti presenti nel materiale complessivo di addestramento",
+      "numero": "45.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi la metà di tutto il materiale d'addestramento unisce contemporaneamente suoni e immagini."
+    },
+    {
+      "fatto": "Proporzione dei dati dedicati ai compiti di descrizione e didascalia dei contenuti",
+      "numero": "37.7%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Oltre un terzo dei dati serve a insegnare al modello a spiegare a parole ciò che vede e sente."
+    },
+    {
+      "fatto": "Dimensione totale dei token multimodali elaborati durante il pre-addestramento",
+      "numero": "1.2 trillion (T)",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un enorme volume di informazioni multimodali elaborato per creare le basi della conoscenza."
+    }
+  ],
+  "limiti": [
+    "Il modello di base manca nativamente di una percezione acustica diretta.",
+    "I dati verificabili sul ragionamento audio-visivo sono naturalmente scarsi in natura.",
+    "I modelli di base mostrano una tendenza non trascurabile alla decodifica ripetitiva e infinita."
+  ],
+  "esempio_concreto": "Analizzare una diretta streaming di e-commerce per verificare in tempo reale se quello che il venditore sta dicendo a voce corrisponde esattamente al prodotto mostrato a schermo.",
+  "perche_ti_riguarda": "Permette di creare assistenti virtuali in grado di comprendere i video completi di audio che condividiamo, migliorando la verifica dei contenuti online e il commercio elettronico.",
+  "gancio": "Un'intelligenza artificiale può guardare una diretta streaming e capire al volo se la voce del venditore descrive davvero il prodotto mostrato nel video.",
+  "termini": [
+    {
+      "termine": "WeMM-Video",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Famiglia di modelli di intelligenza artificiale open-source per la comprensione di audio e video.",
+      "usa": "termine",
+      "pronuncia": "Uì Eme Eme Vìdeo"
+    },
+    {
+      "termine": "Q-Former",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Componente che comprime le caratteristiche acustiche per farle elaborare dal modello di linguaggio.",
+      "usa": "termine",
+      "pronuncia": "Chi Fòrmer"
+    },
+    {
+      "termine": "MrDPO",
+      "tipo": "sigla",
+      "espansione_inglese": "Anti-repetition Direct Preference Optimization",
+      "significato": "ottimizzazione diretta delle preferenze anti-ripetizione",
+      "spiegazione": "Tecnica usata per evitare che il modello ripeta le stesse frasi senza fermarsi.",
+      "usa": "spiegazione",
+      "pronuncia": "emme erre di pi ò"
+    },
+    {
+      "termine": "OPD",
+      "tipo": "sigla",
+      "espansione_inglese": "On-policy Preference Distillation",
+      "significato": "distillazione delle preferenze basata su politica attiva",
+      "spiegazione": "Metodo per trasferire le capacità da più modelli esperti a un unico modello.",
+      "usa": "spiegazione",
+      "pronuncia": "o pi di"
+    },
+    {
+      "termine": "WeChat",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Applicazione e piattaforma di servizi molto diffusa in Cina su cui sono stati integrati questi modelli.",
+      "usa": "termine",
+      "pronuncia": "Uì Cièt"
+    },
+    {
+      "termine": "Whisper",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modello di intelligenza artificiale specializzato nella trascrizione dell'audio.",
+      "usa": "termine",
+      "pronuncia": "Uìsper"
+    }
+  ],
+  "soggetto_immagine": "a film strip combined with sound wave lines inside a clean square frame",
+  "hashtag": [
+    "AI",
+    "WeMMVideo",
+    "OmniModal",
+    "VideoUnderstanding",
+    "OpenSource"
+  ]
+}
