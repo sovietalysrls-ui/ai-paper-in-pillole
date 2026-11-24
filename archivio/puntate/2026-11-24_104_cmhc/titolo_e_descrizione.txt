@@ -1,0 +1,17 @@
+AI Paper in Pillole #104 - cmHC: come bilanciare i flussi di dati nell'AI con la geometria
+
+Un team di ingegneri sta addestrando un grande modello di intelligenza artificiale su un server pieno di schede hardware dedicate. Durante il calcolo, la rete elabora più flussi paralleli di dati. Gestire il mescolamento tra queste informazioni è molto difficile. Se i flussi si mescolano troppo poco rimangono isolati. Se si mescolano troppo diventano identici e perdono la loro utilità.
+
+Per bilanciare questo processo i ricercatori hanno ideato la tecnica cmHC. Questo metodo stringe geometricamente lo spazio delle decisioni verso il suo interno nei primi livelli della rete. Le matrici di controllo rigide vengono sostituite con versioni più smussate. I dati si mescolano quanto basta senza aggiungere nuovi parametri da addestrare. Inoltre, gli operatori di calcolo vengono fusi direttamente sul chip hardware per velocizzare le operazioni.
+
+L'applicazione di questa tecnica mostra una riduzione della latenza fino al 44,8%, ottenendo un risparmio di tempo di quasi la metà durante l'esecuzione del modello. Nei modelli di linguaggio si registra una riduzione dell'errore di 0,0073, che significa un miglioramento netto della precisione a parità di dati usati. Tuttavia, senza la fusione degli operatori si creano rallentamenti dovuti ai frequenti accessi alla memoria.
+
+Il paper è di Haowei He, Ziwen Zhao, Chenshuo Pan e altri 10 autori.
+
+Link al paper: https://arxiv.org/abs/2611.27193
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #NeuralNetworks #DeepLearning #ModelOptimization #HyperConnections
