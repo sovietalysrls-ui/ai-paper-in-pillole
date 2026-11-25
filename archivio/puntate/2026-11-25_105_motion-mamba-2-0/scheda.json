@@ -1,0 +1,94 @@
+{
+  "nome_breve": "Motion Mamba 2.0",
+  "problema": "I sistemi attuali per muovere i robot umanoidi fanno fatica a gestire azioni lunghe e continue in tempo reale. Più l'azione prosegue, più la macchina perde il filo dei movimenti passati oppure diventa troppo lenta per rispondere all'istante a nuovi comandi.",
+  "idea": "Separare il calcolo dello spostamento complessivo del robot dai dettagli articolari di braccia e gambe, combinando questo approccio con una memoria compatta che conserva la storia dei movimenti senza appesantire l'elaborazione.",
+  "come_funziona": [
+    "Calcola prima la traiettoria generale della radice del corpo e poi adatta il movimento preciso degli arti.",
+    "Sfrutta una memoria persistente che compatta la cronologia delle azioni passate mantenendola subito accessibile.",
+    "Aggiorna la memoria interna solo quando una sequenza di movimento viene confermata e ripulita.",
+    "Ottimizza i passaggi di calcolo su scheda grafica per generare i movimenti a velocità molto elevata."
+  ],
+  "risultati": [
+    {
+      "fatto": "Il tempo necessario a generare una finestra di movimento di cinquantadue fotogrammi rispetto alla versione non ottimizzata.",
+      "numero": "276.14 ms",
+      "prima": "1685.35 ms",
+      "scala": "",
+      "in_pratica": "Reagisce in una frazione di secondo anziché richiedere quasi due secondi per calcolare la mossa."
+    },
+    {
+      "fatto": "La velocità complessiva di calcolo rispetto alla procedura standard.",
+      "numero": "6.138x",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Genera i movimenti a una velocità più di sei volte superiore rispetto a prima."
+    },
+    {
+      "fatto": "La percentuale di successo su cento prove pratiche di movimento eseguite su un robot fisico.",
+      "numero": "94%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il robot porta a termine l'azione richiesta quasi la totalità delle volte."
+    },
+    {
+      "fatto": "L'errore di posizione del corpo dopo quasi quaranta secondi di movimento continuo.",
+      "numero": "7.55 cm",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Dopo decine di secondi di camminata autonoma sbaglia il punto di arrivo di appena pochi centimetri."
+    }
+  ],
+  "limiti": [
+    "Il modello si concentra sulla locomozione e sulla postura ma non gestisce la manipolazione di oggetti.",
+    "La capacità fissa della memoria interna non può garantire il ricordo perfetto di ogni minimo dettaglio avvenuto molto indietro nel tempo."
+  ],
+  "esempio_concreto": "Un operatore guida un robot umanoide in una stanza tramite mouse e tastiera e, mentre il robot cammina, gli ordina a voce di girarsi e fare un inchino senza farlo bloccare o inciampare.",
+  "perche_ti_riguarda": "Avvicina il giorno in cui potremo interagire a voce con robot da lavoro o assistenti domestici che rispondono subito ai nostri comandi muovendosi in modo naturale e senza interruzioni.",
+  "gancio": "Controllare un robot umanoide con mouse e tastiera mentre risponde a comandi vocali al volo, camminando e gesticolando senza mai perdere il ritmo.",
+  "termini": [
+    {
+      "termine": "Motion Mamba 2.0",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di intelligenza artificiale sviluppato per far muovere gli umanoidi in tempo reale.",
+      "usa": "termine",
+      "pronuncia": "Mòscion Màmba due punto zero"
+    },
+    {
+      "termine": "PCM",
+      "tipo": "sigla",
+      "espansione_inglese": "Persistent Content Memory",
+      "significato": "memoria persistente dei contenuti",
+      "spiegazione": "Un meccanismo che memorizza in modo compatto le informazioni sui movimenti già fatti per coordinare quelli successivi.",
+      "usa": "spiegazione",
+      "pronuncia": "pi ci èmme"
+    },
+    {
+      "termine": "Unitree G1",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di robot umanoide fisico su cui sono stati collaudati i movimenti.",
+      "usa": "termine",
+      "pronuncia": "Iunitrì gi uno"
+    },
+    {
+      "termine": "Mamba-3",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un'architettura matematica creata per gestire sequenze di dati nel tempo in modo efficiente.",
+      "usa": "spiegazione",
+      "pronuncia": "Màmba tre"
+    }
+  ],
+  "soggetto_immagine": "a simple line-art robotic humanoid silhouette walking smoothly along a continuous curved path",
+  "hashtag": [
+    "AI",
+    "RoboticaUmanoide",
+    "MotionMamba",
+    "ControlloRealTime",
+    "AnimazioneRobot"
+  ]
+}

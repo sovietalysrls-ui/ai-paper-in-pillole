@@ -1,0 +1,17 @@
+AI Paper in Pillole #105 - Motion Mamba 2.0: come far muovere i robot umanoidi a lungo e in tempo reale
+
+Un operatore guida un robot umanoide in una stanza con mouse e tastiera. Mentre il robot cammina, gli ordina a voce di girarsi e fare un inchino senza farlo bloccare o inciampare. I sistemi attuali fanno fatica a gestire azioni lunghe e continue in tempo reale. Più l'azione prosegue, più la macchina perde il filo dei movimenti passati. In alternativa, il robot diventa troppo lento per rispondere all'istante ai nuovi comandi.
+
+La soluzione proposta separa il calcolo dello spostamento complessivo del corpo dai dettagli di braccia e gambe. Il sistema calcola prima la traiettoria generale della base del robot. Poi adatta il movimento preciso degli arti. Il metodo sfrutta anche una memoria compatta. Questo meccanismo conserva la cronologia delle azioni passate e la rende subito disponibile senza rallentare le elaborazioni.
+
+Il tempo per generare una sequenza di cinquantadue fotogrammi scende a 276,14 millisecondi rispetto ai 1685,35 millisecondi iniziali. In pratica il robot reagisce in una frazione di secondo anziché richiedere quasi due secondi per calcolare la mossa. Su cento prove pratiche con un robot fisico, il tasso di successo tocca il 94 per cento. Come limite, il modello si concentra su camminata e postura, ma non controlla ancora la manipolazione di oggetti.
+
+Il paper è di Yue Huang, Tianshan Zhang, Zeyu Zhang, Jayeon Kang, Akide Liu, Sungjoon Choi, Dacheng Tao e Hao Tang.
+
+Link al paper: https://arxiv.org/abs/2611.29897
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #RoboticaUmanoide #MotionMamba #ControlloRealTime #AnimazioneRobot

@@ -1,0 +1,29 @@
+<p>Un operatore siede a una scrivania con mouse e tastiera davanti a uno schermo. Nella stanza accanto, un robot umanoide cammina a passo regolare seguendo i comandi manuali. All&#x27;improvviso l&#x27;operatore preme un tasto e parla nel microfono per chiedere alla macchina di girarsi e fare un inchino. Il robot riceve l&#x27;ordine vocale, cambia traiettoria e si piega in avanti senza mai bloccarsi né perdere l&#x27;equilibrio.</p>
+<h2>La memoria corta delle macchine</h2>
+<p>Far camminare un robot umanoide per pochi secondi è un compito già visto molte volte. La vera difficoltà compare quando l&#x27;azione deve proseguire a lungo e senza pause.</p>
+<p>I sistemi di controllo attuali faticano a gestire compiti prolungati e continui in tempo reale. Più l&#x27;azione va avanti, più il computer di bordo rischia di perdere il filo dei movimenti appena compiuti. Se prova a ricordare tutto per non sbagliare, la macchina diventa troppo lenta per rispondere all&#x27;istante a un nuovo comando. Il robot finisce per esitare, inciampare oppure ignorare la richiesta di chi lo guida.</p>
+<h2>Guidare con il corpo e con la mente</h2>
+<p>Per risolvere questo problema, i ricercatori hanno creato Motion Mamba 2. Si tratta di un sistema di intelligenza artificiale sviluppato per far muovere gli umanoidi in tempo reale.</p>
+<p>L&#x27;idea alla base assomiglia al modo in cui guidiamo un&#x27;automobile nel traffico. Quando siamo al volante decidiamo la direzione generale del veicolo, mentre mani e piedi regolano volante e pedali in modo quasi automatico. Il nuovo sistema fa esattamente la stessa cosa. Separa il calcolo dello spostamento complessivo del robot dai dettagli articolari di braccia e gambe. In più, usa una memoria compatta che conserva la storia dei movimenti senza appesantire l&#x27;elaborazione.</p>
+<h2>Quattro passi per un passo sicuro</h2>
+<p>Il metodo si appoggia a un&#x27;architettura matematica creata per gestire sequenze di dati nel tempo in modo efficiente. Il processo si sviluppa attraverso passaggi precisi:</p>
+<ul>
+<li>Calcola prima la traiettoria generale del tronco del corpo. Subito dopo adatta a quella rotta i movimenti precisi di braccia e gambe.</li>
+<li>Sfrutta un meccanismo di memoria persistente che memorizza in modo compatto le informazioni sui movimenti già fatti per coordinare quelli successivi. In questo modo lo storico delle azioni resta sempre accessibile senza occupare troppo spazio.</li>
+<li>Aggiorna la memoria interna solo quando una sequenza di movimento viene confermata e ripulita da eventuali errori. Così il robot evita di trascinarsi dietro informazioni sbagliate.</li>
+<li>Ottimizza i passaggi di calcolo direttamente sulla scheda grafica del computer. Questo permette di produrre i nuovi movimenti a velocità molto elevata.</li>
+</ul>
+<h2>I risultati delle prove</h2>
+<p>I ricercatori hanno messo alla prova il modello misurando tempi, precisione e affidabilità pratica.</p>
+<p>Il primo test riguarda il tempo necessario a generare una finestra di movimento di cinquantadue fotogrammi. Rispetto alla versione precedente non ottimizzata, il tempo di elaborazione è sceso da 1685,35 millisecondi a 276,14 millisecondi. In pratica il robot reagisce in una frazione di secondo anziché richiedere quasi due secondi per calcolare la mossa.</p>
+<p>La seconda prova ha verificato l&#x27;efficacia sul campo su Unitree G1, il modello di robot umanoide fisico su cui sono stati collaudati i movimenti. Su cento prove pratiche di movimento, il sistema ha registrato una percentuale di successo del novantaquattro per cento. In pratica il robot porta a termine l&#x27;azione richiesta quasi la totalità delle volte, riuscendoci più di nove volte su dieci.</p>
+<p>Il terzo test ha valutato la precisione su traiettorie lunghe, misurando l&#x27;errore di posizione del corpo dopo quasi quaranta secondi di movimento continuo. L&#x27;errore rilevato è stato di appena 7,55 centimetri. In pratica, dopo decine di secondi di camminata autonoma, la macchina sbaglia il punto di arrivo di appena pochi centimetri.</p>
+<h2>I confini attuali</h2>
+<p>Questa tecnologia presenta ancora alcuni limiti evidenti. Il modello si concentra sulla locomozione e sulla postura del corpo, ma non gestisce la manipolazione di oggetti. Per il momento il robot può camminare o inchinarsi, ma non può afferrare una scatola o aprire una porta.</p>
+<p>Inoltre, la memoria interna ha una capienza fissa. Questo significa che non può garantire il ricordo perfetto di ogni minimo dettaglio avvenuto molto indietro nel tempo. Se un&#x27;azione dura troppo a lungo, i dettagli più vecchi finiscono per sbiadire.</p>
+<h2>Perché questa ricerca conta</h2>
+<p>Chi lavora a contatto con il pubblico o nel commercio sa quanto sia importante la fluidità nelle interazioni quotidiane. Un assistente che si blocca a ogni frase o che richiede una pausa per pensare diventa subito inutile.</p>
+<p>Questo studio avvicina il giorno in cui potremo interagire a voce con robot da lavoro o assistenti domestici che rispondono subito ai nostri comandi muovendosi in modo naturale e senza interruzioni. Mostra che una macchina può ascoltare istruzioni continue, cambiare idea all&#x27;improvviso e continuare a camminare senza mai perdere il ritmo.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2611.29897" target="_blank" rel="noopener">Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control</a> — Yue Huang, Tianshan Zhang, Zeyu Zhang, Jayeon Kang, Akide Liu, Sungjoon Choi, Dacheng Tao e Hao Tang</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

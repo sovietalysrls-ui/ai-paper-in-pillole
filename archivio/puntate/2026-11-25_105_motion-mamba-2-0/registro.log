@@ -1,0 +1,117 @@
+[03:17:00] ===== Avvio 2026-11-25 03:17 =====
+[03:17:00] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:17:01]    liste trovate: 2026-11-24 (50 paper), 2026-11-23 (26 paper), 2026-11-20 (50 paper), 2026-11-19 (50 paper), 2026-11-18 (39 paper)
+[03:17:01]    provo 2611.29897 (175 voti, lista del 2026-11-24): Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Huma
+[03:17:02] ✔ Scelta e lettura del paper — 2611.29897 · 175 voti · arxiv-html · 6244 parole utili
+[03:17:02] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:17:02] ▶ Scheda dei fatti — pezzo 1 di 1: I Introduction + III Datasets and Retarg
+[03:17:07]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:39]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:14] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:21:18]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:00]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:03] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:23:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:44] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:23:45]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:24:05]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:24:26] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[03:24:47] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:25:16] ✔ Scheda dei fatti — Motion Mamba 2.0 · 4 risultati · 4 termini
+[03:25:17] ▶ Dialogo — puntata #105
+[03:25:40] ✔ Dialogo — 32 battute, 537 parole
+[03:25:40] ▶ Controlli e correzioni
+[03:25:40]    giro 1: 2 battute da sistemare, 0 problemi generali (537 parole)
+[03:25:59]    giro 2: nessun problema (531 parole, massimo 736)
+[03:25:59] ✔ Controlli e correzioni — nessun problema residuo
+[03:26:00] ▶ Titolo, descrizione, articolo — titolo
+[03:26:11] ▶ Titolo, descrizione, articolo — descrizione
+[03:26:43] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:28:17] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #105 - Motion Mamba 2.0: come far muover» · articolo 776 parole
+[03:28:18] ▶ Copertina
+[03:28:18] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:28:18] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:28:27] ✔ Copertina — disegnata da Gemini
+[03:28:27] ▶ Voce
+[03:28:27] ▶ Voce — turno 1 di 31 (Carlo)
+[03:28:37]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:28:41] ▶ Voce — turno 2 di 31 (Arianna)
+[03:28:56] ▶ Voce — turno 3 di 31 (Carlo)
+[03:29:10] ▶ Voce — turno 4 di 31 (Arianna)
+[03:29:24] ▶ Voce — turno 5 di 31 (Carlo)
+[03:29:38] ▶ Voce — turno 6 di 31 (Arianna)
+[03:29:52] ▶ Voce — turno 7 di 31 (Carlo)
+[03:30:05] ▶ Voce — turno 8 di 31 (Arianna)
+[03:30:20] ▶ Voce — turno 9 di 31 (Carlo)
+[03:30:34] ▶ Voce — turno 10 di 31 (Arianna)
+[03:30:48] ▶ Voce — turno 11 di 31 (Carlo)
+[03:31:01] ▶ Voce — turno 12 di 31 (Arianna)
+[03:31:16] ▶ Voce — turno 13 di 31 (Carlo)
+[03:31:31] ▶ Voce — turno 14 di 31 (Arianna)
+[03:31:45] ▶ Voce — turno 15 di 31 (Carlo)
+[03:31:56] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:32:06]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:32:08] ▶ Voce — turno 16 di 31 (Arianna)
+[03:32:22] ▶ Voce — turno 17 di 31 (Carlo)
+[03:32:34] ▶ Voce — turno 18 di 31 (Arianna)
+[03:32:47] ▶ Voce — turno 19 di 31 (Carlo)
+[03:33:00] ▶ Voce — turno 20 di 31 (Arianna)
+[03:33:13] ▶ Voce — turno 21 di 31 (Carlo)
+[03:33:26] ▶ Voce — turno 22 di 31 (Arianna)
+[03:33:39] ▶ Voce — turno 23 di 31 (Carlo)
+[03:33:52] ▶ Voce — turno 24 di 31 (Arianna)
+[03:34:02]    limite al minuto raggiunto, aspetto 57 secondi
+[03:35:00] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:35:10]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:35:13] ▶ Voce — turno 25 di 31 (Carlo)
+[03:35:27] ▶ Voce — turno 26 di 31 (Arianna)
+[03:35:41] ▶ Voce — turno 27 di 31 (Carlo)
+[03:35:55] ▶ Voce — turno 28 di 31 (Arianna)
+[03:36:10] ▶ Voce — turno 29 di 31 (Carlo)
+[03:36:25] ▶ Voce — turno 30 di 31 (Arianna)
+[03:36:38] ▶ Voce — turno 31 di 31 (Carlo)
+[03:36:54] ⚠ voce sospetta per Carlo (209 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:36:54] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:07] ⚠ voce sospetta per Carlo (191 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:37:07] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:20] ⚠ voce sospetta per Carlo (202 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:37:20] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:33] ⚠ voce sospetta per Carlo (174 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:37:33] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:45] ✖ Voce — ERRORE: turno_031_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (167 Hz). Puntata fermata per non pubblicare voci scambiate.
+Traceback (most recent call last):
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 536, in main
+    audio_e_sito(lingua[cod], cfg, motore_voce, esiti[cod], paper, out, lav / cod,
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/pipeline.py", line 237, in audio_e_sito
+    g, c = voce.genera(motore_voce, battute, L, lav / "voce", per_blocco, avanz, p_voce,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 133, in genera
+    controlla_voci(motore, chi_file, toni, lingua, avanz, passo, tentativi_voci)
+  File "/home/runner/work/ai-paper-in-pillole/ai-paper-in-pillole/kit/voce.py", line 186, in controlla_voci
+    raise ErroreVoci(f"{p.name}: la voce di {lingua['conduttori'][chi]} risulta sbagliata anche dopo "
+kit.voce.ErroreVoci: turno_031_corpo_carlo.wav: la voce di Carlo risulta sbagliata anche dopo 4 tentativi (167 Hz). Puntata fermata per non pubblicare voci scambiate.
+
+[03:39:47] ===== Avvio 2026-11-25 03:39 =====
+[03:39:47] ↪ Scelta e lettura del paper — 2611.29897 (ripreso)
+[03:39:47] ↪ Scheda dei fatti — già fatto
+[03:39:47] ↪ Dialogo — già fatto
+[03:39:47] ↪ Controlli e correzioni — già fatto
+[03:39:47] ↪ Titolo, descrizione, articolo — già fatto
+[03:39:47] ↪ Copertina — già fatto
+[03:39:47] ▶ Voce
+[03:39:50] ⚠ voce sospetta per Carlo (167 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:39:50] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:40:01]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:40:03] ⚠ voce sospetta per Carlo (207 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:40:03] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:40:16]    controllo voci: Carlo ~128 Hz, Arianna ~174 Hz, tutto in ordine
+[03:40:16] ✔ Voce — 31 turni, una voce per richiesta + frase finale
+[03:40:16] ▶ Montaggio audio
+[03:40:25] ✔ Montaggio audio — 3.9 minuti in tutto, voce 3.3 minuti, 162 parole al minuto
+[03:40:25] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:40:25] ▶ Consegna su Telegram
+[03:40:33] ✔ Consegna su Telegram — 5 file inviati
+[03:40:34] ▶ Registro e chiusura
+[03:40:34] Richieste al modello di testo: 0
+[03:40:34] memoria video non misurata (nvidia-smi assente)
