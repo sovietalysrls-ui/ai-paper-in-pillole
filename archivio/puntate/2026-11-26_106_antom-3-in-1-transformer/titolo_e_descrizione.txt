@@ -1,0 +1,17 @@
+AI Paper in Pillole #106 - Antom 3-in-1 Transformer: come l'AI blocca le truffe nei pagamenti incrociando i dati
+
+Un truffatore prova a fare un acquisto online e viene respinto. Cambia subito carta di credito e telefono, ma usa la stessa connessione internet per riprovare sullo stesso sito. Bloccare queste frodi è difficile. Le informazioni arrivano infatti da canali separati, come la cronologia dei pagamenti, i dettagli del conto e i legami tra i diversi dispositivi.
+
+I ricercatori hanno sviluppato Antom 3-in-1 Transformer. Questo modello di intelligenza artificiale unisce le abitudini di spesa passate, le tabelle con i dati della transazione e le relazioni tra apparecchi. Il sistema analizza ciascuno dei tre elementi con un modulo dedicato. Infine fonde le informazioni e attiva solo le parti di calcolo necessarie per valutare il rischio di quel singolo pagamento.
+
+Il modello ha ridotto le perdite economiche del 37,88 per cento rispetto al sistema precedente XGB-Online, abbassandole di oltre un terzo. La risposta richiede meno di un ventesimo di secondo per analizzare ogni transazione. Un limite riguarda la rete dei collegamenti tra utenti, che non viene calcolata in tempo reale ma viene preparata in anticipo e recuperata al momento dell'acquisto.
+
+Il paper è di Weiyu Han, Haoyu Jiang, Jie Sheng e altri 21 autori, e conta 18 pagine.
+
+Link al paper: https://arxiv.org/abs/2611.25403
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #ModelliDiBase #RischioPagamenti #FrodeDigitale #AntomTransformer

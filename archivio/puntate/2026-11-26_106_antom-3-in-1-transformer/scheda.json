@@ -1,0 +1,85 @@
+{
+  "nome_breve": "Antom 3-in-1 Transformer",
+  "problema": "Identificare i rischi di frode nei pagamenti online è complesso perché le informazioni arrivano sotto forma di cronologia di transazioni, tabelle di dati e reti di relazioni. I sistemi attuali faticano a combinare insieme queste fonti diverse ed esigono grandi quantità di dati etichettati per ogni nuovo scenario.",
+  "idea": "Un modello di intelligenza artificiale di base che integra sequenze storiche, dati tabulari e grafi di relazioni per valutare il rischio di pagamento e ottimizzare l'instradamento delle transazioni.",
+  "come_funziona": [
+    "Raccoglie le transazioni passate, i dettagli del contesto e le relazioni tra utenti e dispositivi.",
+    "Elabora ciascuna delle tre tipologie di dati attraverso un codificatore dedicato.",
+    "Combina le tre rappresentazioni mediante un modulo di fusione basato su attenzione ed esperti.",
+    "Attiva solo una porzione dei propri parametri in base allo specifico compito da eseguire."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riduzione del tasso di perdita complessivo sulla piattaforma di pagamento rispetto al sistema precedente",
+      "numero": "37.88%",
+      "prima": "XGB-Online",
+      "scala": "",
+      "in_pratica": "Ha ridotto le perdite economiche di oltre un terzo rispetto al sistema precedente."
+    },
+    {
+      "fatto": "Miglioramento delle metriche aziendali nel trasferimento tra contesti differenti rispetto al modello addestrato da zero",
+      "numero": "34.5%",
+      "prima": "modello addestrato da zero",
+      "scala": "",
+      "in_pratica": "Ha aumentato le prestazioni di oltre un terzo quando applicato a un nuovo settore."
+    },
+    {
+      "fatto": "Miglioramento del tasso di successo dei pagamenti nella funzione di instradamento ottimale",
+      "numero": "2.16%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Ha portato a un piccolo ma netto aumento delle transazioni andate a buon fine."
+    },
+    {
+      "fatto": "Tempo medio di risposta dell'inferenza online per analizzare una transazione su GPU NVIDIA A10",
+      "numero": "46.66 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Analizza ogni transazione in meno di un ventesimo di secondo."
+    }
+  ],
+  "limiti": [
+    "I dettagli precisi sull'architettura e sui dati di addestramento sono stati omessi per motivi di sicurezza e riservatezza commerciale.",
+    "Le informazioni sulle relazioni tra utenti non vengono calcolate in tempo reale ma elaborate in anticipo e recuperate al momento."
+  ],
+  "esempio_concreto": "Un utente tenta un acquisto online ma viene rifiutato, quindi cambia carta di credito e dispositivo mantenendo la stessa connessione internet per effettuare tentativi rapidi presso lo stesso venditore.",
+  "perche_ti_riguarda": "I pagamenti online diventano più sicuri contro i tentativi di truffa, riducendo al contempo il rischio che un tuo acquisto legittimo venga bloccato per errore.",
+  "gancio": "Un truffatore prova a fare un acquisto, viene respinto, poi cambia telefono e carta di credito continuando a usare la stessa linea internet per riprovare subito. Questo sistema di intelligenza artificiale incrocia le tre informazioni e blocca la frode al volo.",
+  "termini": [
+    {
+      "termine": "Antom 3-in-1 Transformer",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale sviluppato per rilevare i rischi nei pagamenti digitali.",
+      "usa": "termine",
+      "pronuncia": "Àntom trì in uàn Transfòrmer"
+    },
+    {
+      "termine": "Ant International",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'azienda tecnologica globale su cui è stato testato e applicato il sistema.",
+      "usa": "termine",
+      "pronuncia": "Ànt Internàscional"
+    },
+    {
+      "termine": "XGB-Online",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di prevenzione dei rischi utilizzato precedentemente in produzione.",
+      "usa": "termine",
+      "pronuncia": "Iccse Gi Bì Onlàin"
+    }
+  ],
+  "soggetto_immagine": "a credit card passing through three geometric shield layers",
+  "hashtag": [
+    "AI",
+    "ModelliDiBase",
+    "RischioPagamenti",
+    "FrodeDigitale",
+    "AntomTransformer"
+  ]
+}

@@ -1,0 +1,108 @@
+[03:17:20] ===== Avvio 2026-11-26 03:17 =====
+[03:17:21] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:17:22]    liste trovate: 2026-11-25 (50 paper), 2026-11-24 (50 paper), 2026-11-23 (26 paper), 2026-11-20 (50 paper), 2026-11-19 (50 paper)
+[03:17:22]    provo 2611.25403 (101 voti, lista del 2026-11-25): Antom 3-in-1 Transformer: A Payment Foundation Model
+[03:17:23] ✔ Scelta e lettura del paper — 2611.25403 · 101 voti · arxiv-html · 3229 parole utili
+[03:17:23] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:17:23] ▶ Scheda dei fatti — pezzo 1 di 1: . Introduction + . Scope and Limitations
+[03:17:23]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:43]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:03] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:18:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:44] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:18:54] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:54]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:16]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:03] ✔ Scheda dei fatti — Antom 3-in-1 Transformer · 4 risultati · 3 termini
+[03:22:03] ▶ Dialogo — puntata #106
+[03:22:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:07]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:27] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:23:28]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:24:08] ⚠ Gemini testo: chiave gratuita esaurita (modelli sovraccarichi), passo alla chiave a pagamento
+[03:25:55] ✔ Dialogo — 49 battute, 757 parole
+[03:25:56] ▶ Controlli e correzioni
+[03:25:56]    giro 1: 0 battute da sistemare, 1 problemi generali (757 parole)
+[03:27:00]    giro 2: 2 battute da sistemare, 0 problemi generali (711 parole)
+[03:27:07]    giro 3: nessun problema (709 parole, massimo 736)
+[03:27:07] ✔ Controlli e correzioni — nessun problema residuo
+[03:27:07] ▶ Titolo, descrizione, articolo — titolo
+[03:27:22] ▶ Titolo, descrizione, articolo — descrizione
+[03:27:38]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[03:28:08] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:29:22] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #106 - Antom 3-in-1 Transformer: come l'» · articolo 878 parole
+[03:29:23] ▶ Copertina
+[03:29:23] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:29:23]    limite al minuto raggiunto, aspetto 30 secondi
+[03:29:53]    limite al minuto raggiunto, aspetto 30 secondi
+[03:30:23]    limite al minuto raggiunto, aspetto 30 secondi
+[03:30:54] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:31:03] ✔ Copertina — disegnata da Gemini
+[03:31:04] ▶ Voce
+[03:31:04] ▶ Voce — turno 1 di 49 (Arianna)
+[03:31:14]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:31:17] ▶ Voce — turno 2 di 49 (Carlo)
+[03:31:31] ▶ Voce — turno 3 di 49 (Arianna)
+[03:31:45] ▶ Voce — turno 4 di 49 (Carlo)
+[03:32:09] ▶ Voce — turno 5 di 49 (Arianna)
+[03:32:23] ▶ Voce — turno 6 di 49 (Carlo)
+[03:32:36] ▶ Voce — turno 7 di 49 (Arianna)
+[03:32:50] ▶ Voce — turno 8 di 49 (Carlo)
+[03:33:03] ▶ Voce — turno 9 di 49 (Arianna)
+[03:33:17] ▶ Voce — turno 10 di 49 (Carlo)
+[03:33:30] ▶ Voce — turno 11 di 49 (Arianna)
+[03:33:44] ▶ Voce — turno 12 di 49 (Carlo)
+[03:33:54] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:34:04]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:34:07] ▶ Voce — turno 13 di 49 (Arianna)
+[03:34:20] ▶ Voce — turno 14 di 49 (Carlo)
+[03:34:32] ▶ Voce — turno 15 di 49 (Arianna)
+[03:34:45] ▶ Voce — turno 16 di 49 (Carlo)
+[03:34:58] ▶ Voce — turno 17 di 49 (Arianna)
+[03:35:11] ▶ Voce — turno 18 di 49 (Carlo)
+[03:35:23] ▶ Voce — turno 19 di 49 (Arianna)
+[03:35:36] ▶ Voce — turno 20 di 49 (Carlo)
+[03:35:49] ▶ Voce — turno 21 di 49 (Arianna)
+[03:36:00]    limite al minuto raggiunto, aspetto 59 secondi
+[03:37:01] ▶ Voce — turno 22 di 49 (Carlo)
+[03:37:14] ▶ Voce — turno 23 di 49 (Arianna)
+[03:37:25] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:37:35]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:37:38] ▶ Voce — turno 24 di 49 (Carlo)
+[03:37:51] ▶ Voce — turno 25 di 49 (Arianna)
+[03:38:05] ▶ Voce — turno 26 di 49 (Carlo)
+[03:38:19] ▶ Voce — turno 27 di 49 (Arianna)
+[03:38:33] ▶ Voce — turno 28 di 49 (Carlo)
+[03:38:46] ▶ Voce — turno 29 di 49 (Arianna)
+[03:39:00] ▶ Voce — turno 30 di 49 (Carlo)
+[03:39:14] ▶ Voce — turno 31 di 49 (Arianna)
+[03:39:28] ▶ Voce — turno 32 di 49 (Carlo)
+[03:39:41] ▶ Voce — turno 33 di 49 (Arianna)
+[03:39:55] ▶ Voce — turno 34 di 49 (Carlo)
+[03:40:07] ▶ Voce — turno 35 di 49 (Arianna)
+[03:40:21] ▶ Voce — turno 36 di 49 (Carlo)
+[03:40:35] ▶ Voce — turno 37 di 49 (Arianna)
+[03:40:49] ▶ Voce — turno 38 di 49 (Carlo)
+[03:41:02] ▶ Voce — turno 39 di 49 (Arianna)
+[03:41:16] ▶ Voce — turno 40 di 49 (Carlo)
+[03:41:29] ▶ Voce — turno 41 di 49 (Arianna)
+[03:41:43] ▶ Voce — turno 42 di 49 (Carlo)
+[03:41:57] ▶ Voce — turno 43 di 49 (Arianna)
+[03:42:11] ▶ Voce — turno 44 di 49 (Carlo)
+[03:42:24] ▶ Voce — turno 45 di 49 (Arianna)
+[03:42:38] ▶ Voce — turno 46 di 49 (Carlo)
+[03:42:52] ▶ Voce — turno 47 di 49 (Arianna)
+[03:43:05] ▶ Voce — turno 48 di 49 (Carlo)
+[03:43:18] ▶ Voce — turno 49 di 49 (Arianna)
+[03:43:34]    controllo voci: Carlo ~125 Hz, Arianna ~181 Hz, tutto in ordine
+[03:43:34] ✔ Voce — 49 turni, una voce per richiesta + frase finale
+[03:43:34] ▶ Montaggio audio
+[03:43:42] ✔ Montaggio audio — 5.3 minuti in tutto, voce 4.6 minuti, 154 parole al minuto
+[03:43:42] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:43:42] ▶ Consegna su Telegram
+[03:43:51] ✔ Consegna su Telegram — 5 file inviati
+[03:43:52] ▶ Registro e chiusura
+[03:43:52] Richieste al modello di testo: 12 (usata anche la chiave a pagamento)
+[03:43:52] memoria video non misurata (nvidia-smi assente)
