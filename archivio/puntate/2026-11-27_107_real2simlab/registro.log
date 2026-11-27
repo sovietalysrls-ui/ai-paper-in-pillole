@@ -1,0 +1,83 @@
+[03:16:39] ===== Avvio 2026-11-27 03:16 =====
+[03:16:40] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:41]    liste trovate: 2026-11-26 (50 paper), 2026-11-25 (50 paper), 2026-11-24 (50 paper), 2026-11-23 (26 paper), 2026-11-20 (50 paper)
+[03:16:41]    provo 2611.34849 (104 voti, lista del 2026-11-26): Real2SimLab: A Unified Platform for Real-to-Simulation Transfer
+[03:16:41] ✔ Scelta e lettura del paper — 2611.34849 · 104 voti · arxiv-html · 4147 parole utili
+[03:16:41] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:41] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + The Real2SimLab Platform 
+[03:16:59]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:09] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:21:18]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:40]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:32:33] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:32:36]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:41:52] ✔ Scheda dei fatti — Real2SimLab · 2 risultati · 4 termini
+[03:41:53] ▶ Dialogo — puntata #107
+[03:47:16]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:52:51]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:55:24] ✔ Dialogo — 29 battute, 687 parole
+[03:55:24] ▶ Controlli e correzioni
+[03:55:24]    giro 1: nessun problema (687 parole, massimo 736)
+[03:55:24] ✔ Controlli e correzioni — nessun problema residuo
+[03:55:24] ▶ Titolo, descrizione, articolo — titolo
+[03:59:00] ▶ Titolo, descrizione, articolo — descrizione
+[03:59:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:04:38]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[04:10:14] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[04:10:37] ▶ Titolo, descrizione, articolo — articolo per il sito
+[04:11:44] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #107 - Real2SimLab: come valutare le AI » · articolo 708 parole
+[04:11:45] ▶ Copertina
+[04:11:45] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[04:11:45] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:11:52] ✔ Copertina — disegnata da Gemini
+[04:11:53] ▶ Voce
+[04:11:53] ▶ Voce — turno 1 di 29 (Arianna)
+[04:12:03]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:12:07] ▶ Voce — turno 2 di 29 (Carlo)
+[04:12:20] ▶ Voce — turno 3 di 29 (Arianna)
+[04:12:34] ▶ Voce — turno 4 di 29 (Carlo)
+[04:12:48] ▶ Voce — turno 5 di 29 (Arianna)
+[04:13:03] ▶ Voce — turno 6 di 29 (Carlo)
+[04:13:17] ▶ Voce — turno 7 di 29 (Arianna)
+[04:13:33] ▶ Voce — turno 8 di 29 (Carlo)
+[04:13:46] ▶ Voce — turno 9 di 29 (Arianna)
+[04:14:01] ▶ Voce — turno 10 di 29 (Carlo)
+[04:14:12] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[04:14:22]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:14:24] ▶ Voce — turno 11 di 29 (Arianna)
+[04:14:38] ▶ Voce — turno 12 di 29 (Carlo)
+[04:14:51] ▶ Voce — turno 13 di 29 (Arianna)
+[04:15:05] ▶ Voce — turno 14 di 29 (Carlo)
+[04:15:17] ▶ Voce — turno 15 di 29 (Arianna)
+[04:15:30] ▶ Voce — turno 16 di 29 (Carlo)
+[04:15:43] ▶ Voce — turno 17 di 29 (Arianna)
+[04:15:56] ▶ Voce — turno 18 di 29 (Carlo)
+[04:16:09] ▶ Voce — turno 19 di 29 (Arianna)
+[04:16:22] ▶ Voce — turno 20 di 29 (Carlo)
+[04:16:34] ▶ Voce — turno 21 di 29 (Arianna)
+[04:16:48] ▶ Voce — turno 22 di 29 (Carlo)
+[04:17:00] ▶ Voce — turno 23 di 29 (Arianna)
+[04:17:15] ▶ Voce — turno 24 di 29 (Carlo)
+[04:17:25] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[04:17:35]    voce: la porta 'interactions' non risponde, uso generateContent
+[04:17:39] ▶ Voce — turno 25 di 29 (Arianna)
+[04:17:54] ▶ Voce — turno 26 di 29 (Carlo)
+[04:18:09] ▶ Voce — turno 27 di 29 (Arianna)
+[04:18:23] ▶ Voce — turno 28 di 29 (Carlo)
+[04:18:36] ▶ Voce — turno 29 di 29 (Arianna)
+[04:18:51] ⚠ voce sospetta per Carlo (184 Hz, attesa sotto 151 Hz): rifaccio il turno
+[04:18:51] ▶ Voce — rifaccio turno_014_corpo_carlo.wav
+[04:19:05] ⚠ voce sospetta per Carlo (163 Hz, attesa sotto 151 Hz): rifaccio il turno
+[04:19:05] ▶ Voce — rifaccio turno_014_corpo_carlo.wav
+[04:19:17] ⚠ voce sospetta per Carlo (193 Hz, attesa sotto 151 Hz): rifaccio il turno
+[04:19:17] ▶ Voce — rifaccio turno_014_corpo_carlo.wav
+[04:19:31]    controllo voci: Carlo ~126 Hz, Arianna ~175 Hz, tutto in ordine
+[04:19:31] ✔ Voce — 29 turni, una voce per richiesta + frase finale
+[04:19:31] ▶ Montaggio audio
+[04:19:38] ✔ Montaggio audio — 5.1 minuti in tutto, voce 4.4 minuti, 156 parole al minuto
+[04:19:39] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[04:19:39] ▶ Consegna su Telegram
+[04:19:46] ✔ Consegna su Telegram — 5 file inviati
+[04:19:46] ▶ Registro e chiusura
+[04:19:46] Richieste al modello di testo: 9
+[04:19:46] memoria video non misurata (nvidia-smi assente)

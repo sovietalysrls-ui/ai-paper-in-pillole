@@ -1,0 +1,17 @@
+AI Paper in Pillole #107 - Real2SimLab: come valutare le AI che trasformano video reali in simulazioni
+
+Un software osserva il video di una bevanda rossa che cade in un bicchiere. Poi scrive da solo il codice matematico per far muovere il liquido allo stesso modo al computer. Oggi esistono diverse intelligenze artificiali capaci di compiere questa operazione. Il problema è che ogni banco di prova usa regole, file e punteggi differenti. Per confrontare i vari sistemi serviva un lavoro enorme, dovendo collegare a mano ogni singolo metodo a ogni singolo test.
+
+I ricercatori hanno creato Real2SimLab, una piattaforma comune che fa da ponte universale. Il codice generato diventa la lingua standard condivisa per tutti. L'agente intelligente osserva la registrazione e crea il programma. La piattaforma congela il codice e lo esegue in un ambiente protetto per accertarne la riproducibilità. Poi calcola i punteggi con i metri di giudizio originali. Infine, una procedura automatica filtra i video già presenti per preparare dati puliti.
+
+I collegamenti necessari per valutare i metodi passano da N per M a N+M. Invece di moltiplicare il lavoro per ogni combinazione possibile, basta collegare ciascun metodo e ciascun test una sola volta. Inoltre, il sistema riconosce 36 copie di video sintetici su 40. In pratica intercetta la stragrande maggioranza dei video già noti, bloccandone nove su dieci. Come limite, il sistema non rileva le copie se i video hanno subito una compressione visiva estremamente pesante.
+
+Il paper è di Yongchang Zhang, Jie Huang, Yunhe Ni e altri 10 autori.
+
+Link al paper: https://arxiv.org/abs/2611.34849
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Real2Sim #SimulazioneFisica #AgentiIntelligenti #Benchmark
