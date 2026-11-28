@@ -1,0 +1,114 @@
+[03:16:45] ===== Avvio 2026-11-28 03:16 =====
+[03:16:46] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:47]    liste trovate: 2026-11-27 (22 paper), 2026-11-26 (50 paper), 2026-11-25 (50 paper), 2026-11-24 (50 paper), 2026-11-23 (26 paper)
+[03:16:47]    provo 2611.34051 (128 voti, lista del 2026-11-27): Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State 
+[03:16:48] ✔ Scelta e lettura del paper — 2611.34051 · 128 voti · arxiv-html · 4515 parole utili
+[03:16:48] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:48] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Understanding State Insta
+[03:16:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:05] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:19:10]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:30]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:00] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:31] ✔ Scheda dei fatti — Stable GDN-2 · 3 risultati · 3 termini
+[03:20:31] ▶ Dialogo — puntata #108
+[03:20:34]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:47] ✔ Dialogo — 56 battute, 677 parole
+[03:22:47] ▶ Controlli e correzioni
+[03:22:47]    giro 1: 2 battute da sistemare, 0 problemi generali (677 parole)
+[03:23:14]    giro 2: nessun problema (678 parole, massimo 736)
+[03:23:14] ✔ Controlli e correzioni — nessun problema residuo
+[03:23:15] ▶ Titolo, descrizione, articolo — titolo
+[03:23:18]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:51] ▶ Titolo, descrizione, articolo — descrizione
+[03:24:32]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:25:04] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:25:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:22]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:45]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:31:01] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #108 - Stable GDN-2: come l'AI legge tes» · articolo 826 parole
+[03:31:01] ▶ Copertina
+[03:31:01]    limite al minuto raggiunto, aspetto 30 secondi
+[03:31:31] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:31:31]    limite al minuto raggiunto, aspetto 30 secondi
+[03:32:02]    limite al minuto raggiunto, aspetto 30 secondi
+[03:32:32]    limite al minuto raggiunto, aspetto 30 secondi
+[03:33:02] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:33:12] ✔ Copertina — disegnata da Gemini
+[03:33:12] ▶ Voce
+[03:33:12] ▶ Voce — turno 1 di 46 (Arianna)
+[03:33:22]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:33:27] ▶ Voce — turno 2 di 46 (Carlo)
+[03:33:40] ▶ Voce — turno 3 di 46 (Arianna)
+[03:33:54] ▶ Voce — turno 4 di 46 (Carlo)
+[03:34:07] ▶ Voce — turno 5 di 46 (Carlo)
+[03:34:17]    limite al minuto raggiunto, aspetto 42 secondi
+[03:35:02] ▶ Voce — turno 6 di 46 (Arianna)
+[03:35:16] ▶ Voce — turno 7 di 46 (Carlo)
+[03:35:30] ▶ Voce — turno 8 di 46 (Arianna)
+[03:35:43] ▶ Voce — turno 9 di 46 (Carlo)
+[03:35:57] ▶ Voce — turno 10 di 46 (Arianna)
+[03:36:12] ▶ Voce — turno 11 di 46 (Carlo)
+[03:36:22]    limite al minuto raggiunto, aspetto 37 secondi
+[03:37:02] ▶ Voce — turno 12 di 46 (Arianna)
+[03:37:17] ▶ Voce — turno 13 di 46 (Carlo)
+[03:37:27] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:37:37]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:37:40] ▶ Voce — turno 14 di 46 (Arianna)
+[03:37:53] ▶ Voce — turno 15 di 46 (Carlo)
+[03:38:05] ▶ Voce — turno 16 di 46 (Arianna)
+[03:38:18] ▶ Voce — turno 17 di 46 (Carlo)
+[03:38:28]    limite al minuto raggiunto, aspetto 31 secondi
+[03:39:18] ▶ Voce — turno 18 di 46 (Arianna)
+[03:39:31] ▶ Voce — turno 19 di 46 (Carlo)
+[03:39:43] ▶ Voce — turno 20 di 46 (Arianna)
+[03:39:56] ▶ Voce — turno 21 di 46 (Carlo)
+[03:40:09] ▶ Voce — turno 22 di 46 (Arianna)
+[03:40:22] ▶ Voce — turno 23 di 46 (Carlo)
+[03:40:32]    limite al minuto raggiunto, aspetto 27 secondi
+[03:41:00] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:41:10]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:41:13] ▶ Voce — turno 24 di 46 (Arianna)
+[03:41:27] ▶ Voce — turno 25 di 46 (Carlo)
+[03:41:40] ▶ Voce — turno 26 di 46 (Arianna)
+[03:41:54] ▶ Voce — turno 27 di 46 (Carlo)
+[03:42:07] ▶ Voce — turno 28 di 46 (Arianna)
+[03:42:20] ▶ Voce — turno 29 di 46 (Carlo)
+[03:42:34] ▶ Voce — turno 30 di 46 (Arianna)
+[03:42:47] ▶ Voce — turno 31 di 46 (Carlo)
+[03:43:01] ▶ Voce — turno 32 di 46 (Arianna)
+[03:43:15] ▶ Voce — turno 33 di 46 (Carlo)
+[03:43:28] ▶ Voce — turno 34 di 46 (Arianna)
+[03:43:42] ▶ Voce — turno 35 di 46 (Carlo)
+[03:43:55] ▶ Voce — turno 36 di 46 (Arianna)
+[03:44:09] ▶ Voce — turno 37 di 46 (Carlo)
+[03:44:23] ▶ Voce — turno 38 di 46 (Arianna)
+[03:44:37] ▶ Voce — turno 39 di 46 (Carlo)
+[03:44:51] ▶ Voce — turno 40 di 46 (Arianna)
+[03:45:04] ▶ Voce — turno 41 di 46 (Carlo)
+[03:45:18] ▶ Voce — turno 42 di 46 (Arianna)
+[03:45:32] ▶ Voce — turno 43 di 46 (Carlo)
+[03:45:46] ▶ Voce — turno 44 di 46 (Arianna)
+[03:45:59] ▶ Voce — turno 45 di 46 (Carlo)
+[03:46:13] ▶ Voce — turno 46 di 46 (Arianna)
+[03:46:30] ⚠ voce sospetta per Carlo (195 Hz, attesa sotto 157 Hz): rifaccio il turno
+[03:46:30] ▶ Voce — rifaccio turno_004_apertura_carlo.wav
+[03:46:42] ⚠ voce sospetta per Carlo (182 Hz, attesa sotto 157 Hz): rifaccio il turno
+[03:46:42] ▶ Voce — rifaccio turno_017_corpo_carlo.wav
+[03:46:56] ⚠ voce sospetta per Carlo (193 Hz, attesa sotto 157 Hz): rifaccio il turno
+[03:46:56] ▶ Voce — rifaccio turno_029_corpo_carlo.wav
+[03:47:09] ⚠ voce sospetta per Carlo (170 Hz, attesa sotto 157 Hz): rifaccio il turno
+[03:47:09] ▶ Voce — rifaccio turno_039_corpo_carlo.wav
+[03:47:22] ⚠ voce sospetta per Arianna (147 Hz, attesa sopra 157 Hz): rifaccio il turno
+[03:47:22] ▶ Voce — rifaccio turno_040_corpo_arianna.wav
+[03:47:36]    controllo voci: Carlo ~134 Hz, Arianna ~180 Hz, tutto in ordine
+[03:47:36] ✔ Voce — 46 turni, una voce per richiesta + frase finale
+[03:47:36] ▶ Montaggio audio
+[03:47:45] ✔ Montaggio audio — 5.1 minuti in tutto, voce 4.4 minuti, 154 parole al minuto
+[03:47:46] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:47:46] ▶ Consegna su Telegram
+[03:47:55] ✔ Consegna su Telegram — 5 file inviati
+[03:47:56] ▶ Registro e chiusura
+[03:47:56] Richieste al modello di testo: 10
+[03:47:56] memoria video non misurata (nvidia-smi assente)
