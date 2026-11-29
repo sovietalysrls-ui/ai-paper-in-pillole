@@ -1,0 +1,77 @@
+Carlo: Chiedi a un assistente digitale di prenotare una vacanza e ti ritrovi con un doppio bonifico identico inviato.
+
+Arianna: E la stanza d'albergo è rimasta nel carrello. Fare compiti lunghi tra computer e telefono crea ancora molti problemi.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 109. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di quanto sono capaci gli assistenti digitali quando devono lavorare tra più dispositivi diversi.
+
+Carlo: Arianna, ormai usiamo tutti questi assistenti per scrivere un messaggio veloce o riassumere un articolo.
+
+Arianna: Funzionano bene per le azioni singole e veloci. Il problema si presenta quando chiediamo loro compiti lunghi e articolati.
+
+Carlo: Come quando devo organizzare una festa di compleanno.
+
+Arianna: Quello è un tipico lavoro a tappe. Tu da dove cominceresti, Carlo?
+
+Carlo: Cercherei e confronterei gli articoli online, segnando i prezzi sul computer.
+
+Arianna: E poi prenderesti lo smartphone per salvare la data sul calendario e inviare gli inviti. Nella vita reale passiamo continuamente da un dispositivo all'altro.
+
+Carlo: Invece i modelli intelligenti come venivano valutati finora?
+
+Arianna: Venivano quasi sempre messi alla prova su un solo ambiente alla volta. Per esempio, soltanto dentro un singolo programma per computer. Senza mai cambiare finestra o dispositivo.
+
+Carlo: Un po' come assumere un impiegato dopo avergli fatto compilare una sola casella di testo.
+
+Arianna: Il confronto rende bene l'idea. Nella realtà serve saper coordinare molti programmi e strumenti diversi. Per questo i ricercatori hanno creato OS-Omni.
+
+Carlo: Di cosa si tratta esattamente?
+
+Arianna: È un nuovo banco di prova per misurare le capacità degli assistenti intelligenti su vari sistemi operativi differenti.
+
+Carlo: Come si svolge la prova pratica per l'assistente?
+
+Arianna: Il sistema assegna all'agente un compito complesso. Questo lavoro può richiedere l'uso del computer, del telefono o di entrambi gli schermi.
+
+Carlo: E su quali programmi si muove l'assistente?
+
+Arianna: Interagisce con versioni simulate di app quotidiane. Usa conti bancari, calendari condivisi e negozi online. L'assistente compie decine di azioni consecutive muovendosi tra finestre e documenti.
+
+Carlo: E alla fine come fa il test a capire se l'assistente ha fatto centro?
+
+Arianna: Questo è un punto molto interessante dello studio. Il banco di prova non si limita a guardare la schermata finale. Vuole verificare cosa è successo davvero.
+
+Carlo: Cioè controlla che il lavoro sia davvero finito?
+
+Arianna: Esamina i file e i dati di sistema. Controlla se i documenti sono stati realmente salvati e modificati nel modo giusto.
+
+Carlo: Sarebbe come verificare che la spesa sia arrivata a casa e non solo rimasta nel carrello virtuale. Che cosa hanno scoperto i ricercatori?
+
+Arianna: Hanno visto che questi compiti richiedono oltre 4 volte i passaggi necessari rispetto ai test del passato. Richiedono decine di azioni concatenate, proprio come accade a noi.
+
+Carlo: E i modelli più avanzati riescono a reggere il ritmo?
+
+Arianna: Il modello migliore ha ottenuto un successo del 68,5 per cento. In pratica riesce a completare la maggior parte dei compiti, restando comunque dietro alle capacità medie di una persona.
+
+Carlo: I numeri precisi si trovano nell'articolo sul nostro sito e nel paper, con il link nella descrizione. Quali sono gli errori più frequenti che commettono?
+
+Arianna: Spesso gli agenti mostrano schermate che sembrano corrette, ma dimenticano di registrare i file o le modifiche. Inoltre, su alcuni sistemi telefonici le prestazioni calano parecchio rispetto agli umani.
+
+Carlo: Ci sono altri limiti emersi dal test?
+
+Arianna: La sezione specifica che richiede il passaggio diretto tra computer e smartphone include soltanto 12 compiti. È un primo passo che andrà ampliato con nuovi scenari.
+
+Carlo: Perché questa ricerca riguarda da vicino chi ci ascolta tutti i giorni?
+
+Arianna: Un giorno potremmo delegare all'assistente le incombenze più noiose tra più dispositivi. Oggi però c'è ancora il pericolo concreto di perdere file importanti o ripetere lo stesso acquisto.
+
+Carlo: Se la puntata vi è piaciuta, lasciateci un like e le stelline della valutazione sulla vostra app preferita.
+
+Arianna: E non dimenticate di seguire il podcast per non perdere la prossima puntata.
+
+Carlo: Grazie per averci seguito e a risentirci presto!
+
+Arianna: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.

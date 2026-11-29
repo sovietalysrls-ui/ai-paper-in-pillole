@@ -1,0 +1,17 @@
+AI Paper in Pillole #109 - OS-Omni: quando l'AI deve lavorare passando dal computer allo smartphone
+
+Chiedi a un assistente digitale di organizzare una festa. Il sistema deve cercare articoli su un negozio online, segnare i prezzi su un foglio di calcolo al computer, salvare l'evento sul calendario del telefono e inviare gli inviti. Gli assistenti attuali sanno eseguire singole azioni semplici. Falliscono però quando devono gestire compiti lunghi e passare continuamente dal computer allo smartphone.
+
+I ricercatori hanno creato un banco di prova per misurare le capacità degli agenti intelligenti su sei sistemi operativi diversi. Il test assegna all'assistente compiti complessi su versioni simulate di app quotidiane, come banche e negozi online. L'assistente compie decine di passaggi consecutivi tra finestre, documenti e dispositivi. Al termine del lavoro, il sistema controlla se i file e i dati finali sono stati realmente salvati nel modo corretto.
+
+Il modello più avanzato ottiene un tasso di successo del 68,5 per cento. In pratica riesce a completare quasi sette compiti su dieci, restando comunque dietro alle capacità medie di una persona. I nuovi compiti richiedono agli umani una media di 67,54 azioni. In pratica servono oltre quattro volte i passaggi necessari nei test precedenti, con una complessità molto più vicina alla realtà. Resta però un limite importante: gli agenti mostrano spesso schermate apparentemente corrette, ma dimenticano di registrare davvero i file modificati.
+
+Il paper è di Hui Shen, Yunta Hsieh, Jianing Ma e altri 73 autori.
+
+Link al paper: https://arxiv.org/abs/2611.34232
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AgentiDigitali #Benchmark #Automazione #SistemiOperativi

@@ -1,0 +1,88 @@
+{
+  "nome_breve": "OS-Omni",
+  "problema": "Gli assistenti virtuali moderni sanno eseguire singole azioni semplici, ma falliscono quando devono gestire compiti lunghi e articolati. Inoltre, vengono quasi sempre testati su un solo ambiente alla volta, mentre nella vita reale dobbiamo passare continuamente dal computer allo smartphone.",
+  "idea": "I ricercatori hanno creato un banco di prova per misurare le capacità degli agenti intelligenti su sei sistemi operativi diversi e su compiti lunghi. Il test verifica se l'obiettivo finale è stato davvero raggiunto e salvato, invece di guardare solo le schermate di passaggio.",
+  "come_funziona": [
+    "Si assegna all'agente un compito complesso che può richiedere l'uso del computer, del telefono o di entrambi.",
+    "L'agente interagisce con appositamente create versioni simulate di app quotidiane come banche, calendari e negozi online.",
+    "L'assistente compie decine di passaggi consecutivi muovendosi tra finestre, documenti e dispositivi.",
+    "Al termine del flusso di lavoro, il sistema controlla se i file e i dati finali sono stati realmente salvati e modificati nel modo corretto."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo medio dell'intelligenza artificiale più avanzata rispetto alla media delle persone su compiti complessi multi-piattaforma",
+      "numero": "68.5%",
+      "prima": "77.3%",
+      "scala": "",
+      "in_pratica": "Il miglior modello riesce a completare quasi sette compiti su dieci, restando comunque dietro alle capacità medie di una persona."
+    },
+    {
+      "fatto": "Numero medio di azioni necessarie agli umani per completare un flusso di lavoro rispetto ai test del precedente benchmark",
+      "numero": "67.54",
+      "prima": "15.0",
+      "scala": "",
+      "in_pratica": "I nuovi compiti richiedono oltre quattro volte i passaggi necessari nei test precedenti, dimostrando una complessità molto più vicina alla realtà."
+    },
+    {
+      "fatto": "Distanza complessiva tra le prestazioni del miglior modello e quelle degli utenti umani",
+      "numero": "8.8 punti",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il divario rispetto a una persona comune rimane evidente, con cadute molto più marcate su alcuni sistemi specifici."
+    }
+  ],
+  "limiti": [
+    "Le prestazioni dei modelli migliori crollano drasticamente su sistemi come iOS e macOS, rimanendo indietro rispetto agli umani di oltre 25 punti percentuali.",
+    "Gli agenti commettono spesso errori di salvataggio, mostrando schermate apparentemente corrette ma dimenticandosi di registrare davvero i file o i dati modificati.",
+    "La sezione del test che prevede il passaggio diretto tra computer e smartphone include soltanto 12 compiti."
+  ],
+  "esempio_concreto": "Chiedere a un assistente di organizzare una festa: deve cercare e confrontare articoli su un negozio online, segnare i prezzi su un foglio di calcolo al computer, salvare l'evento sul calendario dello smartphone e inviare gli inviti con allegati via messaggio.",
+  "perche_ti_riguarda": "Un giorno potresti delegare all'intelligenza artificiale incombenze noiose che richiedono di saltare continuamente tra il telefono e il computer. Oggi però questi sistemi rischiano ancora di dimenticare di salvare i file importanti o di ripetere due volte la stessa spesa.",
+  "gancio": "Chiedi a un assistente digitale di prenotare una vacanza e ti ritrovi con due bonifici identici inviati e una stanza d'albergo dimenticata: fare compiti lunghi passando dal PC allo smartphone mette ancora in crisi l'intelligenza artificiale.",
+  "termini": [
+    {
+      "termine": "OS-Omni",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il nuovo banco di prova sviluppato per valutare gli agenti intelligenti su flussi di lavoro lunghi e su più sistemi operativi.",
+      "usa": "termine",
+      "pronuncia": "O-Èsse-Òmni"
+    },
+    {
+      "termine": "OSWorld",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un precedente ambiente di test per computer, i cui compiti richiedevano molti meno passaggi rispetto a quelli attuali.",
+      "usa": "termine",
+      "pronuncia": "O-Èsse-Uòrld"
+    },
+    {
+      "termine": "Claude Opus 5.5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale che ha ottenuto i risultati migliori nel test.",
+      "usa": "termine",
+      "pronuncia": "Clòd Òpus cinque punto cinque"
+    },
+    {
+      "termine": "scrcpy",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un programma gratuito che consente di visualizzare e controllare uno smartphone Android dallo schermo del computer.",
+      "usa": "spiegazione",
+      "pronuncia": "Scran-pi"
+    }
+  ],
+  "soggetto_immagine": "A desktop computer monitor and a smartphone connected by a subtle transfer cable line",
+  "hashtag": [
+    "AI",
+    "AgentiDigitali",
+    "Benchmark",
+    "Automazione",
+    "SistemiOperativi"
+  ]
+}
