@@ -1,0 +1,72 @@
+{
+  "nome_breve": "Agenti di codice per la visione",
+  "problema": "I modelli di intelligenza artificiale che generano video cercano di risolvere problemi visivi creando direttamente i singoli pixel fotogramma per fotogramma. Questo processo risulta spesso poco affidabile quando occorre fare calcoli esatti o seguire regole di logica visiva.",
+  "idea": "Invece di far disegnare la soluzione a un modello video, si chiede a un agente di programmazione di scrivere un codice in Python. Il programma analizza l'immagine iniziale, calcola la risposta corretta e renderizza il video finale.",
+  "come_funziona": [
+    "L'agente riceve l'immagine di partenza e le istruzioni testuali del problema.",
+    "Analizza i pixel dell'immagine per identificare forme, colori e relazioni tra gli oggetti.",
+    "Scrive un programma informatico che calcola la soluzione passo dopo passo.",
+    "Il programma eseguito genera e renderizza il video finale con la risposta."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio complessivo più alto nel test di ragionamento visivo ottenuto da un agente di codice rispetto al miglior modello video generativo.",
+      "numero": "0.923",
+      "prima": "0.670",
+      "scala": "su 1",
+      "in_pratica": "un netto passo avanti rispetto ai modelli video tradizionali, risolvendo quasi tutti i problemi proposti."
+    },
+    {
+      "fatto": "Punteggio del miglior modello a codice aperto rispetto ai modelli video generativi.",
+      "numero": "0.572",
+      "prima": "",
+      "scala": "su 1",
+      "in_pratica": "supera la maggior parte dei modelli video tradizionali pur essendo un modello liberamente accessibile."
+    }
+  ],
+  "limiti": [
+    "I problemi del test hanno forme geometriche e colori piatti poco rappresentativi del mondo reale.",
+    "Gli agenti hanno fino a 30 minuti di calcolo e possibilità di correggere il codice, mentre i modelli video generano la risposta al volo.",
+    "L'approccio potrebbe non funzionare bene su video reali con illuminazione variabile e texture complesse."
+  ],
+  "esempio_concreto": "Per animare la quarta figura di una serie di cerchi di dimensione crescente, l'IA non prova a 'immaginare' l'animazione, ma misura i primi cerchi tramite codice e ne programma il rendering matematicamente esatto.",
+  "perche_ti_riguarda": "Dimostra che per far ragionare le IA sulle immagini è molto più efficace farle programmare ed eseguire calcoli logici piuttosto che farle 'sognare' fotogrammi.",
+  "gancio": "Per far risolvere un rompicapo visivo a un'IA non occorre chiederle di disegnare la soluzione, ma di scrivere un software che la calcoli al millimetro.",
+  "termini": [
+    {
+      "termine": "VBVR-Pro-Bench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un insieme di 500 problemi di ragionamento visivo con regole matematiche per testare le capacità delle IA.",
+      "usa": "spiegazione",
+      "pronuncia": "vi bi vi erre pro bench"
+    },
+    {
+      "termine": "Codex",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'agente di intelligenza artificiale per la programmazione che ha ottenuto il punteggio migliore nei test.",
+      "usa": "termine",
+      "pronuncia": "Còdecs"
+    },
+    {
+      "termine": "GLM-5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale a codice aperto che ha ottenuto le prestazioni migliori tra quelli trasparenti.",
+      "usa": "termine",
+      "pronuncia": "gi elle emme cinque"
+    }
+  ],
+  "soggetto_immagine": "a computer code editor window next to a simple geometric puzzle frame",
+  "hashtag": [
+    "AI",
+    "RagionamentoVisivo",
+    "AgentiDiCodice",
+    "Python",
+    "VisioneArtificiale"
+  ]
+}

@@ -1,0 +1,17 @@
+AI Paper in Pillole #110 - Programmare la visione: come l'AI risolve enigmi visivi programmando invece di disegnare
+
+Per mostrare la quarta figura di una serie di cerchi di dimensione crescente, i modelli video tradizionali cercano di creare i singoli pixel fotogramma per fotogramma. Questo processo risulta poco affidabile quando occorre fare calcoli esatti o seguire regole di logica visiva.
+
+Invece di far disegnare la soluzione all'intelligenza artificiale, si chiede a un agente di programmazione di scrivere del codice in Python. L'agente riceve l'immagine iniziale e le istruzioni del problema. Analizza i pixel per identificare forme, colori e relazioni tra gli oggetti. Scrive un programma informatico che calcola la soluzione passo dopo passo. Infine, il programma viene eseguito e renderizza il video finale con la risposta esatta.
+
+Nel test di ragionamento visivo, l'agente di codice ha ottenuto un punteggio complessivo di 0,923 su 1. Questo risultato rappresenta un netto passo avanti rispetto ai modelli video tradizionali e risolve quasi tutti i problemi proposti. Il miglior modello a codice aperto ha raggiunto un punteggio di 0,572 su 1, superando la maggior parte dei modelli video tradizionali pur essendo liberamente accessibile. Come limite, i problemi del test usano solo forme geometriche e colori piatti poco rappresentativi del mondo reale.
+
+Il paper è di Dezhi Luo, Fengyuan Yu, Haotian Zhang e altri 11 autori.
+
+Link al paper: https://arxiv.org/abs/2611.34813
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #RagionamentoVisivo #AgentiDiCodice #Python #VisioneArtificiale
