@@ -1,0 +1,95 @@
+{
+  "nome_breve": "EponaX",
+  "problema": "I modelli di guida autonoma devono elaborare continuamente le immagini di molte telecamere per pianificare le decisioni di guida. I computer a bordo dei veicoli hanno risorse di calcolo limitate e faticano a elaborare gli scenari a lungo termine in tempo reale.",
+  "idea": "EponaX riorganizza i dati visivi mantenendo ad alta risoluzione solo la vista frontale e comprimendo le altre cinque telecamere. Durante l'addestramento impara a prevedere l'evoluzione del contesto visivo e stradale, ma a bordo del veicolo calcola in modo rapido solo la traiettoria da seguire.",
+  "come_funziona": [
+    "Raccoglie i dati da sei telecamere attorno all'auto e le indicazioni della mappa di navigazione.",
+    "Preserva i dettagli fini della telecamera frontale e comprime di 16 volte le cinque viste periferiche.",
+    "Integra le informazioni visive con la navigazione in una sola struttura di calcolo temporale.",
+    "Usa il modulo TrajLoop per affinare la traiettoria ad ogni passo di elaborazione."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio di pianificazione della guida ottenuto nel test NAVSIM v1 dopo la fase di rifinitura",
+      "numero": "92.5",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Un punteggio eccellente nelle simulazioni di pianificazione della guida autonoma."
+    },
+    {
+      "fatto": "Punteggio di pianificazione della guida ottenuto nel benchmark NAVSIM v2 nel test navtest",
+      "numero": "91.8",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Prestazioni estremamente elevate anche nei test di simulazione di nuova generazione."
+    },
+    {
+      "fatto": "Frequenza di aggiornamento della traiettoria calcolata a bordo del veicolo reale durante la guida",
+      "numero": "10 Hz",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Calcola e aggiorna la rotta 10 volte al secondo per garantire risposte immediate agli imprevisti."
+    },
+    {
+      "fatto": "Media di interventi di sicurezza necessari da parte del conducente umano su tre percorsi urbani",
+      "numero": "3-5",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Pochissime correzioni umane richieste ogni cento chilometri guidati nel traffico cittadino."
+    }
+  ],
+  "limiti": [
+    "Su uno specifico percorso urbano il tasso di interventi umani è stato molto più alto, arrivando a 10,3 ogni 100 km.",
+    "Circa l'80% degli interventi umani è servito a correggere violazioni del codice della strada, come risposte errate ai semafori o uscite dalla corsia indicata.",
+    "Fornire al modello l'azione corrente del veicolo lo portava a proseguire l'azione a occhi chiusi anche al cambiare del traffico, costringendo i ricercatori a rimuovere questo dato."
+  ],
+  "esempio_concreto": "Un'auto a guida autonoma che naviga nelle trafficate strade di Shanghai, affrontando incroci, svolte a sinistra, pedoni, scooter e pioggia notturna.",
+  "perche_ti_riguarda": "Dimostra come i futuri veicoli autonomi potranno prendere decisioni di guida sicure in tempo reale nel traffico cittadino senza richiedere supercomputer a bordo.",
+  "gancio": "Testata per 240 chilometri nelle strade di Shanghai, un'auto a guida autonoma ricalcola la propria traiettoria 10 volte al secondo e richiede pochissime correzioni al guidatore umano.",
+  "termini": [
+    {
+      "termine": "EponaX",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello mondo-azione per la pianificazione delle traiettorie dei veicoli autonomi.",
+      "usa": "termine",
+      "pronuncia": "Èpona Ex"
+    },
+    {
+      "termine": "TrajLoop",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modulo interno al sistema che affina progressivamente il percorso ideale del veicolo.",
+      "usa": "termine",
+      "pronuncia": "Tràge Lup"
+    },
+    {
+      "termine": "NAVSIM",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un benchmark di simulazione standard per misurare le prestazioni dei modelli di guida autonoma.",
+      "usa": "termine",
+      "pronuncia": "Nàv Sim"
+    },
+    {
+      "termine": "Flow-GRPO",
+      "tipo": "sigla",
+      "espansione_inglese": "Flow-Guided Group Relative Policy Optimization",
+      "significato": "ottimizzazione della politica relativa di gruppo guidata dal flusso",
+      "spiegazione": "Una tecnica di addestramento avanzata utilizzata per perfezionare le decisioni del modello.",
+      "usa": "spiegazione",
+      "pronuncia": "Flòu Gì Erre Pi O"
+    }
+  ],
+  "soggetto_immagine": "a top down icon of a self driving vehicle navigating an urban road grid with multi-directional sensors",
+  "hashtag": [
+    "AI",
+    "GuidaAutonoma",
+    "EponaX",
+    "Robotica",
+    "PianificazioneTraiettoria"
+  ]
+}

@@ -1,0 +1,17 @@
+AI Paper in Pillole #111 - EponaX: come far guidare un'auto autonoma ricalcolando la rotta in tempo reale
+
+Un'auto a guida autonoma naviga nelle strade di Shanghai tra incroci, pedoni, scooter e pioggia notturna. Per muoversi deve elaborare continuamente le immagini inviate dalle sue telecamere. I computer a bordo dei veicoli hanno risorse di calcolo limitate. Faticano a gestire tutti i dati visivi per pianificare le decisioni di guida a lungo termine in tempo reale.
+
+Il sistema EponaX riorganizza le informazioni visive in modo efficiente. Mantiene ad alta risoluzione solo la vista della telecamera frontale. Comprime di 16 volte le cinque telecamere periferiche. Integra questi dati con la mappa di navigazione. Durante la guida, un modulo interno chiamato TrajLoop affina la traiettoria da seguire a ogni passaggio di calcolo.
+
+A bordo del veicolo il sistema aggiorna la rotta a 10 Hz, ossia 10 volte al secondo, garantendo risposte immediate agli imprevisti. Nel traffico cittadino richiede in media soltanto tra tre e cinque interventi umani ogni cento chilometri. Come limite, su un singolo percorso gli interventi sono saliti a 10,3 ogni cento chilometri, soprattutto per risposte errate ai semafori o uscite dalla corsia.
+
+Il paper è di Mingxiao Li, Zhijian Shu, Wei Yin e altri 12 autori, e conta 31 pagine con 15 figure.
+
+Link al paper: https://arxiv.org/abs/2611.35081
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GuidaAutonoma #EponaX #Robotica #PianificazioneTraiettoria

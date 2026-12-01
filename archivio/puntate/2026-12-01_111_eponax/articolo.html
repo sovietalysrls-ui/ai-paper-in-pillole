@@ -1,0 +1,30 @@
+<p>Una macchina sta guidando nel centro di Shanghai durante una notte di pioggia battente. Le strade sono piene di scooter e pedoni che attraversano all&#x27;improvviso. L&#x27;automobile deve svoltare a sinistra in un incrocio molto trafficato. Per prendere la decisione giusta deve valutare la strada in una frazione di secondo.</p>
+<h2>Il problema del calcolo sulle auto autonome</h2>
+<p>I veicoli a guida autonoma utilizzano molte telecamere attorno alla carrozzeria. Il computer di bordo deve analizzare i filmati di tutti i sensori nello stesso istante. I computer installati sui veicoli hanno risorse di calcolo limitate.</p>
+<p>Elaborare continuamente immagini ad alta risoluzione da molte direzioni richiede molta energia. I sistemi tradizionali faticano a calcolare le decisioni di guida a lungo termine in tempo reale.</p>
+<h2>L&#x27;idea per risparmiare risorse di calcolo</h2>
+<p>Un gruppo di ricercatori ha proposto una soluzione chiamata EponaX. EponaX è un modello mondo-azione per la pianificazione delle traiettorie dei veicoli autonomi. Per risolvere il problema della memoria, il sistema riorganizza i dati visivi in modo intelligente.</p>
+<p>Un guidatore umano fissa la strada davanti a sé e controlla gli specchietti con la vista periferica. EponaX fa esattamente la stessa cosa. Il sistema mantiene ad alta risoluzione solo l&#x27;immagine della telecamera frontale. Le immagini delle altre cinque telecamere vengono compresse di 16 volte per occupare meno memoria.</p>
+<h2>Come funziona il sistema</h2>
+<p>Il sistema integra i dati visivi con le indicazioni geografiche per pianificare i movimenti. L&#x27;elaborazione si articola in quattro passaggi principali.</p>
+<ul>
+<li>Raccoglie i dati da sei telecamere attorno all&#x27;auto e le indicazioni della mappa di navigazione.</li>
+<li>Preserva i dettagli fini della telecamera frontale e comprime di 16 volte le cinque viste periferiche.</li>
+<li>Integra le informazioni visive con la navigazione in una sola struttura di calcolo temporale.</li>
+<li>Usa il modulo TrajLoop per affinare la traiettoria ad ogni passo di elaborazione. TrajLoop è un modulo interno al sistema che affina progressivamente il percorso ideale del veicolo.</li>
+</ul>
+<p>Per perfezionare le decisioni del sistema durante l&#x27;addestramento, i ricercatori hanno usato la tecnica Flow-GRPO. La sigla Flow-GRPO sta per Flow-Guided Group Relative Policy Optimization, cioè ottimizzazione della politica relativa di gruppo guidata dal flusso. Questa è una tecnica di addestramento avanzata utilizzata per perfezionare le decisioni del modello. A bordo del veicolo, il sistema calcola in modo rapido solo la traiettoria da seguire.</p>
+<h2>Cosa hanno scoperto i ricercatori</h2>
+<p>I ricercatori hanno provato la tecnologia sia su percorsi reali sia in simulazioni virtuali. I test sul campo sono stati condotti per 240 chilometri nelle strade di Shanghai. I risultati indicano buone capacità di gestione del traffico.</p>
+<p>Un primo risultato riguarda la frequenza di aggiornamento della traiettoria calcolata a bordo del veicolo durante la guida. Il sistema ha registrato un valore di 10 Hz. In pratica, calcola e aggiorna la rotta 10 volte al secondo per garantire risposte immediate agli imprevisti.</p>
+<p>Un secondo dato misura gli interventi di sicurezza del guidatore umano. Su tre diversi percorsi urbani, la media degli interventi umani è stata compresa tra 3 e 5 ogni cento chilometri. In pratica, sono servite pochissime correzioni umane ogni cento chilometri guidati nel traffico cittadino.</p>
+<p>I ricercatori hanno anche valutato il modello su NAVSIM, che è un benchmark di simulazione standard per misurare le prestazioni dei modelli di guida autonoma. Nel test NAVSIM v1 dopo la fase di rifinitura il sistema ha ottenuto un punteggio di pianificazione della guida pari a 92,5, mentre nel test navtest del benchmark NAVSIM v2 ha raggiunto 91,8. Questi valori servono a confrontare diversi algoritmi e indicano un punteggio eccellente e prestazioni estremamente elevate nei test di simulazione.</p>
+<h2>I limiti da superare</h2>
+<p>La tecnologia presenta comunque alcuni limiti che richiedono ulteriori studi. Su uno specifico percorso urbano il tasso di interventi umani è stato molto più alto, arrivando a 10,3 ogni 100 km. Circa l&#x27;80 per cento degli interventi umani, ossia otto correzioni su dieci, è servito a correggere violazioni del codice della strada, come risposte errate ai semafori o uscite dalla corsia indicata.</p>
+<p>I ricercatori hanno scoperto anche un problema durante la fase di sviluppo del modello. Fornire al sistema l&#x27;azione corrente del veicolo lo portava a proseguire l&#x27;azione a occhi chiusi anche al cambiare del traffico. Gli sviluppatori sono stati quindi costretti a rimuovere questo dato dall&#x27;addestramento per evitare comportamenti pericolosi.</p>
+<h2>Cosa cambia per chi legge</h2>
+<p>Questa ricerca offre spunti importanti per chi segue l&#x27;evoluzione del settore dell&#x27;auto e del commercio legato alla mobilità. Dimostra come i futuri veicoli autonomi potranno prendere decisioni di guida sicure in tempo reale nel traffico cittadino senza richiedere supercomputer a bordo.</p>
+<p>Gestire i dati visivi in modo più efficiente riduce la necessità di hardware costoso. Questo approccio rende i sistemi di guida autonoma più vicini all&#x27;adozione nei veicoli commerciali di tutti i giorni.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2611.35081" target="_blank" rel="noopener">EponaX: Recipes for Training and Deploying World-Action Models in the Real World</a> — Mingxiao Li, Zhijian Shu, Wei Yin e altri 12 autori</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

@@ -1,0 +1,65 @@
+Arianna: Un'auto a guida autonoma naviga nelle trafficate strade di Shanghai tra svolte, pedoni, scooter e pioggia notturna.
+
+Carlo: Ricalcola la propria traiettoria 10 volte al secondo e richiede pochissime correzioni al guidatore umano.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 111. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di come far guidare le auto da sole senza mettere un supercomputer nel bagagliaio.
+
+Arianna: I modelli di guida autonoma devono elaborare continuamente le immagini inviate da molte telecamere.
+
+Carlo: E i computer a bordo delle vetture hanno risorse limitate per elaborare tutti questi dati insieme.
+
+Arianna: Faticano a pianificare le decisioni di guida a lungo termine in tempo reale.
+
+Carlo: È un poco come quando guidiamo e cerchiamo di guardare contemporaneamente tutti gli specchietti e la mappa. Alla fine ci affatichiamo e rischiamo di rallentare i nostri riflessi al volante.
+
+Arianna: Il nuovo sistema EponaX risolve il problema riorganizzando i dati visivi a bordo della vettura.
+
+Carlo: In che modo riesce a risparmiare memoria e potenza di calcolo?
+
+Arianna: Mantiene in alta risoluzione soltanto la vista della telecamera frontale dell'auto. Comprime invece di 16 volte le immagini inviate dalle altre cinque telecamere periferiche.
+
+Carlo: In pratica mette a fuoco la strada davanti e controlla i lati con la coda dell'occhio.
+
+Arianna: Il tuo paragone rende bene l'idea della tecnica utilizzata. Durante l'addestramento il sistema impara a prevedere l'evoluzione dell'ambiente stradale. A bordo del veicolo calcola poi in modo rapido solo la traiettoria precisa da seguire.
+
+Carlo: E come fa a mettere insieme tutte queste informazioni visive con il percorso da fare?
+
+Arianna: Raccoglie i dati delle sei telecamere e le indicazioni della mappa di navigazione. Integra la vista e la navigazione in un'unica struttura di calcolo nel tempo. Poi usa un modulo interno chiamato TrajLoop per affinare la traiettoria a ogni passo.
+
+Carlo: Quali risultati ha ottenuto questo metodo nelle prove pratiche di guida?
+
+Arianna: Il sistema ha ottenuto un punteggio eccellente nelle simulazioni di pianificazione della guida autonoma. Ha mostrato prestazioni estremamente elevate anche nei test di simulazione di nuova generazione.
+
+Carlo: E per quanto riguarda la reattività della vettura mentre si trova davvero in strada?
+
+Arianna: A bordo del veicolo aggiorna la rotta 10 volte al secondo. Questo garantisce risposte immediate a qualsiasi imprevisto durante la marcia nel traffico. Inoltre ha richiesto pochissime correzioni umane ogni cento chilometri guidati in città.
+
+Carlo: In pratica significa muoversi in sicurezza senza sobbalzi o indecisioni del sistema.
+
+Arianna: Trovate i numeri precisi e i dettagli sul nostro sito e nel paper, con il link nella descrizione.
+
+Carlo: Ci sono situazioni in cui il modello mostra ancora qualche limite?
+
+Arianna: Su un percorso urbano specifico il tasso di interventi umani è stato più alto. Circa l'80 per cento di questi interventi serviva a correggere violazioni del codice della strada.
+
+Carlo: Come errori ai semafori o uscite involontarie dalla corsia di marcia.
+
+Arianna: C'è stato anche un altro limite particolare scoperto durante gli esperimenti. Fornendo al modello la sua azione corrente, l'auto tendeva a guidare a occhi chiusi.
+
+Carlo: Proseguiva per inerzia anche se il traffico intorno cambiava all'improvviso.
+
+Arianna: I ricercatori hanno dovuto rimuovere quel dato per costringere il modello a guardare la strada.
+
+Carlo: Per quale motivo questa ricerca riguarda da vicino chi ci ascolta ogni giorno?
+
+Arianna: Dimostra che i futuri veicoli autonomi potranno guidare sicuri in città senza richiedere supercomputer a bordo.
+
+Carlo: Se la puntata vi è piaciuta, lasciateci un like e le cinque stelle sulle applicazioni di podcast.
+
+Arianna: Seguite il canale per non perdere i prossimi episodi. Un saluto caloroso da Arianna.
+
+Carlo: E un caro saluto da Carlo. A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.
