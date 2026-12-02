@@ -148,13 +148,21 @@ jobs:
           if [ -n "$WP" ]; then cp "$WP" uscita/OGGI/.lavoro/it/wordpress.json; fi
           echo "Voce da rifare per la puntata $NUM"
 
+      # ffmpeg monta l'audio. GitHub dà ogni notte un computer nuovo, quindi va
+      # installato ogni volta. Se i server di Ubuntu sono lenti, dopo pochi
+      # minuti si rinuncia e si scarica una copia pronta.
       - name: Installa programmi
+        timeout-minutes: 15
         run: |
-          if ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq ffmpeg
-          fi
           pip install -q -r requirements.txt
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            if ! { sudo timeout 180 apt-get update -qq && sudo timeout 240 apt-get install -y -qq ffmpeg; }; then
+              echo "Server di Ubuntu lenti: uso la copia pronta di ffmpeg"
+              pip install -q static-ffmpeg
+              DIR=$(python -c "import static_ffmpeg.run as r, os; f,_=r.get_or_fetch_platform_executables_else_raise(); print(os.path.dirname(f))")
+              echo "$DIR" >> "$GITHUB_PATH"
+            fi
+          fi
 
       - name: Prepara la puntata
         env:

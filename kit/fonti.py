@@ -71,6 +71,27 @@ def candidati(cfg_scelta, oggi):
 # ---------------------------------------------------------------------
 
 def metadati_arxiv(arxiv_id):
+    """Titolo, autori, abstract. Prima arXiv; se arXiv rifiuta (succede: a volte
+    blocca i server di GitHub con il codice 403), si usano i dati di Hugging Face."""
+    try:
+        return _metadati_da_arxiv(arxiv_id)
+    except RuntimeError as e:
+        print(f"   arXiv non risponde ({e}): uso i dati di Hugging Face")
+        return metadati_hf(arxiv_id)
+
+
+def metadati_hf(arxiv_id):
+    r = scarica(f"https://huggingface.co/api/papers/{arxiv_id}")
+    d = r.json()
+    return {
+        "titolo": " ".join((d.get("title") or "").split()),
+        "autori": [a.get("name") for a in d.get("authors", []) if a.get("name")],
+        "commento": "",
+        "abstract": " ".join((d.get("summary") or "").split()),
+    }
+
+
+def _metadati_da_arxiv(arxiv_id):
     r = scarica(f"https://export.arxiv.org/api/query?id_list={arxiv_id}")
     s = BeautifulSoup(r.text, "lxml-xml")
     voce = s.find("entry")
