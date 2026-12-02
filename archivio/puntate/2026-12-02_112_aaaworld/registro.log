@@ -1,0 +1,87 @@
+[08:39:38] ===== Avvio 2026-12-02 08:39 =====
+[08:39:38] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[08:39:39]    liste trovate: 2026-12-01 (50 paper), 2026-11-30 (50 paper), 2026-11-27 (22 paper), 2026-11-26 (50 paper), 2026-11-25 (50 paper)
+[08:39:39]    provo 2611.38800 (112 voti, lista del 2026-12-01): AAAWorld: How Far Are We From Generating AAA Games With a Single Promp
+[08:41:21] ✔ Scelta e lettura del paper — 2611.38800 · 112 voti · arxiv-html · 2549 parole utili
+[08:41:22] ▶ Scheda dei fatti — 1 pezzi da leggere
+[08:41:22] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + AAAWorld + Experiments an
+[08:41:22]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:41:45]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:42:10] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[08:42:25]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:42:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:43:11] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[08:43:15]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:44:48] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[08:44:51]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:50:30]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[08:55:50] ✔ Scheda dei fatti — AAAWorld · 4 risultati · 4 termini
+[08:55:51] ▶ Dialogo — puntata #112
+[09:05:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[09:07:08] ✔ Dialogo — 32 battute, 566 parole
+[09:07:09] ▶ Controlli e correzioni
+[09:07:09]    giro 1: nessun problema (566 parole, massimo 736)
+[09:07:09] ✔ Controlli e correzioni — nessun problema residuo
+[09:07:09] ▶ Titolo, descrizione, articolo — titolo
+[09:12:43] ▶ Titolo, descrizione, articolo — descrizione
+[09:14:01]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[09:15:56] ▶ Titolo, descrizione, articolo — articolo per il sito
+[09:16:54]    rivedi articolo: 2 problemi, correggo (giro 1)
+[09:20:09] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #112 - AAAWorld: quando le persone reali» · articolo 692 parole
+[09:20:09] ▶ Copertina
+[09:20:09]    limite al minuto raggiunto, aspetto 30 secondi
+[09:20:40] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[09:20:40]    limite al minuto raggiunto, aspetto 30 secondi
+[09:21:10]    limite al minuto raggiunto, aspetto 30 secondi
+[09:21:40]    limite al minuto raggiunto, aspetto 30 secondi
+[09:22:10] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[09:22:20] ✔ Copertina — disegnata da Gemini
+[09:22:20] ▶ Voce
+[09:22:20] ▶ Voce — turno 1 di 32 (Arianna)
+[09:22:30]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:22:33] ▶ Voce — turno 2 di 32 (Carlo)
+[09:22:51] ▶ Voce — turno 3 di 32 (Arianna)
+[09:23:04] ▶ Voce — turno 4 di 32 (Carlo)
+[09:23:19] ▶ Voce — turno 5 di 32 (Arianna)
+[09:23:34] ▶ Voce — turno 6 di 32 (Carlo)
+[09:23:48] ▶ Voce — turno 7 di 32 (Arianna)
+[09:24:02] ▶ Voce — turno 8 di 32 (Carlo)
+[09:24:21] ▶ Voce — turno 9 di 32 (Arianna)
+[09:24:36] ▶ Voce — turno 10 di 32 (Carlo)
+[09:24:49] ▶ Voce — turno 11 di 32 (Arianna)
+[09:25:03] ▶ Voce — turno 12 di 32 (Carlo)
+[09:25:16] ▶ Voce — turno 13 di 32 (Arianna)
+[09:25:27]    limite al minuto raggiunto, aspetto 32 secondi
+[09:26:03] ▶ Voce — turno 14 di 32 (Carlo)
+[09:26:13] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[09:26:23]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:26:25] ▶ Voce — turno 15 di 32 (Arianna)
+[09:26:39] ▶ Voce — turno 16 di 32 (Carlo)
+[09:26:51] ▶ Voce — turno 17 di 32 (Arianna)
+[09:27:04] ▶ Voce — turno 18 di 32 (Carlo)
+[09:27:17] ▶ Voce — turno 19 di 32 (Arianna)
+[09:27:30] ▶ Voce — turno 20 di 32 (Carlo)
+[09:27:42] ▶ Voce — turno 21 di 32 (Arianna)
+[09:28:04] ▶ Voce — turno 22 di 32 (Carlo)
+[09:28:16] ▶ Voce — turno 23 di 32 (Arianna)
+[09:28:27] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[09:28:37]    voce: la porta 'interactions' non risponde, uso generateContent
+[09:28:42] ▶ Voce — turno 24 di 32 (Carlo)
+[09:28:55] ▶ Voce — turno 25 di 32 (Arianna)
+[09:29:09] ▶ Voce — turno 26 di 32 (Carlo)
+[09:29:24] ▶ Voce — turno 27 di 32 (Arianna)
+[09:29:39] ▶ Voce — turno 28 di 32 (Carlo)
+[09:29:52] ▶ Voce — turno 29 di 32 (Arianna)
+[09:30:07] ▶ Voce — turno 30 di 32 (Carlo)
+[09:30:20] ▶ Voce — turno 31 di 32 (Arianna)
+[09:30:34] ▶ Voce — turno 32 di 32 (Carlo)
+[09:30:49]    controllo voci: Carlo ~124 Hz, Arianna ~169 Hz, tutto in ordine
+[09:30:49] ✔ Voce — 32 turni, una voce per richiesta + frase finale
+[09:30:50] ▶ Montaggio audio
+[09:30:57] ✔ Montaggio audio — 4.3 minuti in tutto, voce 3.7 minuti, 155 parole al minuto
+[09:30:57] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[09:30:57] ▶ Consegna su Telegram
+[09:31:07] ✔ Consegna su Telegram — 5 file inviati
+[09:31:08] ▶ Registro e chiusura
+[09:31:08] Richieste al modello di testo: 11
+[09:31:08] memoria video non misurata (nvidia-smi assente)

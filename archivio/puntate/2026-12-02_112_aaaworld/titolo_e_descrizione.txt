@@ -1,0 +1,17 @@
+AI Paper in Pillole #112 - AAAWorld: quando le persone reali testano i videogiochi generati dall'AI
+
+Un creatore di contenuti chiede a un'intelligenza artificiale di generare un piccolo livello di corsa. Il codice prodotto supera tutti i controlli informatici senza mostrare errori. Durante la prova la macchina non gira bene nelle curve e il gioco risulta frustrante. I test automatici tradizionali non vedono questo problema. Essi valutano solo la struttura del codice e ignorano l'esperienza reale del giocatore.
+
+AAAWorld introduce un sistema di valutazione basato su mille e un giochi di riferimento. Un collaudatore umano gioca alla versione generata dall'intelligenza artificiale e registra tutta la sessione. Assegna quindi un punteggio a stabilità, grafica e reattività dei comandi. Infine, un sistema automatico studia le partite registrate per imparare a giudicare i videogiochi imitando le valutazioni umane.
+
+Nelle sfide più semplici, il modello migliore raggiunge il 46,61 per cento della qualità del gioco di riferimento. I test automatici tradizionali hanno una correlazione di solo 0,174 su 1 con le valutazioni umane. Questi controlli si disallineano quasi completamente da ciò che le persone provano davvero giocando. Un limite del sistema riguarda l'applicazione, che vale solo per piccole scene nel browser e non per videogiochi complessi.
+
+Il paper è di Pengfei Zhou, Yixing Ma, Weidong Tang e altri 48 autori.
+
+Link al paper: https://arxiv.org/abs/2611.38800
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Videogiochi #AAAWorld #IntelligenzaArtificiale #Benchmark

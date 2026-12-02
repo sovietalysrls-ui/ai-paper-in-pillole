@@ -1,5 +1,6 @@
 # Pronunce proposte dal modello. Copia in lingue/it/pronuncia.yaml quelle giuste (correggendole se serve).
 3D Slicer: Tri Dì Slàiser
+AAAWorld: A A A Uèrld
 AGI: a gi i
 ALFWorld: Àlf uòrld
 APEX: Èipex
@@ -52,6 +53,7 @@ GLM-5.2: Gi Elle Èm cinque virgola due
 GPT-6 Astra: Gi-Pi-Ti Sèis Àstra
 GPT-6-Astra: Gipi-tì sèi Àstra
 GSM8K: Gi Esse Emme òtto kà
+Game Reviewer Agent: Ghéim Riviùer Éigient
 GenEval: jen evàl
 Genie: Gìni
 Granite-4.1-8B: Grànait quattro punto uno òtto bi
@@ -159,6 +161,7 @@ Tactile-JEPA: Tàctail Gèpa
 Tau2: Tàu dùe
 TeleGym: Tèle Gim
 The Trinity: Dhe Trìniti
+Three.js: Trì Gi Ès
 ToolRet: Tùl-ret
 ToolSpace: Tùl Spèis
 TrajLoop: Tràge Lup
