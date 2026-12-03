@@ -1,0 +1,17 @@
+AI Paper in Pillole #113 - Freehand: come lasciare liberi gli agenti AI li rende più veloci ed economici
+
+Un professionista chiede all'intelligenza artificiale di analizzare un lungo documento in formato PDF. I sistemi attuali impongono regole rigide e strumenti predefiniti prima ancora di conoscere il compito. Per colpa di un timer fisso di 30 secondi, un agente ha eseguito 334 chiamate di controllo inutili durante un unico lavoro. Questo approccio provoca sprechi di memoria, costi elevati e lunghi tempi di attesa.
+
+Lo studio presenta Freehand, un sistema che elimina ogni strumento preimpostato per l'intelligenza artificiale. Al modello viene fornita soltanto un'interfaccia a riga di comando per dare istruzioni dirette al computer. L'agente salva la propria memoria in un semplice file di testo e controlla i consumi con un contatore integrato. Il sistema scrive script personalizzati e gestisce il lavoro in totale libertà senza vincoli di tempo.
+
+Nei modelli avanzati, questo approccio riduce il costo medio di elaborazione del 49 per cento. In pratica, si spende circa la metà del costo richiesto in precedenza dai sistemi ufficiali. Il punteggio medio fa un passo avanti chiaro in tutti i test rispetto ai sistemi di gestione ufficiali. Sui modelli meno potenti, tuttavia, le vecchie regole fisse garantiscono ancora prestazioni migliori.
+
+Il paper è di Zezi Zeng, Yuke Zhao, Muzhao Tian e altri 7 autori, e conta 31 pagine con 7 figure.
+
+Link al paper: https://arxiv.org/abs/2612.02442
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AgentiAI #Freehand #Informatica #ModelliDiLinguaggio

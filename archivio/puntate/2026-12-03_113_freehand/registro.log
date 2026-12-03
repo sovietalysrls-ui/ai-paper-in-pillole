@@ -1,0 +1,97 @@
+[01:32:28] ===== Avvio 2026-12-03 01:32 =====
+[01:32:29] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[01:32:30]    liste trovate: 2026-12-02 (50 paper), 2026-12-01 (50 paper), 2026-11-30 (50 paper), 2026-11-27 (22 paper), 2026-11-26 (50 paper)
+[01:32:30]    provo 2612.02442 (140 voti, lista del 2026-12-02): Freehand: The Bitter Lesson Comes to Agent Harnesses
+[01:32:30] ✔ Scelta e lettura del paper — 2612.02442 · 140 voti · arxiv-html · 4768 parole utili
+[01:32:30] ▶ Scheda dei fatti — 1 pezzi da leggere
+[01:32:30] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + How Harnesses Shape Agent
+[01:32:30]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:32:51]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:33:11] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[01:33:11]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:33:31]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:33:52] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[01:34:23] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[01:37:05] ✔ Scheda dei fatti — Freehand · 3 risultati · 4 termini
+[01:37:05] ▶ Dialogo — puntata #113
+[01:37:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:37:45]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:38:15] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[01:39:23] ✔ Dialogo — 45 battute, 591 parole
+[01:39:23] ▶ Controlli e correzioni
+[01:39:23]    giro 1: nessun problema (591 parole, massimo 736)
+[01:39:23] ✔ Controlli e correzioni — nessun problema residuo
+[01:39:23] ▶ Titolo, descrizione, articolo — titolo
+[01:39:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:39:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[01:43:27] ▶ Titolo, descrizione, articolo — descrizione
+[01:43:59]    rivedi descrizione: 2 problemi, correggo (giro 1)
+[01:44:44] ⚠ Gemini testo: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[01:44:56] ▶ Titolo, descrizione, articolo — articolo per il sito
+[01:46:18] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #113 - Freehand: come lasciare liberi gl» · articolo 841 parole
+[01:46:19] ▶ Copertina
+[01:46:19]    limite al minuto raggiunto, aspetto 30 secondi
+[01:46:49] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[01:46:49] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[01:46:58] ✔ Copertina — disegnata da Gemini
+[01:46:58] ▶ Voce
+[01:46:58] ▶ Voce — turno 1 di 45 (Carlo)
+[01:47:09]    voce: la porta 'interactions' non risponde, uso generateContent
+[01:47:12] ▶ Voce — turno 2 di 45 (Arianna)
+[01:47:23] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[01:47:33]    voce: la porta 'interactions' non risponde, uso generateContent
+[01:47:35] ▶ Voce — turno 3 di 45 (Carlo)
+[01:47:48] ▶ Voce — turno 4 di 45 (Arianna)
+[01:48:01] ▶ Voce — turno 5 di 45 (Carlo)
+[01:48:14] ▶ Voce — turno 6 di 45 (Arianna)
+[01:48:24] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[01:48:34]    voce: la porta 'interactions' non risponde, uso generateContent
+[01:48:37] ▶ Voce — turno 7 di 45 (Carlo)
+[01:48:51] ▶ Voce — turno 8 di 45 (Arianna)
+[01:49:05] ▶ Voce — turno 9 di 45 (Carlo)
+[01:49:18] ▶ Voce — turno 10 di 45 (Arianna)
+[01:49:32] ▶ Voce — turno 11 di 45 (Carlo)
+[01:49:45] ▶ Voce — turno 12 di 45 (Arianna)
+[01:49:59] ▶ Voce — turno 13 di 45 (Carlo)
+[01:50:13] ▶ Voce — turno 14 di 45 (Arianna)
+[01:50:26] ▶ Voce — turno 15 di 45 (Carlo)
+[01:50:40] ▶ Voce — turno 16 di 45 (Arianna)
+[01:50:53] ▶ Voce — turno 17 di 45 (Carlo)
+[01:51:06] ▶ Voce — turno 18 di 45 (Arianna)
+[01:51:20] ▶ Voce — turno 19 di 45 (Carlo)
+[01:51:33] ▶ Voce — turno 20 di 45 (Arianna)
+[01:51:47] ▶ Voce — turno 21 di 45 (Carlo)
+[01:52:00] ▶ Voce — turno 22 di 45 (Arianna)
+[01:52:14] ▶ Voce — turno 23 di 45 (Carlo)
+[01:52:27] ▶ Voce — turno 24 di 45 (Arianna)
+[01:52:41] ▶ Voce — turno 25 di 45 (Carlo)
+[01:52:54] ▶ Voce — turno 26 di 45 (Arianna)
+[01:53:08] ▶ Voce — turno 27 di 45 (Carlo)
+[01:53:21] ▶ Voce — turno 28 di 45 (Arianna)
+[01:53:35] ▶ Voce — turno 29 di 45 (Carlo)
+[01:53:48] ▶ Voce — turno 30 di 45 (Arianna)
+[01:54:02] ▶ Voce — turno 31 di 45 (Carlo)
+[01:54:15] ▶ Voce — turno 32 di 45 (Arianna)
+[01:54:29] ▶ Voce — turno 33 di 45 (Carlo)
+[01:54:43] ▶ Voce — turno 34 di 45 (Arianna)
+[01:54:57] ▶ Voce — turno 35 di 45 (Carlo)
+[01:55:10] ▶ Voce — turno 36 di 45 (Arianna)
+[01:55:24] ▶ Voce — turno 37 di 45 (Carlo)
+[01:55:38] ▶ Voce — turno 38 di 45 (Arianna)
+[01:55:52] ▶ Voce — turno 39 di 45 (Carlo)
+[01:56:05] ▶ Voce — turno 40 di 45 (Arianna)
+[01:56:19] ▶ Voce — turno 41 di 45 (Carlo)
+[01:56:33] ▶ Voce — turno 42 di 45 (Arianna)
+[01:56:46] ▶ Voce — turno 43 di 45 (Carlo)
+[01:56:59] ▶ Voce — turno 44 di 45 (Arianna)
+[01:57:12] ▶ Voce — turno 45 di 45 (Carlo)
+[01:57:27]    controllo voci: Carlo ~124 Hz, Arianna ~180 Hz, tutto in ordine
+[01:57:27] ✔ Voce — 45 turni, una voce per richiesta + frase finale
+[01:57:28] ▶ Montaggio audio
+[01:57:33] ✔ Montaggio audio — 4.5 minuti in tutto, voce 3.8 minuti, 154 parole al minuto
+[01:57:34] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[01:57:34] ▶ Consegna su Telegram
+[01:57:42] ✔ Consegna su Telegram — 5 file inviati
+[01:57:43] ▶ Registro e chiusura
+[01:57:43] Richieste al modello di testo: 10 (usata anche la chiave a pagamento)
+[01:57:43] memoria video non misurata (nvidia-smi assente)

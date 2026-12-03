@@ -1,0 +1,87 @@
+{
+  "nome_breve": "Freehand",
+  "problema": "Gli ambienti di supporto per gli agenti AI impongono strategie fissee strumenti predefiniti prima ancora che il modello conosca il compito. Questo approccio aiuta i modelli deboli, ma limita le capacità dei modelli più avanzati, causando sprechi di risorse e lunghi tempi di attesa.",
+  "idea": "Freehand elimina tutte le regole rigide e gli strumenti preimpostati per l intelligenza artificiale. Al modello vengono forniti soltanto una shell di comando, un file per gestire la propria memoria e un contatore di risorse, lasciandogli la completa libertà decisionale.",
+  "come_funziona": [
+    "Fornisce all agente AI un interfaccia a riga di comando minimale anziché strumenti precostruiti.",
+    "Lascia che il modello salvi ed editi i suoi ricordi direttamente in un file di testo.",
+    "Permette all agente di monitorare i consumi tramite un contatore di risorse integrato.",
+    "Consente al modello di scrivere script personalizzati ed eseguire i compiti senza vincoli di tempo prefissati."
+  ],
+  "risultati": [
+    {
+      "fatto": "Miglioramento del punteggio medio ottenuto dall agente rispetto agli harness proprietari nei modelli avanzati.",
+      "numero": "5.1 points",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "un passo avanti chiaro in tutti i test rispetto ai sistemi di gestione ufficiali."
+    },
+    {
+      "fatto": "Riduzione media del costo di elaborazione per ciascun compito rispetto agli harness proprietari.",
+      "numero": "49%",
+      "prima": "$6.70",
+      "scala": "",
+      "in_pratica": "si spende circa la metà del costo richiesto in precedenza dai sistemi ufficiali."
+    },
+    {
+      "fatto": "Tempo aggiuntivo impiegato dagli altri sistemi rispetto a Freehand nei test comparativi controllati.",
+      "numero": "17–62%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "gli altri sistemi sono nettamente più lenti a completare le stesse attività."
+    }
+  ],
+  "limiti": [
+    "Sui modelli meno potenti, gli harness tradizionali con regole fisse continuano ad avere prestazioni migliori.",
+    "I modelli attuali sono addestrati principalmente su schemi di strumenti rigidi e non sull uso diretto di riga di comando e file di testo."
+  ],
+  "esempio_concreto": "Un professionista chiede all intelligenza artificiale di analizzare un lungo documento PDF da 78 pagine. Anziché caricare l intero file nella conversazione occupando memoria, l agente usa la riga di comando per estrarre direttamente soltanto le righe di testo utili.",
+  "perche_ti_riguarda": "Rendere gli agenti di intelligenza artificiale più liberi significa avere strumenti molto più veloci, economici ed efficaci nel risolvere problemi complessi sul lavoro.",
+  "gancio": "Per colpa di un timer fisso impostato a 30 secondi, un agente AI ha effettuato ben 334 chiamate di controllo inutili durante un unico lavoro, anziché attendere semplicemente la fine dell operazione.",
+  "termini": [
+    {
+      "termine": "Freehand",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di gestione essenziale per agenti AI presentato nello studio.",
+      "usa": "termine",
+      "pronuncia": "Frì-hènd"
+    },
+    {
+      "termine": "Codex",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un sistema di intelligenza artificiale orientato alla scrittura di codice.",
+      "usa": "termine",
+      "pronuncia": "Cò-deks"
+    },
+    {
+      "termine": "Claude Code",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Ambiente proprietario di gestione dell agente AI Claude per la programmazione.",
+      "usa": "termine",
+      "pronuncia": "Clòd Còud"
+    },
+    {
+      "termine": "Gemini CLI",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Interfaccia a riga di comando ufficiale per i modelli di intelligenza artificiale Gemini.",
+      "usa": "termine",
+      "pronuncia": "Gè-mi-ni Cì-Elle-Ai"
+    }
+  ],
+  "soggetto_immagine": "a simple computer terminal window showing a clean command line prompt and a tiny resource counter icon",
+  "hashtag": [
+    "AI",
+    "AgentiAI",
+    "Freehand",
+    "Informatica",
+    "ModelliDiLinguaggio"
+  ]
+}
