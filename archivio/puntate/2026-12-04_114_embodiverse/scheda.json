@@ -1,0 +1,89 @@
+{
+  "nome_breve": "EmbodiVerse",
+  "problema": "I test attuali per l'intelligenza fisica valutano i robot solo in condizioni ideali e su pochissimi modelli di macchine. Quando si verificano guasti inaspettati o si usano strutture robotiche insolite, l'intelligenza artificiale non sa come adattarsi.",
+  "idea": "Gli autori presentano EmbodiVerse, un benchmark su grande scala che valuta l'intelligenza fisica dell'AI su 143 forme di robot differenti e 1.000 compiti fisici realistici, testando la capacità di reazione di fronte a guasti ai sensori e ai motori.",
+  "come_funziona": [
+    "Vengono creati 1.000 compiti fisici simulati appartenenti a 5 settori applicativi del mondo reale.",
+    "Si mettono a disposizione 143 tipologie differenti di robot con varie strutture e forme.",
+    "Si introducono disturbi come assenza di mappe del corpo, errori ai sensori o guasti agli attuatori.",
+    "I modelli di intelligenza artificiale controllano i robot inviando codice e comandi tramite un'interfaccia dedicata.",
+    "Si valuta se l'AI riesce a comprendere la forma del robot e a pianificare le azioni giuste per completare il compito."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo massimo in condizioni ideali senza disturbi registrato da GPT-6.2 Astra su EmbodiVerse-100.",
+      "numero": "47.0%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Nelle condizioni perfette, persino il modello migliore riesce a completare il compito fisicamente meno di una volta su due."
+    },
+    {
+      "fatto": "Tasso di successo massimo ottenuto dal modello Claude Opus 5.5 in presenza di un singolo disturbo o guasto.",
+      "numero": "35.7%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quando si verifica un problema improvviso a un motore o a un sensore, le probabilità di successo scendono a circa un terzo dei tentativi."
+    },
+    {
+      "fatto": "Tasso di successo ottenuto dai modelli migliori in presenza di disturbi combinati su due dimensioni.",
+      "numero": "25.0%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Se si sommano più guasti contemporaneamente, l'intelligenza artificiale riesce a portare a termine il lavoro soltanto una volta su quattro."
+    }
+  ],
+  "limiti": [
+    "La simulazione si mette in pausa mentre l'AI elabora le decisioni a causa della latenza dei modelli.",
+    "Alcune interazioni fisiche complesse usano approssimazioni e non rispecchiano perfettamente la realtà.",
+    "La valutazione viene fatta solo in simulazione senza test fisici su robot reali."
+  ],
+  "esempio_concreto": "Un'imbarcazione robotica per la raccolta di rifiuti trova una bottiglia di plastica bloccata nel nastro trasportatore; capisce l'intoppo e inverte la marcia del nastro per sbloccarla.",
+  "perche_ti_riguarda": "In futuro vorremmo robot capaci di aiutarci in casa o nelle emergenze, ma questo studio dimostra che le AI attuali sanno capire cosa fare solo in teoria, mentre faticano ancora a controllare il corpo in modo sicuro di fronte agli imprevisti.",
+  "gancio": "Un robot a forma di serpente ruota la propria telecamera per calcolare la distanza da un palo prima di arrampicarsi. I modelli di intelligenza artificiale stanno imparando a ragionare su corpi robotici mai visti prima, ma basta un sensore guasto per metterli in crisi.",
+  "termini": [
+    {
+      "termine": "EmbodiVerse",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La piattaforma di prova creata dagli autori per valutare come l'AI controlla robot di forme diverse.",
+      "usa": "termine",
+      "pronuncia": "Em-bòdi-vers"
+    },
+    {
+      "termine": "URDF",
+      "tipo": "sigla",
+      "espansione_inglese": "Unified Robot Description Format",
+      "significato": "formato unificato per la descrizione dei robot",
+      "spiegazione": "Un formato di file standard che spiega all'AI com'è fatta la struttura e quali sono i movimenti del robot.",
+      "usa": "spiegazione",
+      "pronuncia": "u erre di effe"
+    },
+    {
+      "termine": "Model Context Protocol",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un'interfaccia standard che permette al modello di intelligenza artificiale di scambiare dati con l'ambiente simulato.",
+      "usa": "spiegazione",
+      "pronuncia": "Mòdel Còntext Pròtocol"
+    },
+    {
+      "termine": "NVIDIA Isaac Sim",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un software di simulazione 3D usato per testare la fisica dei robot al computer.",
+      "usa": "termine",
+      "pronuncia": "En-vìdia Àizac Sim"
+    }
+  ],
+  "soggetto_immagine": "a variety of simple robot bodies on a virtual grid platform",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "EmbodiVerse",
+    "IntelligenzaFisica",
+    "SimulazioneAI"
+  ]
+}

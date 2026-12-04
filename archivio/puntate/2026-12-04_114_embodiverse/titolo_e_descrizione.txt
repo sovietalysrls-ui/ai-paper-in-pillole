@@ -1,0 +1,17 @@
+AI Paper in Pillole #114 - EmbodiVerse: come l'AI affronta guasti e imprevisti guidando robot di ogni forma
+
+Un'imbarcazione robotica per la raccolta dei rifiuti trova una bottiglia di plastica bloccata nel nastro trasportatore. Il sistema capisce l'intoppo e inverte la marcia per sbloccarla. Oggi i test valutano i robot solo in condizioni ideali e su pochi modelli. Quando si verificano guasti inaspettati, l'intelligenza artificiale non sa come adattarsi.
+
+Gli autori hanno creato EmbodiVerse, una piattaforma di prova per valutare come l'intelligenza artificiale controlla robot di forme diverse. Il sistema include mille compiti fisici simulati e 143 strutture di robot differenti. Durante i test vengono introdotti disturbi, come errori ai sensori o guasti ai motori. Si valuta se l'intelligenza artificiale comprende la forma della macchina e pianifica le azioni corrette.
+
+In condizioni perfette, persino il modello migliore completa il compito fisicamente nel 47% dei casi, meno di una volta su due. In presenza di un guasto a un motore o a un sensore, il tasso di successo scende al 35,7%. Un limite della ricerca è che le valutazioni avvengono solo in simulazione, senza prove su robot reali.
+
+Il paper è di Chengyang Li, Bai Xu, Chi Su e altri 52 autori.
+
+Link al paper: https://arxiv.org/abs/2612.04362
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #EmbodiVerse #IntelligenzaFisica #SimulazioneAI

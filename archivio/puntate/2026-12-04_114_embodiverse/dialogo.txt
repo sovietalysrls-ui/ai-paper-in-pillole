@@ -1,0 +1,81 @@
+Carlo: Un robot a forma di serpente ruota la propria telecamera per calcolare la distanza da un palo prima di arrampicarsi.
+
+Arianna: I modelli di intelligenza artificiale stanno imparando a ragionare su corpi robotici mai visti prima. Ma basta un sensore guasto per metterli in crisi.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 114. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di come l'intelligenza artificiale controlla i robot quando accadono imprevisti nel mondo reale.
+
+Arianna: I test attuali valutano l'intelligenza fisica dei robot solo in condizioni ideali e su pochi modelli di macchine.
+
+Carlo: Quindi le macchine vengono provate solo in laboratorio dove tutto funziona sempre benissimo.
+
+Arianna: Quando si verificano guasti inaspettati o strutture robotiche insolite, l'intelligenza artificiale non sa come adattarsi.
+
+Carlo: È un po' come un guidatore che sa guidare soltanto la propria auto su una strada priva di traffico.
+
+Arianna: I ricercatori hanno presentato EmbodiVerse per risolvere questo problema con una valutazione su grande scala.
+
+Carlo: Come funziona questa nuova piattaforma di prova?
+
+Arianna: Mette alla prova l'intelligenza artificiale su 143 forme di robot differenti e su compiti fisici realistici.
+
+Carlo: Il test misura la capacità di reazione del modello di fronte ai guasti.
+
+Arianna: I ricercatori introducono disturbi come l'assenza di mappe del corpo, errori ai sensori o guasti ai motori.
+
+Carlo: Come fa l'intelligenza artificiale a capire la forma del robot che deve controllare?
+
+Arianna: Riceve una descrizione in formato URDF, cioè il formato unificato per la descrizione dei robot.
+
+Carlo: In pratica è un libretto di istruzioni che spiega la struttura e i movimenti del corpo.
+
+Arianna: Spiega la struttura fisica alla macchina. Poi il modello controlla il robot inviando codice e comandi tramite un'interfaccia dedicata.
+
+Carlo: E la prova valuta se l'intelligenza artificiale comprende la forma e pianifica le azioni giuste.
+
+Arianna: Vengono creati compiti fisici simulati appartenenti a vari settori applicativi del mondo reale.
+
+Carlo: Puoi farci un esempio concreto di questi compiti?
+
+Arianna: Un'imbarcazione robotica per la raccolta di rifiuti trova una bottiglia di plastica bloccata nel nastro trasportatore. Capisce l'intoppo e inverte la marcia del nastro per sbloccarla.
+
+Carlo: Riconosce il problema pratico e trova la manovra adatta per liberare la bottiglia.
+
+Arianna: I ricercatori hanno testato diversi modelli avanzati di intelligenza artificiale per misurare i risultati.
+
+Carlo: Come se la cavano le intelligenze artificiali più potenti in questa prova?
+
+Arianna: Nelle condizioni ideali senza alcun disturbo, il modello migliore registra un tasso di successo del 47 per cento.
+
+Carlo: Nelle condizioni perfette, persino il modello migliore riesce a completare il compito fisicamente meno di una volta su due.
+
+Arianna: Quando si verifica un singolo disturbo o guasto, il modello migliore ottiene il 35,7 per cento.
+
+Carlo: In presenza di un guasto improvviso, le probabilità di successo scendono a circa un terzo dei tentativi.
+
+Arianna: Trovate tutti i numeri precisi nell'articolo sul nostro sito e nel paper, con il link inserito nella descrizione.
+
+Carlo: Quali sono i limiti di questo studio da tenere in considerazione?
+
+Arianna: La simulazione si mette in pausa mentre l'intelligenza artificiale elabora le decisioni a causa della latenza dei modelli.
+
+Carlo: Quindi nella realtà la macchina si fermerebbe a pensare invece di agire al momento giusto.
+
+Arianna: Alcune interazioni fisiche complesse usano approssimazioni e non rispecchiano perfettamente la realtà. Inoltre la valutazione viene fatta solo in simulazione senza test fisici su robot reali.
+
+Carlo: Perché questo studio riguarda da vicino chi ci ascolta?
+
+Arianna: In futuro vorremmo robot capaci di aiutarci nelle case o nelle emergenze.
+
+Carlo: Ma le intelligenze artificiali attuali sanno capire cosa fare solo in teoria.
+
+Arianna: Dimostrano di faticare ancora a controllare il corpo in modo sicuro di fronte agli imprevisti.
+
+Carlo: Lasciate un like e le cinque stelle della valutazione sulla vostra applicazione per sostenere il podcast.
+
+Arianna: Vi invitiamo a seguire il podcast per non perdere la prossima puntata e vi salutiamo con grande calore.
+
+Carlo: Un saluto caloroso a tutti e a domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.
