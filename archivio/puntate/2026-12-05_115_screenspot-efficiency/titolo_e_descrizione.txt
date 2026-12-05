@@ -1,0 +1,17 @@
+AI Paper in Pillole #115 - ScreenSpot-Efficiency: come misurare se l'AI clicca sullo schermo veloce come noi
+
+Mentre guardi un video compare il tasto per saltare la pubblicità prima che il controllo sparisca. Oppure hai pochi secondi per annullare l'invio di un messaggio prima che diventi definitivo. Molti assistenti intelligenti cercano di non sbagliare ragionando a lungo o ingrandendo lo schermo. Questo comportamento li rende lentissimi. Se devono premere un pulsante che scompare subito, finiscono per arrivare tardi. Fino a oggi mancava un metodo accurato per confrontare la loro velocità e la loro precisione con quelle di una persona reale.
+
+I ricercatori hanno creato ScreenSpot-Efficiency, una raccolta di oltre novemila registrazioni di schermate reali. Un gruppo di esperti umani ha eseguito le stesse identiche azioni per stabilire un tempo di riferimento ideale. I modelli artificiali hanno poi affrontato i medesimi compiti. Una speciale misura ha combinato la correttezza del tocco sullo schermo con la rapidità rispetto agli esperti umani.
+
+Nei test reali, il modello migliore ha completato correttamente solo il 42,2 per cento dei compiti. In pratica, meno della metà delle azioni viene portata a termine con successo quando l'interfaccia è complessa o richiede prontezza. Il sistema più avanzato supera la soglia di neutralità, ma resta a grande distanza dalla reattività umana. Inoltre, i modelli che usano passaggi di ragionamento prolungato falliscono quasi sempre se l'azione va completata in meno di tre secondi.
+
+Il paper è di Chenhao Dang, Jiahe Song, Tonghan Wang e altri 8 autori, e conta 67 pagine con 16 figure.
+
+Link al paper: https://arxiv.org/abs/2611.41659
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AgentiVisivi #EfficienzaAI #InterfacceGrafiche #ScreenSpot

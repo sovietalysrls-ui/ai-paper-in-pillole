@@ -1,0 +1,72 @@
+{
+  "nome_breve": "ScreenSpot-Efficiency",
+  "problema": "Molti assistenti intelligenti cercano di non sbagliare ragionando a lungo o ingrandendo lo schermo, ma questo li rende lentissimi. Se devono cliccare un pulsante che scompare subito, finiscono per arrivare tardi. Fino a oggi mancava un modo accurato per confrontare la loro velocita e precisione con quelle di una persona reale.",
+  "idea": "I ricercatori hanno creato un archivio di oltre novemila registrazioni di schermi reali per misurare l efficienza dei modelli. Hanno cronometrato esperti umani e hanno introdotto una misura che premia chi trova gli elementi grafici non solo bene, ma anche in tempo utile.",
+  "come_funziona": [
+    "Si registrano migliaia di operazioni reali al computer o sullo smartphone tra cui azioni rapide e ordinarie.",
+    "Un gruppo di esperti umani esegue le stesse identiche azioni per stabilire il tempo di riferimento ideale.",
+    "I modelli di intelligenza artificiale affrontano i medesimi compiti su diversi tipi di schede grafiche.",
+    "Una speciale metrica combina la precisione del tocco con il tempo impiegato rispetto agli esperti umani."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio massimo di efficienza complessiva ottenuto dal miglior modello valutato rispetto al riferimento umano neutro",
+      "numero": "43.0",
+      "prima": "33.33",
+      "scala": "non indicato",
+      "in_pratica": "Il sistema migliore supera la soglia di pura neutralita ma resta ancora a grande distanza dalla piena prontezza umana sui compiti piu reattivi."
+    },
+    {
+      "fatto": "Massima percentuale di compiti completati correttamente dal miglior modello sui test reali",
+      "numero": "42.2%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Meno della meta delle azioni viene portata a termine con successo quando l interfaccia e complessa o richiede prontezza."
+    }
+  ],
+  "limiti": [
+    "I tempi ideali di confronto sono stati presi da esperti molto veloci e risultano estremamente severi per i sistemi artificiali.",
+    "I modelli che usano passaggi di ragionamento prolungato falliscono quasi sempre se l azione va completata in meno di tre secondi.",
+    "I modelli progettati per schermate fisse vanno fortemente in crisi negli ambienti interattivi e dinamici."
+  ],
+  "esempio_concreto": "Mentre stai guardando un video appare il tasto per saltare la pubblicita prima che il controllo sparisca, oppure hai pochi secondi per annullare l invio di un messaggio prima che diventi definitivo.",
+  "perche_ti_riguarda": "Se in futuro delegherai all intelligenza artificiale la prenotazione di biglietti o l uso di programmi complessi, un assistente troppo lento finira per cliccare nel posto sbagliato o perdere occasioni a tempo.",
+  "gancio": "Un assistente artificiale puo analizzare ogni singolo pixel di una schermata, ma se impiega quattro secondi per cliccare un tasto che svanisce dopo due, diventa del tutto inutile.",
+  "termini": [
+    {
+      "termine": "ScreenSpot-Efficiency",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La vasta raccolta di registrazioni di schermate reali usata per misurare quanto sono veloci e precisi i modelli al computer.",
+      "usa": "termine",
+      "pronuncia": "Skrìn Spòt Effìscensi"
+    },
+    {
+      "termine": "H-GATE",
+      "tipo": "sigla",
+      "espansione_inglese": "Human-referenced Grounding Accuracy-Time Efficiency",
+      "significato": "efficienza tempo-accuratezza nella localizzazione riferita all essere umano",
+      "spiegazione": "Un indice che valuta insieme la correttezza del clic e la rapidita rispetto al tempo impiegato da una persona esperta.",
+      "usa": "spiegazione",
+      "pronuncia": "H gheit"
+    },
+    {
+      "termine": "vLLM",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una libreria software progettata per far girare i modelli linguistici e visivi alla massima velocita possibile sull hardware.",
+      "usa": "spiegazione",
+      "pronuncia": "vi elle elle emme"
+    }
+  ],
+  "soggetto_immagine": "a computer monitor displaying a cursor clicking an interface button beside a stopwatch",
+  "hashtag": [
+    "AI",
+    "AgentiVisivi",
+    "EfficienzaAI",
+    "InterfacceGrafiche",
+    "ScreenSpot"
+  ]
+}

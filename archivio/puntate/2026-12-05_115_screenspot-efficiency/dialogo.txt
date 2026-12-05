@@ -1,0 +1,75 @@
+Arianna: Un assistente artificiale può analizzare ogni singolo pixel di una schermata. Se però impiega quattro secondi per cliccare un tasto che svanisce dopo due, diventa inutile.
+
+Carlo: Come quando appare il tasto per saltare la pubblicità in un video. Quel pulsante sparisce prima che arrivi il cursore.
+
+Arianna: Oppure quando hai pochi secondi per annullare l invio di un messaggio prima che diventi definitivo.
+
+Carlo: Se l assistente ci pensa troppo, il messaggio parte e non puoi più fermarlo.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 115. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di quanto sono veloci i modelli di intelligenza artificiale davanti a uno schermo.
+
+Arianna: Spesso sentiamo dire che questi modelli sanno usare mouse e tastiera. Nella realtà di tutti i giorni, però, la velocità conta quanto la mira.
+
+Carlo: Di solito un assistente come si comporta davanti a una schermata difficile?
+
+Arianna: Cerca di non sbagliare a ogni costo. Per farlo ragiona a lungo o ingrandisce porzioni di schermo per esaminare i dettagli grafici.
+
+Carlo: Come chi si ferma a pulire gli occhiali mentre le porte del treno si stanno già chiudendo. Perde il treno per una sciocchezza.
+
+Arianna: Succede spesso questo. Chi progetta questi sistemi guarda solo se il clic è corretto. Quasi mai misura i secondi trascorsi.
+
+Carlo: Mancava un metro di misura per confrontarli con i riflessi di una persona reale.
+
+Arianna: I ricercatori hanno voluto colmare questo vuoto creando ScreenSpot-Efficiency.
+
+Carlo: Come hanno organizzato il loro esperimento? Su cosa si sono concentrati?
+
+Arianna: Hanno raccolto oltre 9.000 registrazioni di schermi reali tra computer e smartphone. Ci sono sia azioni ordinarie sia operazioni rapide.
+
+Carlo: E come hanno calcolato il tempo di riferimento?
+
+Arianna: Hanno cronometrato un gruppo di persone esperte mentre eseguivano le stesse identiche operazioni.
+
+Carlo: Hanno preso il tempo ai migliori per stabilire un traguardo ideale da raggiungere.
+
+Arianna: Poi hanno fatto affrontare le stesse prove ai modelli su diverse schede grafiche. Hanno usato una misura che unisce la precisione del tocco con la rapidità rispetto agli esperti umani.
+
+Carlo: Se clicchi nel punto giusto ma arrivi troppo tardi, la prova fallisce. Chi ha vinto la sfida?
+
+Arianna: Il sistema migliore supera la soglia di pura neutralità. Resta però ancora a grande distanza dalla piena prontezza umana sui compiti più reattivi.
+
+Carlo: Un passo avanti piccolo ma chiaro, ma siamo ancora lontani dai riflessi di una persona in carne e ossa.
+
+Arianna: Sui test reali, il modello migliore ha completato correttamente solo il 42,2 per cento dei compiti.
+
+Carlo: Meno della metà delle azioni va a buon fine quando l interfaccia è complessa o serve prontezza.
+
+Arianna: Trovate tutti i numeri precisi nell articolo sul nostro sito. Il link al paper è nella descrizione della puntata.
+
+Carlo: Quali sono i limiti principali emersi dallo studio? Cosa mette più in difficoltà le macchine?
+
+Arianna: Il confronto con esperti molto veloci rende la prova davvero severa per i modelli. Inoltre, i sistemi che ragionano a lungo falliscono quasi sempre se l azione richiede meno di 3 secondi.
+
+Carlo: Se una finestra si chiude subito, loro stanno ancora elaborando il piano.
+
+Arianna: C è anche un altro problema. I modelli progettati per schermate fisse vanno fortemente in crisi negli ambienti interattivi e dinamici.
+
+Carlo: Basta che qualcosa si muova e vanno nel pallone. Perché tutto questo ci riguarda da vicino?
+
+Arianna: Presto chiederemo a questi assistenti di prenotare biglietti a tempo o usare programmi complessi.
+
+Carlo: Se un biglietto va a ruba in pochi secondi, un assistente troppo lento ce lo farà perdere.
+
+Arianna: Finirà per cliccare nel posto sbagliato o mancare occasioni a tempo. La reattività conterà quanto l intelligenza.
+
+Carlo: Se la puntata vi è piaciuta, lasciateci un like e le cinque stelline sulle applicazioni per i podcast.
+
+Arianna: Seguite il podcast per non perdere la prossima puntata. Vi racconteremo un nuovo studio in parole semplici.
+
+Carlo: Grazie per averci ascoltato e a risentirci presto!
+
+Arianna: A presto!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.
