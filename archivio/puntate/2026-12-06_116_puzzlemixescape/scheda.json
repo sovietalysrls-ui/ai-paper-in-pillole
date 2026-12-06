@@ -1,0 +1,79 @@
+{
+  "nome_breve": "PuzzleMixEscape",
+  "problema": "I modelli di intelligenza artificiale sanno risolvere complessi indovinelli teorici, ma faticano quando devono muoversi e agire fisicamente in uno spazio tridimensionale. Quando compiono un'azione che fallisce, spesso non se ne accorgono guardando l'ambiente circostante. Inoltre, perdono facilmente il filo logico quando l'esplorazione richiede molti passaggi consecutivi.",
+  "idea": "I ricercatori hanno creato un banco di prova tridimensionale fatto di escape room interattive per verificare come i modelli esplorano, ragionano e agiscono. Insieme a questo, hanno introdotto un meccanismo di memoria che seleziona solo le informazioni rilevanti senza sovraccaricare il sistema.",
+  "come_funziona": [
+    "L'agente virtuale esplora stanze tridimensionali muovendosi in prima persona per cercare indizi nascosti.",
+    "Raccoglie oggetti, ispeziona contenitori e tenta interazioni fisiche per risolvere sequenze di enigmi.",
+    "Valuta visivamente il risultato delle proprie azioni solo dalle immagini dell'ambiente, senza ricevere messaggi di errore scritti.",
+    "Un modulo di memoria separato archivia le prove e fornisce al modello solo i dati utili all'azione successiva."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di fuga dei modelli nei livelli difficili rispetto a quello raggiunto dalle persone",
+      "numero": "9.1%",
+      "prima": "100.0%",
+      "scala": "",
+      "in_pratica": "I modelli riescono a completare la fuga meno di una volta su dieci, mentre le persone superano ogni stanza senza aiuti."
+    },
+    {
+      "fatto": "Accuratezza dei modelli sugli stessi enigmi quando sono inseriti in stanze 3D interattive rispetto alla versione su testo",
+      "numero": "54.3%",
+      "prima": "97.9%",
+      "scala": "",
+      "in_pratica": "Il successo si riduce quasi della metà non appena l'indovinello richiede di muoversi e interagire nello spazio fisico anziché essere solo letto."
+    },
+    {
+      "fatto": "Aumento del tasso di fuga grazie all'uso della memoria selettiva rispetto all'assenza di selezione mirata",
+      "numero": "+4.2",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un passo avanti piccolo ma chiaro, ottenuto filtrando i ricordi utili invece di riversare tutte le informazioni alla rinfusa."
+    }
+  ],
+  "limiti": [
+    "Le prestazioni dei modelli crollano quasi del tutto quando la difficoltà dell'enigma si somma alla navigazione tra più stanze collegate.",
+    "Senza avvisi testuali, i modelli riconoscono visivamente solo tra il 28,9% e il 57,9% delle proprie azioni fallite.",
+    "Gli indizi non bastano a colmare i limiti dei modelli nella comprensione dello spazio e nella verifica delle regole fisiche 3D."
+  ],
+  "esempio_concreto": "Un robot domestico deve trovare le chiavi dentro un cassetto per sbloccare una porta, ma continua a forzare la maniglia senza rendersi conto visivamente che il cassetto è ancora chiuso a chiave.",
+  "perche_ti_riguarda": "Prima di poter affidare compiti pratici a robot assistenti in casa o sul lavoro, è indispensabile che sappiano capire da soli se un'azione fisica è andata a buon fine semplicemente guardando ciò che li circonda.",
+  "gancio": "Un'intelligenza artificiale può risolvere quasi perfettamente un rompicapo su carta, ma se deve cercare la chiave in una stanza virtuale e aprire la porta fallisce nove volte su dieci.",
+  "termini": [
+    {
+      "termine": "PuzzleMixEscape",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'ambiente di prova tridimensionale composto da stanze di fuga interattive ideato per testare le capacità pratiche delle intelligenze artificiali.",
+      "usa": "termine",
+      "pronuncia": "Pàzl Mìks Eskèip"
+    },
+    {
+      "termine": "CoordMem",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un'architettura che gestisce la memoria dell'agente selezionando solo gli indizi utili per decidere la prossima azione.",
+      "usa": "termine",
+      "pronuncia": "Kòord Mèm"
+    },
+    {
+      "termine": "OmniGibson",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il simulatore tridimensionale usato per riprodurre ambienti fisici realistici in cui far muovere i modelli.",
+      "usa": "spiegazione",
+      "pronuncia": "Òmni Ghìbson"
+    }
+  ],
+  "soggetto_immagine": "a minimalist 3D locked door with an open keyhole and floating geometric puzzle blocks",
+  "hashtag": [
+    "AI",
+    "EscapeRoom",
+    "AgentiIntelligenti",
+    "VisioneArtificiale",
+    "SpazioVirtuale"
+  ]
+}

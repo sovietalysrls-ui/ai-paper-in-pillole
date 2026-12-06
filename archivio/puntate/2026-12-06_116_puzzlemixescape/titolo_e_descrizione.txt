@@ -1,0 +1,17 @@
+AI Paper in Pillole #116 - PuzzleMixEscape: quando l'AI prova a fuggire da un'escape room virtuale
+
+Un robot domestico cerca le chiavi dentro un cassetto per sbloccare una porta. La macchina continua a forzare la maniglia. Non si rende conto con la vista che il cassetto è ancora chiuso a chiave. I modelli di intelligenza artificiale risolvono complessi indovinelli teorici su carta. Trovano invece enormi ostacoli quando devono muoversi e agire fisicamente nello spazio. Se un'azione fallisce, spesso non se ne accorgono guardando l'ambiente circostante.
+
+I ricercatori hanno creato PuzzleMixEscape, un banco di prova tridimensionale fatto di stanze di fuga interattive. L'agente virtuale viene inserito in un simulatore che riproduce ambienti fisici realistici. Si muove in prima persona per cercare indizi nascosti. Raccoglie oggetti, ispeziona contenitori e prova azioni fisiche per risolvere le sequenze di enigmi. Valuta i risultati solo dalle immagini delle stanze, senza aiuti scritti. L'architettura CoordMem gestisce la memoria e seleziona solo i ricordi utili all'azione successiva.
+
+Nei livelli difficili, il tasso di fuga dei modelli si ferma al 9,1%, contro il 100% delle persone. I modelli riescono a completare la fuga meno di una volta su dieci, mentre le persone superano ogni stanza senza aiuti. Come limite principale, le prestazioni dell'intelligenza artificiale crollano quasi del tutto quando la difficoltà dell'enigma si somma alla navigazione tra più stanze collegate.
+
+Il paper è di Ran Chen, Haodong Wang e Haojian Huang, e conta 30 pagine con 6 figure.
+
+Link al paper: https://arxiv.org/abs/2612.00725
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #EscapeRoom #AgentiIntelligenti #VisioneArtificiale #SpazioVirtuale
