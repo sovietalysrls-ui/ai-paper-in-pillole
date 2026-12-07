@@ -1,0 +1,17 @@
+AI Paper in Pillole #117 - Recurloop Transformer: come l'AI ragiona meglio separando i calcoli su due binari
+
+Un assistente virtuale deve eseguire una lunga serie di istruzioni per riordinare gli elementi di un database. I modelli tradizionali rischiano di perdere il filo dei passaggi intermedi. Per evitare errori servono solitamente sistemi molto grandi e costosi. Inoltre, riutilizzare gli stessi moduli di calcolo rischia di confondere le nuove parole con le informazioni elaborate in precedenza.
+
+L'architettura Recurloop Transformer supera questo ostacolo riutilizzando i livelli di calcolo su due binari separati. Un canale primario mantiene intatta la rappresentazione della parola corrente. Un canale secondario gestisce la memoria del passato attraverso una tecnica di collegamento dinamico tra i livelli. In questo modo le informazioni correnti e quelle passate non si sovrappongono e non si rovinano.
+
+Nel tracciare oggetti spostati tra diverse scatole, l'accuratezza del modello sale al 24,1 per cento rispetto al 4,9 per cento di partenza. In pratica diventa circa cinque volte più efficace nel seguire i passaggi logici intermedi. La velocità di addestramento su un potente processore grafico aumenta di 1,85 volte. In pratica quasi raddoppia la velocità reale con cui la rete apprende. Un limite riguarda i due flussi paralleli, che saturano quasi interamente la memoria del processore.
+
+Il paper è di Wenjun Feng, Yifei Shen, Hao Liu e altri 7 autori.
+
+Link al paper: https://arxiv.org/abs/2612.03907
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #RecurloopTransformer #EfficienzaAI #ModelliDiLingua #TracciamentoStato

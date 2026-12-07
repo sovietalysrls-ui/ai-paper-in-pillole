@@ -1,0 +1,138 @@
+{
+  "nome_breve": "Recurloop Transformer",
+  "problema": "Per aumentare le capacità dei modelli linguistici si usano solitamente più parametri e più memoria, rendendo i sistemi molto costosi. Inoltre, riutilizzare gli stessi blocchi di calcolo nello stesso canale rischia di confondere le nuove parole con le informazioni elaborate in precedenza.",
+  "idea": "La nuova architettura riutilizza i livelli di calcolo sia all'interno di ciascuna parola sia lungo tutta la frase. Per non rovinare le informazioni, separa il flusso di lavoro su due canali distinti: uno preserva l'identità del dato corrente e l'altro gestisce la memoria passata.",
+  "come_funziona": [
+    "Un canale primario mantiene intatta la rappresentazione originale del token in ingresso.",
+    "Un canale secondario riceve la memoria dello stato precedente regolata da un meccanismo di controllo.",
+    "L'addestramento alterna periodi con due e tre passaggi ricorsivi attraverso gli stessi livelli.",
+    "Durante la risposta, una gestione parallela della memoria evita di ricalcolare da capo le frasi già viste."
+  ],
+  "risultati": [
+    {
+      "fatto": "Efficienza nei calcoli di addestramento rispetto alla baseline ricorsiva a parità di errore",
+      "numero": "2.39x",
+      "prima": "baseline Looped",
+      "scala": "",
+      "in_pratica": "richiede meno della metà dei calcoli per raggiungere la stessa precisione"
+    },
+    {
+      "fatto": "Velocizzazione del tempo reale di addestramento su GPU H100 rispetto alla baseline",
+      "numero": "1.85x",
+      "prima": "Looped",
+      "scala": "",
+      "in_pratica": "quasi raddoppia la velocità reale con cui la rete apprende"
+    },
+    {
+      "fatto": "Accuratezza nel tracciare lo stato degli oggetti spostati tra diverse scatole",
+      "numero": "24.1%",
+      "prima": "4.9%",
+      "scala": "",
+      "in_pratica": "diventa circa cinque volte più efficace nel seguire i passaggi logici intermedi"
+    },
+    {
+      "fatto": "Punti di accuratezza guadagnati nella generazione di testo con la decodifica parallela",
+      "numero": "+7.6",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "apporta un chiaro miglioramento alla qualità generale delle risposte"
+    },
+    {
+      "fatto": "Velocizzazione della decodifica con Parallel KV rispetto al ricalcolo ingenuo del prefisso",
+      "numero": "18.9x – 23.3x",
+      "prima": "ricalcolo ingenuo del prefisso",
+      "scala": "",
+      "in_pratica": "genera il testo circa venti volte più velocemente rispetto a ricominciare la lettura ad ogni passaggio"
+    }
+  ],
+  "limiti": [
+    "L'utilizzo di due flussi paralleli in memoria ad alta precisione satura quasi interamente la banda della memoria HBM3.",
+    "La decodifica con memoria parallela moltiplica lo spazio occupato in RAM per il numero di cicli effettuati.",
+    "L'uso di un solo flusso condiviso ridurrebbe la qualità perché comprimerebbe memoria e parola attuale nello stesso percorso."
+  ],
+  "esempio_concreto": "Un utente chiede a un assistente virtuale di seguire una lunga serie di istruzioni di programmazione per modificare l'ordine di diversi elementi in un database. Il modello riesce a tenere traccia di ogni singolo cambiamento senza perdere il filo e senza richiedere un enorme server dedicato per funzionare.",
+  "perche_ti_riguarda": "Questa ricerca permette di creare intelligenze artificiali molto più abili nel ragionamento complesso senza dover ingrandire le dimensioni dei modelli. In futuro questo si tradurrà in assistenti più intelligenti e veloci direttamente sui nostri dispositivi quotidiani.",
+  "gancio": "Un modello compatto è riuscito a tracciare correttamente oggetti spostati tra sette scatole diverse cinque volte meglio delle reti standard. Tutto questo è stato reso possibile facendo scorrere le informazioni su due binari separati all'interno degli stessi blocchi di calcolo.",
+  "termini": [
+    {
+      "termine": "Recurloop Transformer",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Nome della nuova architettura che riutilizza i componenti di calcolo separando l'elaborazione su due canali.",
+      "usa": "termine",
+      "pronuncia": "Rikèrlup Transfòrmer"
+    },
+    {
+      "termine": "Dynamic Hyper-Connections (HC)",
+      "tipo": "sigla",
+      "espansione_inglese": "Dynamic Hyper-Connections",
+      "significato": "iper-connessioni dinamiche",
+      "spiegazione": "Tecnica di collegamento tra i livelli della rete che gestisce il passaggio di informazioni tra i due flussi.",
+      "usa": "spiegazione",
+      "pronuncia": "daiknàmik àiper konnèkshonz"
+    },
+    {
+      "termine": "Parallel KV caching",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Sistema che memorizza le informazioni delle parole precedenti in modo parallelo per velocizzare la generazione.",
+      "usa": "spiegazione",
+      "pronuncia": "pàrallel ka-vù kèshing"
+    },
+    {
+      "termine": "Qwen3.5-2B-Base",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modello linguistico di riferimento a due miliardi di parametri usato come termine di paragone.",
+      "usa": "termine",
+      "pronuncia": "kuèn tre punto cìnque due bi béis"
+    },
+    {
+      "termine": "GSM8K",
+      "tipo": "sigla",
+      "espansione_inglese": "Grade School Math 8K",
+      "significato": "raccolta di ottomila problemi matematici scolastici",
+      "spiegazione": "Test di riferimento composto da problemi di matematica per valutare il ragionamento a passi.",
+      "usa": "spiegazione",
+      "pronuncia": "gi esse emme òtto ka"
+    },
+    {
+      "termine": "CRUXEval-O Direct",
+      "tipo": "sigla",
+      "espansione_inglese": "Code Reasoning Understanding and eXecution Evaluation - Output Direct",
+      "significato": "valutazione dell'esecuzione diretta di codice",
+      "spiegazione": "Test che misura la capacità del modello di indovinare l'uscita di un programma Python.",
+      "usa": "spiegazione",
+      "pronuncia": "kraks evàl o dirèkt"
+    },
+    {
+      "termine": "HumanEval alliance",
+      "tipo": "sigla",
+      "espansione_inglese": "Human Evaluation Plus",
+      "significato": "valutazione umana avanzata di programmazione",
+      "spiegazione": "Benchmark per verificare la correttezza del codice scritto dall'intelligenza artificiale.",
+      "usa": "spiegazione",
+      "pronuncia": "hiùman evàl plas"
+    },
+    {
+      "termine": "NVIDIA H100",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Processore grafico molto potente impiegato nei centri dati per l'addestramento di intelligenze artificiali.",
+      "usa": "termine",
+      "pronuncia": "envìdia àkka cènto"
+    }
+  ],
+  "soggetto_immagine": "a loop icon divided into two parallel lines passing through a central block",
+  "hashtag": [
+    "AI",
+    "RecurloopTransformer",
+    "EfficienzaAI",
+    "ModelliDiLingua",
+    "TracciamentoStato"
+  ]
+}

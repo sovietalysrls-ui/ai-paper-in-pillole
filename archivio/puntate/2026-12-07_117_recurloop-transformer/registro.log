@@ -1,0 +1,88 @@
+[03:16:18] ===== Avvio 2026-12-07 03:16 =====
+[03:16:19] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:20]    liste trovate: 2026-12-04 (50 paper), 2026-12-03 (50 paper), 2026-12-02 (50 paper), 2026-12-01 (50 paper), 2026-11-30 (50 paper)
+[03:16:20]    provo 2612.03907 (131 voti, lista del 2026-12-04): Recurloop Transformer: Superposition Across Depth and Tokens
+[03:16:20]    (i paper più votati erano già stati usati)
+[03:16:20] ✔ Scelta e lettura del paper — 2612.03907 · 131 voti · arxiv-html · 8023 parole utili
+[03:16:20] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:20] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Motivation Examples and D
+[03:16:21]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:16:41]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:01] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:17:01]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:34] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:17:37]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:22] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:18:46] ✔ Scheda dei fatti — Recurloop Transformer · 5 risultati · 8 termini
+[03:18:47] ▶ Dialogo — puntata #117
+[03:19:26] ✔ Dialogo — 36 battute, 539 parole
+[03:19:27] ▶ Controlli e correzioni
+[03:19:27]    giro 1: nessun problema (539 parole, massimo 736)
+[03:19:27] ✔ Controlli e correzioni — nessun problema residuo
+[03:19:27] ▶ Titolo, descrizione, articolo — titolo
+[03:19:33] ▶ Titolo, descrizione, articolo — descrizione
+[03:19:57] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:20:43] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #117 - Recurloop Transformer: come l'AI » · articolo 698 parole
+[03:20:43] ▶ Copertina
+[03:20:43]    limite al minuto raggiunto, aspetto 30 secondi
+[03:21:13]    limite al minuto raggiunto, aspetto 30 secondi
+[03:21:43] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:21:43]    limite al minuto raggiunto, aspetto 30 secondi
+[03:22:14]    limite al minuto raggiunto, aspetto 30 secondi
+[03:22:44] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:22:58] ✔ Copertina — disegnata da Gemini
+[03:22:59] ▶ Voce
+[03:22:59] ▶ Voce — turno 1 di 36 (Arianna)
+[03:23:09]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:23:12] ▶ Voce — turno 2 di 36 (Carlo)
+[03:23:26] ▶ Voce — turno 3 di 36 (Arianna)
+[03:23:40] ▶ Voce — turno 4 di 36 (Carlo)
+[03:23:54] ▶ Voce — turno 5 di 36 (Arianna)
+[03:24:07] ▶ Voce — turno 6 di 36 (Carlo)
+[03:24:21] ▶ Voce — turno 7 di 36 (Arianna)
+[03:24:35] ▶ Voce — turno 8 di 36 (Carlo)
+[03:24:48] ▶ Voce — turno 9 di 36 (Arianna)
+[03:25:02] ▶ Voce — turno 10 di 36 (Carlo)
+[03:25:16] ▶ Voce — turno 11 di 36 (Arianna)
+[03:25:30] ▶ Voce — turno 12 di 36 (Carlo)
+[03:25:43] ▶ Voce — turno 13 di 36 (Arianna)
+[03:25:57] ▶ Voce — turno 14 di 36 (Carlo)
+[03:26:07] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:26:17]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:26:20] ▶ Voce — turno 15 di 36 (Arianna)
+[03:26:32] ▶ Voce — turno 16 di 36 (Carlo)
+[03:26:45] ▶ Voce — turno 17 di 36 (Arianna)
+[03:26:57] ▶ Voce — turno 18 di 36 (Carlo)
+[03:27:10]    limite al minuto raggiunto, aspetto 49 secondi
+[03:28:01] ▶ Voce — turno 19 di 36 (Arianna)
+[03:28:14] ▶ Voce — turno 20 di 36 (Carlo)
+[03:28:27] ▶ Voce — turno 21 di 36 (Arianna)
+[03:28:40] ▶ Voce — turno 22 di 36 (Carlo)
+[03:28:52] ▶ Voce — turno 23 di 36 (Arianna)
+[03:29:05] ▶ Voce — turno 24 di 36 (Carlo)
+[03:29:16]    limite al minuto raggiunto, aspetto 43 secondi
+[03:30:01] ▶ Voce — turno 25 di 36 (Arianna)
+[03:30:11] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:30:21]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:30:25] ▶ Voce — turno 26 di 36 (Carlo)
+[03:30:38] ▶ Voce — turno 27 di 36 (Arianna)
+[03:30:52] ▶ Voce — turno 28 di 36 (Carlo)
+[03:31:05] ▶ Voce — turno 29 di 36 (Arianna)
+[03:31:19] ▶ Voce — turno 30 di 36 (Carlo)
+[03:31:32] ▶ Voce — turno 31 di 36 (Arianna)
+[03:31:46] ▶ Voce — turno 32 di 36 (Carlo)
+[03:31:59] ▶ Voce — turno 33 di 36 (Arianna)
+[03:32:13] ▶ Voce — turno 34 di 36 (Carlo)
+[03:32:27] ▶ Voce — turno 35 di 36 (Arianna)
+[03:32:40] ▶ Voce — turno 36 di 36 (Carlo)
+[03:32:55]    controllo voci: Carlo ~130 Hz, Arianna ~184 Hz, tutto in ordine
+[03:32:55] ✔ Voce — 36 turni, una voce per richiesta + frase finale
+[03:32:55] ▶ Montaggio audio
+[03:33:00] ✔ Montaggio audio — 4.2 minuti in tutto, voce 3.5 minuti, 153 parole al minuto
+[03:33:01] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:33:01] ▶ Consegna su Telegram
+[03:33:10] ✔ Consegna su Telegram — 5 file inviati
+[03:33:11] ▶ Registro e chiusura
+[03:33:11] Richieste al modello di testo: 9
+[03:33:11] memoria video non misurata (nvidia-smi assente)
