@@ -1,0 +1,17 @@
+AI Paper in Pillole #118 - ORGWorld: come l'AI affronta un'intera giornata di lavoro in ufficio
+
+Un assistente virtuale deve avvisare il reparto informatico per configurare gli accessi di un nuovo assunto. Contemporaneamente deve controllare un foglio condiviso per gestire un rinnovo contrattuale prima della scadenza. I test attuali valutano l'intelligenza artificiale solo su compiti singoli e isolati. Nella realtà aziendale un collaboratore deve invece gestire autonomamente varie mansioni per nove ore consecutive.
+
+I ricercatori hanno creato un ambiente virtuale che simula cinquantasei contesti aziendali. Il sistema di intelligenza artificiale deve affrontare un intero turno lavorativo di nove ore. L'agente opera tra nove software differenti e consulta un manuale con centoventisette regole. Durante la giornata comunica con quindici colleghi simulati per completare le diverse pratiche.
+
+Il modello migliore ha ottenuto un tasso di successo del 69,6%. In pratica riesce a completare senza errori circa sette giornate lavorative su dieci. Il tasso mediano tra tutti i modelli provati scende però al 9,8%. La maggior parte dei sistemi fallisce quasi sempre l'obiettivo di completare la giornata intera. Un limite dello studio riguarda i colleghi simulati, che rispondono solo seguendo copioni comportamentali predefiniti.
+
+Il paper è di Yingpeng Ma, Yifei Leng, Yixin Huang e altri 11 autori, e conta 45 pagine con 16 figure.
+
+Link al paper: https://arxiv.org/abs/2612.04464
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AgentiVirtuali #SimulazioneAziendale #BenchmarkAI #AutomazioneLavoro

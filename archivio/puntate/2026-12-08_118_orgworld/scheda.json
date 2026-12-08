@@ -1,0 +1,88 @@
+{
+  "nome_breve": "ORGWorld",
+  "problema": "I test attuali valutano gli agenti di intelligenza artificiale solo su compiti singoli e isolati. Nella realtà aziendale, un collaboratore deve invece gestire autonomamente varie mansioni per nove ore, coordinandosi con i colleghi e riorganizzando il lavoro quando cambiano le condizioni.",
+  "idea": "GLi autori hanno ideato ORGWorld, una simulazione di cinquantasei ambienti aziendali in cui gli agenti devono affrontare un'intera giornata lavorativa di nove ore. L'agente deve operare tra nove software diversi, un manuale procedurale e quindici colleghi virtuali per portare a termine i propri compiti senza commettere infrazioni.",
+  "come_funziona": [
+    "L'agente consulta il manuale aziendale contenente centoventisette regole operative e accede a nove differenti software.",
+    "Durante il turno di nove ore gestisce contemporaneamente le pratiche ordinarie e un progetto interdipartimentale.",
+    "L'agente comunica con quindici colleghi simulati per completare i passaggi che richiedono il loro intervento.",
+    "Un sistema automatico verifica che tutte le mansioni siano svolte correttamente senza compiere azioni vietate."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo sull'intera giornata lavorativa ottenuto dal miglior modello",
+      "numero": "69.6%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il sistema migliore riesce a completare senza errori circa sette giornate lavorative su dieci."
+    },
+    {
+      "fatto": "Tasso mediano di successo sull'intera giornata di lavoro tra tutti i modelli provati",
+      "numero": "9.8%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "La maggior parte dei sistemi fallisce quasi sempre l'obiettivo di completare la giornata intera."
+    },
+    {
+      "fatto": "Tasso mediano di singoli controlli procedurali individuali superati dai modelli",
+      "numero": "84.9%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Gli agenti sono molto bravi nei singoli compiti semplici, ma crollano quando devono incastrare tutto insieme."
+    }
+  ],
+  "limiti": [
+    "I colleghi simulati rispondono esclusivamente seguendo copioni comportamentali predefiniti.",
+    "Ogni modello esegue ciascun ambiente una sola volta nell'esperimento principale.",
+    "Tutte le comunicazioni aziendali e i documenti del manuale sono redatti unicamente in inglese."
+  ],
+  "esempio_concreto": "Un agente deve avvisare il reparto informatico per configurare gli accessi di un nuovo assunto e al tempo stesso controllare un foglio condiviso per gestire un rinnovo contrattuale prima della scadenza.",
+  "perche_ti_riguarda": "Mostra quanto siamo davvero vicini ad avere colleghi sintetici in grado di gestire un lavoro d'ufficio in autonomia. Capire questi limiti aiuta le aziende a evitare di affidare responsabilità critiche a sistemi ancora inaffidabili.",
+  "gancio": "Un'intelligenza artificiale può sembrare un assistente perfetto quando le si chiede di svolgere un singolo compito, ma la situazione cambia drasticamente se le si affida la gestione di un'intera giornata d'ufficio tra colleghi e scadenze improvvise.",
+  "termini": [
+    {
+      "termine": "ORGWorld",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il nome dell'ambiente virtuale di test che simula la giornata lavorativa aziendale.",
+      "usa": "termine",
+      "pronuncia": "Òrg Vèrld"
+    },
+    {
+      "termine": "LLM",
+      "tipo": "sigla",
+      "espansione_inglese": "Large Language Model",
+      "significato": "modello linguistico di grande scala",
+      "spiegazione": "I sistemi di intelligenza artificiale addestrati sulla comprensione e generazione del testo.",
+      "usa": "spiegazione",
+      "pronuncia": "elle elle emme"
+    },
+    {
+      "termine": "Claude Fable 5.2",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale che ha ottenuto i risultati migliori nel test.",
+      "usa": "termine",
+      "pronuncia": "Klòd Féibl cìnque punto due"
+    },
+    {
+      "termine": "Gemini 4 Carbon",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno dei modelli di intelligenza artificiale avanzati messi alla prova nella simulazione.",
+      "usa": "termine",
+      "pronuncia": "Gèmini quàttro Kàrbon"
+    }
+  ],
+  "soggetto_immagine": "a digital office desk with a clock a calendar spreadsheet and connected system icons",
+  "hashtag": [
+    "AI",
+    "AgentiVirtuali",
+    "SimulazioneAziendale",
+    "BenchmarkAI",
+    "AutomazioneLavoro"
+  ]
+}
