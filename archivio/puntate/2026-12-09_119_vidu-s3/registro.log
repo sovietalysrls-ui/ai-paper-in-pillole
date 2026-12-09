@@ -1,0 +1,71 @@
+[03:17:08] ===== Avvio 2026-12-09 03:17 =====
+[03:17:09] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:17:10]    liste trovate: 2026-12-08 (50 paper), 2026-12-07 (50 paper), 2026-12-04 (50 paper), 2026-12-03 (50 paper), 2026-12-02 (50 paper)
+[03:17:10]    provo 2612.05429 (155 voti, lista del 2026-12-08): Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming
+[03:17:10] ✔ Scelta e lettura del paper — 2612.05429 · 155 voti · arxiv-html · 7996 parole utili
+[03:17:10] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:17:10] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Vidu S3-Avatar + Vidu S3-
+[03:18:23] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:02] ✔ Scheda dei fatti — Vidu S3 · 4 risultati · 5 termini
+[03:20:02] ▶ Dialogo — puntata #119
+[03:21:03] ✔ Dialogo — 29 battute, 611 parole
+[03:21:03] ▶ Controlli e correzioni
+[03:21:03]    giro 1: nessun problema (611 parole, massimo 736)
+[03:21:03] ✔ Controlli e correzioni — nessun problema residuo
+[03:21:03] ▶ Titolo, descrizione, articolo — titolo
+[03:21:55] ▶ Titolo, descrizione, articolo — descrizione
+[03:23:13] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:27:51] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #119 - Vidu S3: come animare avatar e mo» · articolo 737 parole
+[03:27:52] ▶ Copertina
+[03:27:52] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:27:52] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:28:00] ✔ Copertina — disegnata da Gemini
+[03:28:00] ▶ Voce
+[03:28:00] ▶ Voce — turno 1 di 29 (Arianna)
+[03:28:10]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:28:15] ▶ Voce — turno 2 di 29 (Carlo)
+[03:28:29] ▶ Voce — turno 3 di 29 (Arianna)
+[03:28:42] ▶ Voce — turno 4 di 29 (Carlo)
+[03:28:56] ▶ Voce — turno 5 di 29 (Arianna)
+[03:29:11] ▶ Voce — turno 6 di 29 (Carlo)
+[03:29:24] ▶ Voce — turno 7 di 29 (Arianna)
+[03:29:39] ▶ Voce — turno 8 di 29 (Carlo)
+[03:29:52] ▶ Voce — turno 9 di 29 (Arianna)
+[03:30:07] ▶ Voce — turno 10 di 29 (Carlo)
+[03:30:20] ▶ Voce — turno 11 di 29 (Arianna)
+[03:30:31] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:30:41]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:30:44] ▶ Voce — turno 12 di 29 (Carlo)
+[03:30:57] ▶ Voce — turno 13 di 29 (Arianna)
+[03:31:10] ▶ Voce — turno 14 di 29 (Carlo)
+[03:31:22] ▶ Voce — turno 15 di 29 (Arianna)
+[03:31:35] ▶ Voce — turno 16 di 29 (Carlo)
+[03:31:48] ▶ Voce — turno 17 di 29 (Arianna)
+[03:32:02] ▶ Voce — turno 18 di 29 (Carlo)
+[03:32:14] ▶ Voce — turno 19 di 29 (Arianna)
+[03:32:28] ▶ Voce — turno 20 di 29 (Carlo)
+[03:32:40] ▶ Voce — turno 21 di 29 (Arianna)
+[03:32:53] ▶ Voce — turno 22 di 29 (Carlo)
+[03:33:06] ▶ Voce — turno 23 di 29 (Arianna)
+[03:33:20] ▶ Voce — turno 24 di 29 (Carlo)
+[03:33:33] ▶ Voce — turno 25 di 29 (Arianna)
+[03:33:43] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:33:53]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:33:58] ▶ Voce — turno 26 di 29 (Carlo)
+[03:34:11] ▶ Voce — turno 27 di 29 (Arianna)
+[03:34:25] ▶ Voce — turno 28 di 29 (Carlo)
+[03:34:39] ▶ Voce — turno 29 di 29 (Arianna)
+[03:34:54] ⚠ voce sospetta per Carlo (166 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:34:54] ▶ Voce — rifaccio turno_002_apertura_carlo.wav
+[03:35:07] ⚠ voce sospetta per Carlo (166 Hz, attesa sotto 151 Hz): rifaccio il turno
+[03:35:07] ▶ Voce — rifaccio turno_006_corpo_carlo.wav
+[03:35:21]    controllo voci: Carlo ~132 Hz, Arianna ~169 Hz, tutto in ordine
+[03:35:21] ✔ Voce — 29 turni, una voce per richiesta + frase finale
+[03:35:22] ▶ Montaggio audio
+[03:35:28] ✔ Montaggio audio — 4.6 minuti in tutto, voce 3.9 minuti, 157 parole al minuto
+[03:35:28] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:35:28] ▶ Consegna su Telegram
+[03:35:37] ✔ Consegna su Telegram — 5 file inviati
+[03:35:38] ▶ Registro e chiusura
+[03:35:38] Richieste al modello di testo: 9
+[03:35:38] memoria video non misurata (nvidia-smi assente)

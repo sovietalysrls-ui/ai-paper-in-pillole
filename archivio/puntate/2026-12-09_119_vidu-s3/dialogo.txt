@@ -1,0 +1,59 @@
+Arianna: Durante una videochiamata potete ordinare a voce al vostro clone digitale di cambiarsi d'abito o afferrare un oggetto. La trasformazione avviene all'istante, direttamente sullo schermo del normale computer di casa.
+
+Carlo: Senza dover aspettare ore per il montaggio o comprare schede video costosissime? Sembra quasi una magia da film di fantascienza.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 119. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di modelli capaci di generare e ritoccare video in diretta mentre parliamo.
+
+Arianna: Modificare filmati ad alta definizione o animare personaggi richiede normalmente computer enormi. I modelli attuali faticano a rispondere subito alla voce senza perdere la sincronia dei movimenti.
+
+Carlo: Un po' come quando provi a doppiare un film e la bocca si muove con un secondo di ritardo.
+
+Arianna: Proprio quel fastidio. I ricercatori hanno sviluppato Vidu S3, una famiglia di modelli che risolve questo ritardo. Lavora in tempo reale e funziona perfino sui computer da tavolo comuni.
+
+Carlo: E come fa a non far fondere il computer di casa mentre crea un video dal nulla?
+
+Arianna: Divide il lavoro tra tre componenti diversi. Il primo si chiama Vidu S3-Avatar e genera l'animazione del personaggio a piccoli spezzoni sequenziali, ascoltando la voce dell'utente.
+
+Carlo: Quindi non aspetta che tu finisca tutto il discorso per iniziare a disegnare il video.
+
+Arianna: No, disegna mentre parli. Poi c'è Vidu S3-Editing, che modifica i video in diretta allineando ogni fotogramma a quello originale per non sbagliare i tempi dei gesti.
+
+Carlo: Come un sarto invisibile che ti cambia la giacca mentre continui a muoverti e a gesticolare.
+
+Arianna: Il paragone calza benissimo. Infine c'è Vidu S3-Game, che aggiorna il codice di un videogioco e ne trasforma la grafica grezza in una scena rifinita.
+
+Carlo: Riescono anche a dare il senso di profondità per chi usa un visore di realtà virtuale?
+
+Arianna: Sì, tutti i modelli generano contemporaneamente due visuali leggermente sfalsate per creare un effetto tridimensionale naturale.
+
+Carlo: Immagino che vederlo all'opera sia spettacolare. Che cosa dicono le prove sul campo?
+
+Arianna: Nei test sulle trasformazioni visive istantanee, il 100 per cento delle persone ha preferito questo sistema rispetto alla versione precedente. Tutti i valutatori hanno scelto la nuova versione per cambiare aspetto o scena al volo.
+
+Carlo: Un verdetto unanime. Riesce a gestire anche richieste articolate una dopo l'altra?
+
+Arianna: Se chiedi una sequenza completa di compiti guidati passo dopo passo, il personaggio digitale ci riesce nel 56,93 per cento dei casi. In pratica porta a termine l'intera catena di azioni in più della metà delle situazioni.
+
+Carlo: Più di una volta su due non si perde tra i comandi.
+
+Arianna: I numeri dettagliati e i confronti tecnici si trovano nell'articolo sul nostro sito e nel paper, con il link nella descrizione.
+
+Carlo: Tutto molto bello, ma ci sarà pure qualche difetto che i ricercatori devono ancora sistemare.
+
+Arianna: Ci sono due limiti importanti. I movimenti della testa dell'avatar sono risultati i più deboli nelle prove di dinamica visiva. Inoltre il sistema fatica a mantenere la coerenza durante le transizioni lente, per esempio quando l'abito cambia gradualmente a metà ripresa.
+
+Carlo: Può capitare che la camicia sembri un po' sformata prima di diventare una maglietta. Ma perché tutto questo dovrebbe interessare a chi ci ascolta?
+
+Arianna: Durante una diretta streaming un utente può ordinare al proprio personaggio di prendere un mazzo di fiori, cambiarsi ed entrare in un'altra stanza. Tutto accade senza interruzioni.
+
+Carlo: Potremo fare videochiamate con filtri avanzati o giocare a titoli interattivi parlando con i personaggi a voce naturale, dal nostro salotto.
+
+Arianna: Se la puntata vi è piaciuta, lasciate un like e regalateci cinque stelle sulla vostra applicazione preferita per i podcast.
+
+Carlo: Seguite AI Paper in Pillole per non perdere la prossima puntata. A domani!
+
+Arianna: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.

@@ -1,0 +1,17 @@
+AI Paper in Pillole #119 - Vidu S3: come animare avatar e modificare video in tempo reale dal tuo PC
+
+Durante una diretta streaming, un utente ordina a voce al proprio personaggio di raccogliere un mazzo di fiori o cambiarsi d'abito. Generare video di alta qualità e modificare filmati all'istante richiede però computer enormi e molto tempo. I modelli attuali faticano a far reagire subito i personaggi ai comandi vocali senza perdere la sincronia dei movimenti.
+
+I ricercatori hanno creato un insieme di modelli capaci di generare avatar interattivi e modificare video in tempo reale sui normali computer di casa. Un primo componente genera le animazioni a spezzoni interpretando la voce dell'utente. Un secondo modulo ritocca il video fotogramma per fotogramma per mantenere tempismo e gesti. Un terzo sistema aggiorna il codice dei videogiochi per ridisegnarne la grafica all'istante.
+
+Nelle trasformazioni visive immediate, il 100 per cento dei valutatori ha preferito il nuovo sistema rispetto alla versione precedente. Nelle interazioni complesse guidate passo dopo passo, il personaggio completa con successo l'intera sequenza di azioni nel 56,93 per cento dei casi. Il sistema mostra tuttavia difficoltà nel mantenere la coerenza visiva durante le transizioni lente, come cambiare stanza a metà ripresa.
+
+Il paper è di Jintao Zhang, Kai Jiang, Jintao Chen e altri 35 autori.
+
+Link al paper: https://arxiv.org/abs/2612.05429
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #VideoGenerativo #ViduS3 #GamingAI #TempoReale

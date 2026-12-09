@@ -1,0 +1,103 @@
+{
+  "nome_breve": "Vidu S3",
+  "problema": "Generare o ritoccare video di alta qualità ed eseguire videogiochi in tempo reale richiede normalmente computer potentissimi e molto tempo di calcolo. I modelli attuali faticano a far reagire i personaggi all'istante ai comandi vocali o a modificare i filmati al volo senza perdere la sincronia dei movimenti.",
+  "idea": "Una famiglia di modelli di intelligenza artificiale capaci di generare avatar interattivi, modificare flussi video ed eseguire giochi guidati da codice in diretta. Il tutto funziona in alta definizione e in tempo reale perfino sulle schede grafiche dei normali computer di casa.",
+  "come_funziona": [
+    "Un modello genera l'animazione del personaggio a spezzoni sequenziali interpretando comandi vocali, testi e immagini guida.",
+    "Un secondo modulo modifica i video in diretta allineando ogni fotogramma di uscita a quello originale per preservare tempismo e gesti.",
+    "Un terzo sistema impiega agenti intelligenti che aggiornano il codice di gioco e trasformano la grafica grezza in una scena stilizzata.",
+    "Tutti i modelli generano due visuali leggermente sfalsate per consentire la visione tridimensionale anche nei visori di realtà virtuale."
+  ],
+  "risultati": [
+    {
+      "fatto": "Preferenza degli utenti per le trasformazioni visive istantanee rispetto alla versione precedente",
+      "numero": "100.0%",
+      "prima": "Vidu S2-Avatar",
+      "scala": "",
+      "in_pratica": "Tutti i valutatori hanno preferito il nuovo sistema quando si tratta di cambiare subito aspetto o ambientazione."
+    },
+    {
+      "fatto": "Completamento con successo di interazioni complesse guidate passo dopo passo",
+      "numero": "56.93%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il personaggio digitale riesce a eseguire correttamente la sequenza completa di azioni richieste in più della metà dei casi."
+    },
+    {
+      "fatto": "Punteggio complessivo nella generazione del personaggio a partire dalla voce",
+      "numero": "4.601",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Garantisce un'alta fedeltà visiva e una sincronizzazione accurata dei movimenti mentre parla."
+    },
+    {
+      "fatto": "Valutazione complessiva delle modifiche ai flussi video su centinaia di prove",
+      "numero": "3.53",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce ad applicare stili ed effetti grafici al video in streaming con buona continuità."
+    }
+  ],
+  "limiti": [
+    "I movimenti della testa dell'avatar hanno registrato i punteggi più deboli tra i test di dinamica visiva.",
+    "Il sistema mostra difficoltà nel mantenere la coerenza durante le transizioni lente, come cambiare abito o stanza a metà ripresa."
+  ],
+  "esempio_concreto": "Durante una diretta streaming, un utente ordina a voce al proprio personaggio di raccogliere un mazzo di fiori, cambiarsi d'abito ed entrare in un'altra stanza senza alcuna interruzione video.",
+  "perche_ti_riguarda": "In futuro potrai dialogare a voce naturale con avatar realistici nei videogiochi o nelle videochiamate, applicando filtri e modifiche complesse al volo dal tuo normale computer.",
+  "gancio": "Durante una videochiamata potete ordinare a voce al vostro clone digitale di cambiarsi d'abito o afferrare un oggetto, e la trasformazione avviene all'istante sullo schermo del normale PC di casa.",
+  "termini": [
+    {
+      "termine": "Vidu S3-Avatar",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modulo specializzato nel creare personaggi digitali capaci di muoversi e parlare reagendo alla voce dell'utente.",
+      "usa": "termine",
+      "pronuncia": "Vìdu èsse tre àvatar"
+    },
+    {
+      "termine": "Vidu S3-Editing",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modulo che modifica video in diretta, permettendo di sostituire vestiti, sfondi o aggiungere effetti visivi.",
+      "usa": "termine",
+      "pronuncia": "Vìdu èsse tre èditing"
+    },
+    {
+      "termine": "Vidu S3-Game",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema che programma videogiochi al volo e ne ridisegna la grafica in tempo reale.",
+      "usa": "termine",
+      "pronuncia": "Vìdu èsse tre ghéim"
+    },
+    {
+      "termine": "DiT",
+      "tipo": "sigla",
+      "espansione_inglese": "Diffusion Transformer",
+      "significato": "trasformatore a diffusione",
+      "spiegazione": "Un'architettura avanzata che genera immagini e video combinando la sintesi visiva con l'attenzione alle relazioni spaziali.",
+      "usa": "spiegazione",
+      "pronuncia": "di i ti"
+    },
+    {
+      "termine": "MoE",
+      "tipo": "sigla",
+      "espansione_inglese": "Mixture of Experts",
+      "significato": "miscela di esperti",
+      "spiegazione": "Una struttura che suddivide i compiti tra reti specializzate per velocizzare l'elaborazione usando meno memoria.",
+      "usa": "spiegazione",
+      "pronuncia": "èmme o e"
+    }
+  ],
+  "soggetto_immagine": "a computer monitor with interactive video layers beside a modern gaming controller icon",
+  "hashtag": [
+    "AI",
+    "VideoGenerativo",
+    "ViduS3",
+    "GamingAI",
+    "TempoReale"
+  ]
+}
