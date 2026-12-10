@@ -1,0 +1,17 @@
+AI Paper in Pillole #120 - ECOS: come evitare che l'AI si blocchi quando impara dai suoi tentativi
+
+Uno studente universitario pone un problema difficile di fisica a un assistente virtuale. A volte, quando un modello impara dai propri tentativi migliori, l'addestramento fallisce all'improvviso. Il sistema perde del tutto la capacità di esplorare strade alternative. Diventa rigido. Comincia a produrre risposte brevissime e degenerate, bloccandosi su frasi mozzate e inutili.
+
+La tecnica ECOS risolve questo problema proteggendo la varietà dei ragionamenti. Il sistema stima in anticipo se un obiettivo rischia di distruggere l'esplorazione del modello. Confronta la perdita di varietà prevista rispetto a una guida affidabile. Mantiene invariati gli obiettivi che non fanno danni. Ricalibra matematicamente solo i suggerimenti troppo aggressivi. Esegue questi controlli sfruttando calcoli già pronti, senza richiedere passaggi aggiuntivi.
+
+Nei test, il modello più grande raggiunge un'accuratezza del 70,3 per cento. In pratica, ottiene più di sette risposte corrette su dieci nelle prove affrontate. Il tempo di calcolo aumenta solo dell'1,5 per cento. Questo comporta un rallentamento quasi impercettibile nei tempi di elaborazione. Come limite, il metodo è stato provato solo su risposte a passaggio singolo. Deve ancora essere esteso a dialoghi ed esecuzioni interattive a più passaggi.
+
+Il paper è di Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu e Piotr Koniusz.
+
+Link al paper: https://arxiv.org/abs/2612.09310
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #MachineLearning #ModelliLinguistici #IntelligenzaArtificiale #RicercaAI

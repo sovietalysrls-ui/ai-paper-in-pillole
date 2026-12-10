@@ -1,0 +1,89 @@
+{
+  "nome_breve": "ECOS",
+  "problema": "Quando si spingono i modelli linguistici a imparare dai propri tentativi migliori premiando le risposte corrette, l'addestramento può fallire all'improvviso. Il modello perde del tutto la capacità di esplorare alternative, diventa rigido e comincia a produrre risposte brevissime e degenerate.",
+  "idea": "ECOS calcola in anticipo se un obiettivo di apprendimento rischia di distruggere la varietà delle risposte. Se l'effetto è troppo aggressivo, il sistema ne ricalibra l'impatto mantenendo viva la propensione a esplorare.",
+  "come_funziona": [
+    "Il sistema stima in che modo ciascun suggerimento modificherà la varietà delle risposte future del modello.",
+    "Confronta la perdita di varietà prevista rispetto a una guida di riferimento affidabile.",
+    "Mantiene invariati tutti gli obiettivi che non danneggiano l'esplorazione naturale.",
+    "Ricalibra matematicamente solo i suggerimenti che ridurrebbero l'esplorazione in modo eccessivo.",
+    "Esegue questi controlli riutilizzando calcoli già pronti, senza richiedere passaggi aggiuntivi al modello."
+  ],
+  "risultati": [
+    {
+      "fatto": "Accuratezza media nelle risposte corrette sui cinque compiti valutati con la versione più grande del modello.",
+      "numero": "70.3%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più di sette risposte corrette su dieci nelle prove affrontate."
+    },
+    {
+      "fatto": "Aumento del tempo effettivo di calcolo necessario durante l'addestramento del modello più grande.",
+      "numero": "1.5%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un rallentamento quasi impercettibile nei tempi di elaborazione."
+    },
+    {
+      "fatto": "Memoria massima utilizzata dall'hardware durante la fase di calibrazione.",
+      "numero": "73.5 GB",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Il consumo di memoria rimane identico a quello dei metodi tradizionali, senza richiedere risorse hardware extra."
+    }
+  ],
+  "limiti": [
+    "La stima della perdita di esplorazione è solo una risposta approssimata e non riflette la reazione esatta dell'ottimizzatore interno.",
+    "Non esiste un unico livello di forza di estrapolazione capace di funzionare al meglio su tutti i compiti contemporaneamente.",
+    "Il metodo è stato provato solo su risposte a passaggio singolo e deve ancora essere esteso a dialoghi ed esecuzioni interattive a più passaggi."
+  ],
+  "esempio_concreto": "Uno studente universitario pone un problema difficile di fisica a un assistente virtuale: anziché bloccarsi ripetendo sempre la stessa risposta mozzata e inutile, l'assistente continua a valutare diverse strade di calcolo fino a trovare la dimostrazione corretta.",
+  "perche_ti_riguarda": "Rende i futuri assistenti virtuali più robusti durante l'addestramento, impedendo che impazziscano o diano risposte troncate quando affrontano ragionamenti logici complessi.",
+  "gancio": "Durante l'addestramento su problemi di fisica, a volte basta pochissimo perché un'intelligenza artificiale collassi e cominci a produrre risposte telegrafiche e insensate.",
+  "termini": [
+    {
+      "termine": "ECOS",
+      "tipo": "sigla",
+      "espansione_inglese": "Exploration-Calibrated On-policy Self-Distillation",
+      "significato": "auto-distillazione basata sulle proprie traiettorie con esplorazione calibrata",
+      "spiegazione": "Tecnica che impedisce a un modello di perdere la capacità di esplorare alternative mentre impara dai propri tentativi.",
+      "usa": "termine",
+      "pronuncia": "è-cos"
+    },
+    {
+      "termine": "OPSD",
+      "tipo": "sigla",
+      "espansione_inglese": "On-Policy Self-Distillation",
+      "significato": "auto-distillazione basata sulle proprie traiettorie",
+      "spiegazione": "Metodo in cui un modello di intelligenza artificiale impara correggendo direttamente le risposte che ha appena generato.",
+      "usa": "spiegazione",
+      "pronuncia": "o pi esse di"
+    },
+    {
+      "termine": "ExOPSD",
+      "tipo": "sigla",
+      "espansione_inglese": "Extrapolated On-Policy Self-Distillation",
+      "significato": "auto-distillazione basata sulle proprie traiettorie con estrapolazione della ricompensa",
+      "spiegazione": "Versione aggressiva dell'auto-apprendimento che amplifica i segnali di premio ma rischia di far fallire l'addestramento.",
+      "usa": "spiegazione",
+      "pronuncia": "ex o pi esse di"
+    },
+    {
+      "termine": "Qwen3",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Famiglia di modelli linguistici di intelligenza artificiale utilizzata per testare l'efficacia del metodo.",
+      "usa": "termine",
+      "pronuncia": "Cuèn tre"
+    }
+  ],
+  "soggetto_immagine": "a delicate compass balanced on a tightrope next to branching divergent linear tracks",
+  "hashtag": [
+    "AI",
+    "MachineLearning",
+    "ModelliLinguistici",
+    "IntelligenzaArtificiale",
+    "RicercaAI"
+  ]
+}
