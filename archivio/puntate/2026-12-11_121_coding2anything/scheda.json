@@ -1,0 +1,112 @@
+{
+  "nome_breve": "Coding2Anything",
+  "problema": "I modelli di intelligenza artificiale faticano a produrre direttamente oggetti complessi o modificabili, come modelli 3D o calcoli rigorosi. Senza strumenti esterni, spesso commettono errori o creano risultati statici che non si possono correggere facilmente.",
+  "idea": "Invece di creare subito il prodotto finito, l'intelligenza artificiale scrive un programma eseguibile. Questo codice pilota software esterni, riceve gli errori e si corregge da solo fino a ottenere l'oggetto desiderato.",
+  "come_funziona": [
+    "L'utente richiede la creazione o la modifica di un progetto, da un pezzo meccanico a un calcolo.",
+    "Il modello di intelligenza artificiale scrive un codice che comanda software o simulatori esterni.",
+    "Il programma viene eseguito nell'ambiente di lavoro dedicato.",
+    "Il modello riceve indietro l'eventuale messaggio di errore e riscrive il codice finché non funziona.",
+    "Il risultato finale rimane modificabile cambiando i parametri all'interno del programma generato."
+  ],
+  "risultati": [
+    {
+      "fatto": "Disegni tecnici completati su software di progettazione rispetto all'uso di comandi visivi.",
+      "numero": "33",
+      "prima": "0",
+      "scala": "su 100",
+      "in_pratica": "Un terzo dei disegni viene completato con successo scrivendo codice, mentre con l'interfaccia visiva non se ne completava nessuno."
+    },
+    {
+      "fatto": "Accuratezza nella risoluzione di problemi matematici delegando i calcoli a un interprete esterno.",
+      "numero": "79.9%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Risolve correttamente circa quattro problemi matematici su cinque sfruttando l'esecuzione del codice."
+    },
+    {
+      "fatto": "Accuratezza nella risoluzione di problemi matematici avanzati eseguendo il codice generato.",
+      "numero": "45.9%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riesce a risolvere quasi la metà delle sfide matematiche più complesse grazie all'ambiente di calcolo."
+    },
+    {
+      "fatto": "Percentuale di compiti completati con successo su fogli di calcolo dopo cinque tentativi di correzione.",
+      "numero": "13.50%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Poco più di una volta su dieci riesce a correggere del tutto le operazioni sui fogli di calcolo basandosi sugli errori."
+    },
+    {
+      "fatto": "Tempo impiegato da programmatori esperti per finire i compiti usando strumenti intelligenti di inizio 2025.",
+      "numero": "19%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "I programmatori hanno impiegato circa un quinto di tempo in più rispetto al lavoro normale per colpa delle correzioni necessarie."
+    }
+  ],
+  "limiti": [
+    "I modelli faticano a intuire le relazioni e i vincoli che l'utente non specifica chiaramente nella richiesta.",
+    "Un programma che si avvia correttamente o appare visivamente perfetto può comunque fallire sotto carichi di lavoro non testati.",
+    "I tempi di attesa per generare e correggere il codice rischiano di rallentare il lavoro invece di velocizzarlo."
+  ],
+  "esempio_concreto": "Un progettista meccanico deve allargare la distanza tra i fori di fissaggio di una staffa metallica. Chiede all'IA di aggiornare il pezzo: il modello riscrive le righe di codice del programma di disegno modificando la distanza, mantenendo inalterati lo spessore e il diametro dei fori.",
+  "perche_ti_riguarda": "In futuro potrai descrivere a voce un oggetto per la stampante 3D, un'animazione video o un foglio di calcolo, ottenendo file precisi e modificabili anziché immagini statiche o approssimative.",
+  "gancio": "Nei test di disegno tecnico al computer, l'intelligenza artificiale che clicca sullo schermo fallisce sempre, mentre quella che scrive ed esegue codice porta a termine un terzo dei progetti. La chiave per creare oggetti reali non è disegnare, ma programmare.",
+  "termini": [
+    {
+      "termine": "Coding2Anything",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'approccio in cui l'intelligenza artificiale genera ed esegue codice per creare oggetti, modelli grafici o azioni fisiche in altri programmi.",
+      "usa": "spiegazione",
+      "pronuncia": "Còuding tu èniting"
+    },
+    {
+      "termine": "Lean",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un software e linguaggio di programmazione usato dai matematici per verificare che una dimostrazione sia priva di errori logici.",
+      "usa": "spiegazione",
+      "pronuncia": "Lìn"
+    },
+    {
+      "termine": "MathCoder",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un sistema di intelligenza artificiale che risolve problemi di matematica scrivendo ed eseguendo piccoli programmi.",
+      "usa": "termine",
+      "pronuncia": "Màt Còuder"
+    },
+    {
+      "termine": "SpreadsheetBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un banco di prova utilizzato per misurare la capacità dei modelli di manipolare e correggere formule su fogli di calcolo complessi.",
+      "usa": "spiegazione",
+      "pronuncia": "Sprèd-scit Bènch"
+    },
+    {
+      "termine": "SWE-agent",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un agente artificiale progettato per navigare nei progetti software, scrivere codice, correggere bug ed eseguire test in autonomia.",
+      "usa": "termine",
+      "pronuncia": "Èsse Doppiavu E èigent"
+    }
+  ],
+  "soggetto_immagine": "a simple code window generating a mechanical gear via vector lines",
+  "hashtag": [
+    "AI",
+    "GenerazioneCodice",
+    "AutomazioneSoftware",
+    "IngegneriaDigitale",
+    "ModellazioneCAD"
+  ]
+}

@@ -1,0 +1,17 @@
+AI Paper in Pillole #121 - Coding2Anything: come l'AI crea progetti complessi scrivendo ed eseguendo codice
+
+Un progettista meccanico deve allargare la distanza tra i fori di fissaggio di una staffa metallica. Se chiede aiuto all'intelligenza artificiale, spesso riceve un disegno rigido oppure un file pieno di difetti. I modelli attuali faticano a produrre direttamente oggetti tridimensionali complessi o calcoli rigorosi. Senza strumenti esterni, creano risultati statici che una persona non può correggere facilmente.
+
+I ricercatori propongono di far scrivere all'intelligenza artificiale un programma eseguibile invece dell'oggetto finale. Il modello compone righe di codice per pilotare software di progettazione o simulatori esterni. Il sistema avvia questo programma in un ambiente di lavoro dedicato. Se compaiono errori, il modello riceve indietro il messaggio di avviso e corregge il codice da solo. Il risultato finale resta modificabile cambiando i parametri del programma generato.
+
+Nei test sui disegni tecnici, il modello ha completato 33 progetti su 100, contro nessuno ottenuto usando comandi visivi. In pratica, un terzo dei disegni viene completato con successo scrivendo codice, mentre con l'interfaccia visiva non se ne completava nessuno. Delegando i calcoli a un programma esterno, l'accuratezza nella matematica tocca il 79,9 per cento, risolvendo circa quattro problemi su cinque. Tuttavia, il sistema fatica a intuire i vincoli che l'utente non specifica chiaramente nella richiesta.
+
+Il paper è di Ke Wang, Jingtong Tan, Chengyu Shen e altri 22 autori.
+
+Link al paper: https://arxiv.org/abs/2612.11844
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #GenerazioneCodice #AutomazioneSoftware #IngegneriaDigitale #ModellazioneCAD
