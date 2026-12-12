@@ -1,0 +1,96 @@
+{
+  "nome_breve": "3D Coding",
+  "problema": "I modelli di intelligenza artificiale attuali generano forme tridimensionali realistiche ma rigide, come fossero sculture di gesso digitali. Se si vuole modificare una misura, animare una cerniera o mandare il pezzo in produzione, mancano le regole matematiche e fisiche necessarie. Questo rende gli oggetti inutilizzabili per l'ingegneria, l'architettura e la robotica.",
+  "idea": "Invece di creare direttamente forme 3D statiche, l'intelligenza artificiale scrive programmi di codice eseguibili. Questo codice definisce le regole geometriche, le relazioni fisiche e i parametri modificabili dell'oggetto, permettendo al software di rigenerarlo e adattarlo senza errori.",
+  "come_funziona": [
+    "L'intelligenza artificiale genera un programma testuale al posto di una forma geometrica fissa.",
+    "Un interprete software esegue il codice per costruire la geometria, i materiali e il comportamento cinematico.",
+    "Simulatori fisici e verificatori geometrici rilevano gli errori durante l'esecuzione e forniscono risposte immediate.",
+    "Agenti automatici o modelli addestrati correggono il codice fino a rispettare tutti i vincoli fisici e progettuali.",
+    "Un protocollo di test modifica i parametri per verificare se il programma continua a funzionare come previsto."
+  ],
+  "risultati": [
+    {
+      "fatto": "Capacità di stimare e ricostruire parametri fisici corretti partendo da una singola immagine",
+      "numero": "81%",
+      "prima": "0%",
+      "scala": "",
+      "in_pratica": "Si è passati dal fallire sistematicamente al ricavare parametri fisici validi in più di quattro casi su cinque."
+    },
+    {
+      "fatto": "Tasso di successo nelle azioni eseguite su un robot reale tramite codice generato",
+      "numero": "75.0%",
+      "prima": "21.7%",
+      "scala": "",
+      "in_pratica": "Il successo delle azioni eseguite dal robot sul campo si è più che triplicato."
+    },
+    {
+      "fatto": "Percentuale di progetti 3D eseguibili a computer che violano i requisiti di produzione reale",
+      "numero": "58.1%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più della metà dei modelli che il computer disegna senza errori tecnici non può essere fabbricata davvero in fabbrica."
+    },
+    {
+      "fatto": "Tasso di successo nella modifica strutturale e semantica di modelli architettonici complessi",
+      "numero": "3.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "I sistemi riescono a modificare correttamente i progetti di interi edifici solo in una piccolissima frazione dei tentativi."
+    }
+  ],
+  "limiti": [
+    "I modelli faticano a gestire misure continue precise e spesso creano parti compenetrate o fluttuanti scoperte solo durante l'esecuzione.",
+    "Mancano ampie raccolte di codice procedurale scritto da professionisti umani, poiché la maggior parte dei designer lavora con mouse e interfacce grafiche.",
+    "I cicli ripetuti di generazione, simulazione e riparazione del codice richiedono tempi lunghi e un alto consumo computazionale."
+  ],
+  "esempio_concreto": "Un falegname vuole produrre una libreria su misura: invece di ridisegnare ogni asse, l'intelligenza artificiale scrive il programma con i vincoli delle giunzioni, così modificando l'altezza totale i ripiani e i fori delle viti si riposizionano automaticamente senza indebolire la struttura.",
+  "perche_ti_riguarda": "Presto chiunque potrà descrivere un mobile, un ricambio rotto o una stanza virtuale e ottenere un progetto funzionante e pronto per la stampante 3D o per la produzione industriale, perfettamente adattabile alle proprie esigenze.",
+  "gancio": "Se chiedi a un modello 3D attuale di allargare un armadio, l'anta spesso si fonde con la parete e perde le cerniere. Il 3D coding risolve questo problema insegnando all'intelligenza artificiale a scrivere le istruzioni matematiche del movimento.",
+  "termini": [
+    {
+      "termine": "CAD",
+      "tipo": "sigla",
+      "espansione_inglese": "Computer-Aided Design",
+      "significato": "progettazione assistita dal computer",
+      "spiegazione": "Software tecnici utilizzati da ingegneri e designer per disegnare componenti e oggetti con misure millimetriche.",
+      "usa": "termine",
+      "pronuncia": "càd"
+    },
+    {
+      "termine": "URDF",
+      "tipo": "sigla",
+      "espansione_inglese": "Unified Robot Description Format",
+      "significato": "formato unificato per la descrizione dei robot",
+      "spiegazione": "Un formato di file testuale che elenca tutte le parti rigide, i giunti e i limiti di movimento di un robot.",
+      "usa": "spiegazione",
+      "pronuncia": "u erre di èffe"
+    },
+    {
+      "termine": "Blender",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un noto programma libero utilizzato per modellare, animare e renderizzare oggetti e scene in tre dimensioni.",
+      "usa": "termine",
+      "pronuncia": "blènder"
+    },
+    {
+      "termine": "Code World Models",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modelli informatici che simulano le dinamiche del mondo e le leggi fisiche attraverso programmi di codice eseguibili.",
+      "usa": "spiegazione",
+      "pronuncia": "còud uòrld mòdels"
+    }
+  ],
+  "soggetto_immagine": "a wireframe 3D geometric object transforming into lines of clean computer code",
+  "hashtag": [
+    "AI",
+    "Modellazione3D",
+    "Programmazione3D",
+    "Robotica",
+    "FabbricazioneDigitale"
+  ]
+}

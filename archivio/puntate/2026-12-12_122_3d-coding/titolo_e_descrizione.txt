@@ -1,0 +1,17 @@
+AI Paper in Pillole #122 - 3D Coding: come l'AI progetta oggetti 3D funzionanti scrivendo codice
+
+Un falegname vuole costruire una libreria su misura partendo da un modello generato dal computer. Quando prova a cambiare l'altezza totale, i ripiani non si adattano e le assi si fondono tra loro. I sistemi attuali creano forme tridimensionali realistiche ma rigide, simili a sculture di gesso digitali. Mancano le regole fisiche e matematiche necessarie per modificare i singoli pezzi o avviare la produzione.
+
+La ricerca propone di far generare all'intelligenza artificiale programmi di codice eseguibili al posto di geometrie fisse. Queste istruzioni scritte descrivono le misure, i movimenti e i vincoli costruttivi dell'oggetto. Un programma interprete esegue il codice e controlla la presenza di errori geometrici. Modelli addestrati correggono quindi il testo fino a rispettare tutti i vincoli fisici e progettuali.
+
+Nelle prove con un robot reale, il successo delle azioni guidate dal codice generato è salito al 75 per cento rispetto al precedente 21,7 per cento. Il successo delle azioni sul campo si è più che triplicato. Tuttavia, i cicli ripetuti di generazione, simulazione e riparazione del codice richiedono tempi lunghi e un alto consumo di calcolo.
+
+Il paper è di Junwei He, Hongbo Ma, Qinfeng Xiao e altri 26 autori, e conta 115 pagine con 10 figure.
+
+Link al paper: https://arxiv.org/abs/2612.17181
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Modellazione3D #Programmazione3D #Robotica #FabbricazioneDigitale
