@@ -1,0 +1,81 @@
+[03:16:26] ===== Avvio 2026-12-13 03:16 =====
+[03:16:27] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:27]    liste trovate: 2026-12-11 (50 paper), 2026-12-10 (50 paper), 2026-12-09 (50 paper), 2026-12-08 (50 paper), 2026-12-07 (50 paper)
+[03:16:27]    provo 2612.14777 (93 voti, lista del 2026-12-11): Object Anchor:Scaling Instance-Centric Generative Video Rendering
+[03:16:29]    (i paper più votati erano già stati usati)
+[03:16:29] ✔ Scelta e lettura del paper — 2612.14777 · 93 voti · arxiv-html · 3879 parole utili
+[03:16:29] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:29] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + HyperScene Dataset + Meth
+[03:17:23] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:17:58] ✔ Scheda dei fatti — Object Anchor · 3 risultati · 5 termini
+[03:17:58] ▶ Dialogo — puntata #123
+[03:19:13] ✔ Dialogo — 40 battute, 709 parole
+[03:19:13] ▶ Controlli e correzioni
+[03:19:13]    giro 1: nessun problema (709 parole, massimo 736)
+[03:19:13] ✔ Controlli e correzioni — nessun problema residuo
+[03:19:13] ▶ Titolo, descrizione, articolo — titolo
+[03:19:44] ▶ Titolo, descrizione, articolo — descrizione
+[03:20:59] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:22:57] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #123 - Object Anchor: come l'AI evita ch» · articolo 830 parole
+[03:22:58] ▶ Copertina
+[03:22:58] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:22:58] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:23:04] ✔ Copertina — disegnata da Gemini
+[03:23:05] ▶ Voce
+[03:23:05] ▶ Voce — turno 1 di 40 (Arianna)
+[03:23:15]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:23:18] ▶ Voce — turno 2 di 40 (Carlo)
+[03:23:31] ▶ Voce — turno 3 di 40 (Arianna)
+[03:23:45] ▶ Voce — turno 4 di 40 (Carlo)
+[03:23:58] ▶ Voce — turno 5 di 40 (Arianna)
+[03:24:12] ▶ Voce — turno 6 di 40 (Carlo)
+[03:24:25] ▶ Voce — turno 7 di 40 (Arianna)
+[03:24:39] ▶ Voce — turno 8 di 40 (Carlo)
+[03:24:49] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:24:59]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:25:02] ▶ Voce — turno 9 di 40 (Arianna)
+[03:25:15] ▶ Voce — turno 10 di 40 (Carlo)
+[03:25:27] ▶ Voce — turno 11 di 40 (Arianna)
+[03:25:40] ▶ Voce — turno 12 di 40 (Carlo)
+[03:25:52] ▶ Voce — turno 13 di 40 (Arianna)
+[03:26:05] ▶ Voce — turno 14 di 40 (Carlo)
+[03:26:17] ▶ Voce — turno 15 di 40 (Arianna)
+[03:26:30] ▶ Voce — turno 16 di 40 (Carlo)
+[03:26:41] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:26:51]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:26:53] ▶ Voce — turno 17 di 40 (Arianna)
+[03:27:07] ▶ Voce — turno 18 di 40 (Carlo)
+[03:27:20] ▶ Voce — turno 19 di 40 (Arianna)
+[03:27:34] ▶ Voce — turno 20 di 40 (Carlo)
+[03:27:47] ▶ Voce — turno 21 di 40 (Arianna)
+[03:28:00] ▶ Voce — turno 22 di 40 (Carlo)
+[03:28:13] ▶ Voce — turno 23 di 40 (Arianna)
+[03:28:26] ▶ Voce — turno 24 di 40 (Carlo)
+[03:28:39] ▶ Voce — turno 25 di 40 (Arianna)
+[03:28:52] ▶ Voce — turno 26 di 40 (Carlo)
+[03:29:06] ▶ Voce — turno 27 di 40 (Arianna)
+[03:29:20] ▶ Voce — turno 28 di 40 (Carlo)
+[03:29:33] ▶ Voce — turno 29 di 40 (Arianna)
+[03:29:47] ▶ Voce — turno 30 di 40 (Carlo)
+[03:30:01] ▶ Voce — turno 31 di 40 (Arianna)
+[03:30:15] ▶ Voce — turno 32 di 40 (Carlo)
+[03:30:28] ▶ Voce — turno 33 di 40 (Arianna)
+[03:30:42] ▶ Voce — turno 34 di 40 (Carlo)
+[03:30:56] ▶ Voce — turno 35 di 40 (Arianna)
+[03:31:10] ▶ Voce — turno 36 di 40 (Carlo)
+[03:31:23] ▶ Voce — turno 37 di 40 (Arianna)
+[03:31:36] ▶ Voce — turno 38 di 40 (Carlo)
+[03:31:49] ▶ Voce — turno 39 di 40 (Arianna)
+[03:32:02] ▶ Voce — turno 40 di 40 (Carlo)
+[03:32:18] ⚠ voce sospetta per Carlo (176 Hz, attesa sotto 150 Hz): rifaccio il turno
+[03:32:18] ▶ Voce — rifaccio turno_012_corpo_carlo.wav
+[03:32:32]    controllo voci: Carlo ~124 Hz, Arianna ~176 Hz, tutto in ordine
+[03:32:32] ✔ Voce — 40 turni, una voce per richiesta + frase finale
+[03:32:32] ▶ Montaggio audio
+[03:32:43] ✔ Montaggio audio — 5.5 minuti in tutto, voce 4.8 minuti, 148 parole al minuto
+[03:32:43] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:32:43] ▶ Consegna su Telegram
+[03:32:49] ✔ Consegna su Telegram — 5 file inviati
+[03:32:50] ▶ Registro e chiusura
+[03:32:50] Richieste al modello di testo: 9
+[03:32:50] memoria video non misurata (nvidia-smi assente)

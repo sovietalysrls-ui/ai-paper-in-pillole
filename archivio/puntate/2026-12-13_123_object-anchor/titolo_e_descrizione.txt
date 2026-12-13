@@ -1,0 +1,17 @@
+AI Paper in Pillole #123 - Object Anchor: come l'AI evita che gli oggetti cambino forma nei video 3D
+
+Un architetto crea un video per mostrare una casa a un cliente. La telecamera virtuale inquadra una poltrona verde da lontano, si avvicina al cuscino e poi torna indietro. Spesso i generatori video tradizionali alterano la poltrona durante il tragitto e ne cambiano il colore o la forma. L'intelligenza artificiale perde facilmente traccia degli elementi nello spazio quando trasforma modelli tridimensionali in filmati realistici.
+
+Il sistema Object Anchor risolve il problema assegnando a ogni elemento un'ancora spaziale fissa e immutabile. Il programma calcola continuamente la posizione di ogni oggetto rispetto alla telecamera. Una tecnica matematica trasmette queste coordinate al modello visivo che genera i fotogrammi. Grazie a questo punto di riferimento costante, il generatore sa sempre come mostrare le cose da qualsiasi angolazione.
+
+I ricercatori hanno raccolto 22 126 ambienti interni completi, utili per addestrare l'intelligenza artificiale sulla coerenza visiva. La banca dati contiene inoltre 3,8 milioni di oggetti dettagliati per abituare il modello a riconoscere e fissare qualunque arredo. Come limite attuale, la raccolta comprende solo stanze chiuse e non include ancora scene all'aperto.
+
+Il paper è di Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu e Xiaoguang Han, e conta 22 pagine con 11 figure.
+
+Link al paper: https://arxiv.org/abs/2612.14777
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #VideoGenerativi #Grafica3D #ComputerVision #RenderingVideo

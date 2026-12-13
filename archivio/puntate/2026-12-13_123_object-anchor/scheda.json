@@ -1,0 +1,97 @@
+{
+  "nome_breve": "Object Anchor",
+  "problema": "Quando l'intelligenza artificiale trasforma modelli tridimensionali grezzi in video fotorealistici, perde facilmente traccia degli elementi nello spazio. Se la telecamera si sposta o ritorna su una scena già vista, gli oggetti tendono a cambiare forma, colore o dettagli.",
+  "idea": "Assegnare a ogni singolo elemento della scena un'ancora spaziale 3D fissa e immutabile nel tempo. Grazie a questo punto di riferimento costante, il modello di generazione video sa sempre esattamente come mostrare l'oggetto da qualunque angolazione.",
+  "come_funziona": [
+    "Ogni oggetto della scena 3D riceve un'ancora fissa nello spazio con una propria identità distinta.",
+    "Il sistema calcola la trasformazione geometrica a sei gradi di libertà tra la telecamera e l'ancora dell'oggetto.",
+    "Queste coordinate vengono passate al modello video tramite un meccanismo chiamato InstRoPE, senza alterare le sue conoscenze preesistenti.",
+    "Il generatore viene allenato sia su inquadrature statiche sia su simulazioni fisiche in cui gli oggetti si muovono."
+  ],
+  "risultati": [
+    {
+      "fatto": "Scene tridimensionali interne modellate da artisti raccolte per insegnare al modello a non alterare gli elementi",
+      "numero": "22,126",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Migliaia di ambienti domestici completi creati appositamente per addestrare il sistema sulla coerenza"
+    },
+    {
+      "fatto": "Istanze di singoli oggetti tridimensionali con geometrie e dettagli completi presenti nella banca dati di addestramento",
+      "numero": "3.8 million",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Milioni di elementi diversi a disposizione per abituare l'intelligenza artificiale a riconoscere e fissare qualunque arredo"
+    },
+    {
+      "fatto": "Clip video con movimenti fisici simulate e renderizzate per verificare la tenuta degli oggetti in movimento",
+      "numero": "40,000",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Decine di migliaia di filmati usati per far sì che le cose mantengano il proprio aspetto anche mentre cadono o si spostano"
+    }
+  ],
+  "limiti": [
+    "La banca dati attuale contiene soltanto ambienti interni e non comprende ancora scene all'aperto o stati complessi degli oggetti.",
+    "I tempi di elaborazione e i costi computazionali per generare i filmati sono ancora molto alti.",
+    "Mantenere la perfetta coerenza visiva su orizzonti temporali estremamente lunghi richiede ulteriori studi."
+  ],
+  "esempio_concreto": "Un architetto crea un video per mostrare una casa a un cliente: la telecamera virtuale inquadra da lontano una poltrona verde, si avvicina per mostrare da vicino il cuscino e poi si allontana di nuovo, senza che la tappezzeria verde cambi tessuto o colore durante il tragitto.",
+  "perche_ti_riguarda": "In prospettiva permetterà di creare video e tour virtuali fotorealistici a partire da semplici modelli 3D, senza quelle fastidiose mutazioni visive in cui gli oggetti cambiano forma o dettagli mentre l'inquadratura si sposta.",
+  "gancio": "Quando una telecamera virtuale si avvicina a un mobile e poi torna indietro, i generatori video tradizionali spesso ne cambiano colore o forma. Un nuovo sistema risolve questo difetto agganciando virtualmente ogni oggetto alle sue coordinate 3D.",
+  "termini": [
+    {
+      "termine": "Object Anchor",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema che usa ancore spaziali fisse per mantenere stabili gli oggetti nei video generati da modelli 3D.",
+      "usa": "termine",
+      "pronuncia": "Òbgekt Èncor"
+    },
+    {
+      "termine": "InstRoPE",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La tecnica matematica che comunica al modello la posizione e l'orientamento di ogni oggetto rispetto alla telecamera.",
+      "usa": "spiegazione",
+      "pronuncia": "Inst Ròup"
+    },
+    {
+      "termine": "HyperScene",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La grande banca dati di oltre ventiduemila stanze 3D usata per addestrare e misurare il sistema.",
+      "usa": "termine",
+      "pronuncia": "Hàiper Scìn"
+    },
+    {
+      "termine": "DiT",
+      "tipo": "sigla",
+      "espansione_inglese": "Diffusion Transformer",
+      "significato": "modello di diffusione basato su trasformatore",
+      "spiegazione": "L'architettura dell'intelligenza artificiale utilizzata per creare i fotogrammi del video.",
+      "usa": "spiegazione",
+      "pronuncia": "di i ti"
+    },
+    {
+      "termine": "PROWBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La prova standard usata per verificare quanto bene i modelli mantengono stabili gli oggetti e seguono la telecamera.",
+      "usa": "spiegazione",
+      "pronuncia": "Pròu Bènch"
+    }
+  ],
+  "soggetto_immagine": "a wireframe 3D armchair inside a minimalist room with a visible pin anchor above it",
+  "hashtag": [
+    "AI",
+    "VideoGenerativi",
+    "Grafica3D",
+    "ComputerVision",
+    "RenderingVideo"
+  ]
+}
