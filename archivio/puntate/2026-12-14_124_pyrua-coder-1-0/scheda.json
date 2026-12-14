@@ -1,0 +1,96 @@
+{
+  "nome_breve": "PyRUA-Coder 1.0",
+  "problema": "I robot che devono capire il mondo reale spesso eseguono ragionamenti testuali lunghi e lenti prima di muoversi. Questo li rende incapaci di reagire in tempo reale oppure costringe a sacrificare la loro capacità di adattarsi ad ambienti mai visti.",
+  "idea": "Invece di scrivere lunghi pensieri a parole prima di agire, il robot genera direttamente le azioni sotto forma di codice eseguibile. Inserendo brevi note di contesto riga per riga, unisce ragionamento, memoria e controllo fisico in un solo processo rapidissimo.",
+  "come_funziona": [
+    "L'agente osserva l'ambiente attraverso sensori visivi e riceve istruzioni tramite un'interfaccia standard a dodici funzioni.",
+    "Scrive direttamente il codice per muovere i bracci meccanici, aggiungendo annotazioni riga per riga per conservare il senso dell'azione senza sprecare calcoli.",
+    "Viene addestrato interamente al computer in ambienti virtuali, combinando l'imitazione di modelli più grandi e prove a tentativi con premi per ogni successo.",
+    "Sfrutta tecniche di accelerazione e compressione per decidere ogni singola mossa in meno di un secondo su una normale scheda grafica.",
+    "Viene trasferito direttamente a controllare un robot fisico a due bracci senza alcuna dimostrazione o prova preliminare nel mondo reale."
+  ],
+  "risultati": [
+    {
+      "fatto": "La riduzione della quantità di testo e calcoli generati per episodio rispetto a un modello di ragionamento di pari dimensioni",
+      "numero": "18–45 \\times",
+      "prima": "PEAR",
+      "scala": "",
+      "in_pratica": "richiede da diciotto a quarantacinque volte meno passaggi per decidere cosa fare, diventando straordinariamente più leggero e scattante"
+    },
+    {
+      "fatto": "Il tasso di successo in compiti mai visti prima all'interno di un ambiente virtuale con simulazione fisica sconosciuta",
+      "numero": "57.1%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "completa l'obiettivo quasi sei volte su dieci al primo tentativo, quasi quadruplicando il punteggio del miglior sistema concorrente"
+    },
+    {
+      "fatto": "Il tempo di risposta per turno decisionale su una singola scheda grafica da computer",
+      "numero": "0.91 s",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "decide la mossa successiva in meno di un secondo, permettendo al robot di muoversi in modo fluido e quasi immediato"
+    },
+    {
+      "fatto": "La percentuale di successo nel cercare ed estrarre un giocattolo bersaglio coperto da un cumulo disordinato di peluche su un robot reale",
+      "numero": "8/10",
+      "prima": "",
+      "scala": "su 10",
+      "in_pratica": "riesce a trovare ed estrarre l'oggetto giusto otto volte su dieci anche in mezzo a grande disordine"
+    }
+  ],
+  "limiti": [
+    "Mostra difficoltà rispetto ai modelli di frontiera più grandi nella coordinazione geometrica complessa e nei dettagli fisici a lungo termine.",
+    "Fatica a interpretare compiti ambigui se le istruzioni non specificano con grande precisione vincoli e regole fisiche.",
+    "Dipende strettamente dai moduli visivi e non è stato verificato a fondo contro riflessi intensi o quando gli oggetti sono quasi del tutto nascosti."
+  ],
+  "esempio_concreto": "Un robot a due bracci in una cucina o in un laboratorio che riceve l'ordine di recuperare una tazza sepolta sotto canovacci e piatti sporchi, scansando gli ostacoli senza romperli e riposizionando un oggetto messo male prima di finire.",
+  "perche_ti_riguarda": "Mostra che i robot possono diventare veloci, affidabili e capaci di manipolare oggetti quotidiani senza dover essere programmati a mano per ogni singolo movimento o stanza.",
+  "gancio": "Un robot a due bracci ha imparato a rovistare tra una montagna di peluche per trovare il pupazzo giusto e a raddrizzare da solo una torre di blocchi prima che cada, senza aver mai fatto una singola prova nel mondo reale.",
+  "termini": [
+    {
+      "termine": "PyRUA-Coder 1.0",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di intelligenza artificiale ideato per controllare i movimenti dei robot scrivendo codice al volo.",
+      "usa": "termine",
+      "pronuncia": "Pai-Rù-a Còder ùno punto zèro"
+    },
+    {
+      "termine": "GRPO",
+      "tipo": "sigla",
+      "espansione_inglese": "Group Relative Policy Optimization",
+      "significato": "ottimizzazione relativa delle strategie di gruppo",
+      "spiegazione": "Un metodo di apprendimento che addestra l'agente confrontando gruppi di tentativi e premiando quelli che portano a termine il compito.",
+      "usa": "spiegazione",
+      "pronuncia": "gi erre pi o"
+    },
+    {
+      "termine": "Franka Research 3",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un braccio robotico snodato da laboratorio impiegato nei test di manipolazione nel mondo reale.",
+      "usa": "termine",
+      "pronuncia": "Frànka Risèrc tri"
+    },
+    {
+      "termine": "RoboTwin 2.0",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una piattaforma di simulazione virtuale usata per misurare come i robot gestiscono leggi fisiche e compiti sconosciuti.",
+      "usa": "termine",
+      "pronuncia": "Ròbo Tuìn dùe punto zèro"
+    }
+  ],
+  "soggetto_immagine": "A mechanical robotic dual arm gripper assembling blocks near an open minimalist code window",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "CodeAsAction",
+    "Automazione",
+    "IntelligenzaArtificiale"
+  ]
+}

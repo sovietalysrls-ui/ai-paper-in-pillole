@@ -1,0 +1,17 @@
+AI Paper in Pillole #124 - PyRUA-Coder 1.0: come i robot imparano a muoversi all'istante scrivendo codice
+
+In una cucina disordinata, un robot a due bracci deve recuperare una tazza sepolta sotto canovacci e piatti. Per non rompere nulla, la macchina deve capire cosa ha davanti e scansare gli ostacoli. Molti robot attuali formulano lunghi ragionamenti a parole prima di ogni movimento. Questa lentezza impedisce loro di reagire in tempo reale alle novità.
+
+I ricercatori propongono di far generare al robot direttamente il codice per muovere i bracci meccanici, invece di produrre lunghi pensieri scritti. Il programma inserisce brevi note riga per riga nel codice stesso. In questo modo unisce logica, memoria e controllo fisico in un solo passaggio rapidissimo. Il sistema osserva la scena con sensori visivi. Impara a muoversi al computer dentro mondi virtuali, usando prove a tentativi con premi per ogni successo.
+
+La macchina decide la mossa successiva in 0,91 secondi su una normale scheda grafica. Questo tempo di risposta permette al robot di agire in modo fluido e quasi immediato. Nei test con oggetti reali, recupera il bersaglio giusto 8 volte su 10 anche in mezzo a un mucchio disordinato. Il sistema fatica tuttavia a gestire geometrie complesse e dettagli fisici a lungo termine.
+
+Il paper è di Ruiyang Si, Guodong Lv, Jiayu Huang e altri 17 autori, e conta 21 pagine con 11 figure.
+
+Link al paper: https://arxiv.org/abs/2612.17172
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #CodeAsAction #Automazione #IntelligenzaArtificiale
