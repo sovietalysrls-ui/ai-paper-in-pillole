@@ -1,0 +1,95 @@
+{
+  "nome_breve": "OpenPhysics-Bench",
+  "problema": "Capire se l'intelligenza artificiale possa fare vera ricerca scientifica è difficile quando la soluzione di un problema non è ancora nota. Nei problemi aperti della fisica mancavano finora sistemi automatici capaci di misurare e verificare in modo rigoroso i progressi senza basarsi solo su risposte già scritte.",
+  "idea": "I ricercatori hanno creato un banco di prova con decine di problemi aperti di fisica teorica. Ogni sfida è controllata da programmi di verifica oggettivi che convalidano matematicamente ogni passo avanti trovato dai modelli autonomi.",
+  "come_funziona": [
+    "Vengono selezionati 50 compiti di ricerca avanzata in sette rami della fisica.",
+    "A ogni modello di intelligenza artificiale viene dato un limite di sei ore di lavoro per affrontare un problema.",
+    "L'agente artificiale esplora soluzioni, calcoli e dimostrazioni in modo del tutto autonomo.",
+    "Un controllore automatico verifica passo dopo passo se i risultati matematici superano quelli già noti in letteratura."
+  ],
+  "risultati": [
+    {
+      "fatto": "Superamento dei risultati scientifici di riferimento nei problemi di fisica ancora irrisolti.",
+      "numero": "30 of the 41",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "In quasi tre casi su quattro l'intelligenza artificiale è riuscita a fare meglio di quanto ottenuto finora dagli scienziati."
+    },
+    {
+      "fatto": "Scoperte e nuovi risultati scientifici indipendenti confermati rispetto alla letteratura scientifica.",
+      "numero": "35",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "I modelli hanno prodotto decine di risultati del tutto inediti e dimostrati con rigore matematico."
+    },
+    {
+      "fatto": "Compiti migliorati in cui il primo progresso viene raggiunto molto rapidamente.",
+      "numero": "78%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "In circa quattro casi su cinque i progressi principali sono arrivati già durante la prima ora di calcolo."
+    },
+    {
+      "fatto": "Punteggio più alto registrato sull'intero banco di prova dal modello più avanzato.",
+      "numero": "50.9",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Il sistema più avanzato ha risolto circa la metà della complessità totale dei compiti testati."
+    }
+  ],
+  "limiti": [
+    "I modelli faticano molto nei compiti di pura ottimizzazione, superando l'obiettivo prefissato solo nel 7,3% dei tentativi.",
+    "Le prestazioni migliori richiedono costi di calcolo elevati, superando sempre i 12 dollari per singolo compito.",
+    "Il sistema non include esperimenti in laboratorio reale né la capacità degli agenti di inventare problemi da zero."
+  ],
+  "esempio_concreto": "Un ricercatore che progetta computer quantistici affida all'intelligenza artificiale il compito di trovare una nuova disposizione geometrica per proteggere i dati dagli errori: il sistema calcola per ore e trova una combinazione matematica inedita e dimostrata valida, sbloccando calcoli prima impossibili.",
+  "perche_ti_riguarda": "La scoperta autonoma di nuove leggi fisiche e strutture matematiche può accelerare la creazione di materiali innovativi, sensori più precisi e computer quantistici stabili.",
+  "gancio": "Cinque cariche elettriche positive possono avere più punti di equilibrio di quanti ne avesse previsti James Clerk Maxwell nell'Ottocento: a dimostrarlo formalmente è stato un programma di intelligenza artificiale lavorando da solo per sei ore.",
+  "termini": [
+    {
+      "termine": "OpenPhysics-Bench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il nuovo catalogo di problemi complessi di fisica usato per misurare la capacità dei modelli di fare scoperte.",
+      "usa": "termine",
+      "pronuncia": "Òupen Fìsiks Bènch"
+    },
+    {
+      "termine": "Lean 4",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un software e linguaggio di programmazione che controlla la correttezza formale delle dimostrazioni matematiche.",
+      "usa": "termine",
+      "pronuncia": "Lìn Quàttro"
+    },
+    {
+      "termine": "SAT",
+      "tipo": "sigla",
+      "espansione_inglese": "Boolean Satisfiability Problem",
+      "significato": "problema della soddisfacibilità booleana",
+      "spiegazione": "Un classico problema informatico in cui si deve trovare se esiste una combinazione di valori logici che rende vera una formula.",
+      "usa": "spiegazione",
+      "pronuncia": "èsse a tì"
+    },
+    {
+      "termine": "GPT-6.2 Astra",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno dei modelli di intelligenza artificiale avanzati valutati nel test.",
+      "usa": "termine",
+      "pronuncia": "Gì Pì Tì sèi punto dùe Àstra"
+    }
+  ],
+  "soggetto_immagine": "a minimalist chalkboard with physics equations and a verified checkmark icon in thin lines",
+  "hashtag": [
+    "AI",
+    "FisicaTeorica",
+    "RicercaAutonoma",
+    "OpenPhysicsBench",
+    "ScoperteScientifiche"
+  ]
+}

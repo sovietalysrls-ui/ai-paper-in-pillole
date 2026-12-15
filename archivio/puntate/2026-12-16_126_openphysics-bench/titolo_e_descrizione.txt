@@ -1,0 +1,17 @@
+AI Paper in Pillole #126 - OpenPhysics-Bench: quando l'AI fa scoperte di fisica teorica lavorando da sola
+
+Un ricercatore progetta computer quantistici. Deve trovare una nuova disposizione geometrica per proteggere i dati dagli errori. Capire se l'intelligenza artificiale possa fare vera ricerca scientifica è difficile. La risposta a un problema aperto non è ancora nota. Mancavano sistemi automatici capaci di misurare i progressi senza basarsi su soluzioni già scritte.
+
+I ricercatori hanno creato un banco di prova con 50 compiti di ricerca avanzata in sette rami della fisica teorica. A ogni modello viene dato un limite di sei ore di lavoro per affrontare un problema. L'agente artificiale esplora soluzioni, calcoli e dimostrazioni in modo autonomo. Un programma di controllo verifica passo dopo passo se i risultati matematici superano quelli già noti.
+
+I modelli hanno prodotto 35 risultati del tutto inediti e dimostrati con rigore matematico. Nel 78 per cento dei compiti migliorati, i progressi principali sono arrivati già durante la prima ora di calcolo. Un limite del test è che non include esperimenti in un laboratorio reale e le macchine non sanno inventare problemi da zero.
+
+Il paper è di Yixiong Chen, Yue Ma, Shujia Liang e altri 70 autori.
+
+Link al paper: https://arxiv.org/abs/2612.18501
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #FisicaTeorica #RicercaAutonoma #OpenPhysicsBench #ScoperteScientifiche

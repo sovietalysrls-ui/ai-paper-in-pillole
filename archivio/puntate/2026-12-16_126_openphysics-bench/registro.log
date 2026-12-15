@@ -1,0 +1,90 @@
+[00:14:07] ===== Avvio 2026-12-16 00:14 =====
+[00:14:07] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[00:14:08]    liste trovate: 2026-12-15 (47 paper), 2026-12-14 (48 paper), 2026-12-11 (50 paper), 2026-12-10 (50 paper), 2026-12-09 (50 paper)
+[00:14:08]    provo 2612.18501 (95 voti, lista del 2026-12-15): OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of
+[00:14:08] ✔ Scelta e lettura del paper — 2612.18501 · 95 voti · arxiv-html · 3086 parole utili
+[00:14:08] ▶ Scheda dei fatti — 1 pezzi da leggere
+[00:14:08] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + OpenPhysics-Bench + Valid
+[00:15:31] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[00:17:04] ✔ Scheda dei fatti — OpenPhysics-Bench · 4 risultati · 4 termini
+[00:17:05] ▶ Dialogo — puntata #126
+[00:17:05]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[00:17:29]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[00:17:53] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[00:17:55]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[00:18:17]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[00:18:41] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[00:19:31] ✔ Dialogo — 41 battute, 611 parole
+[00:19:31] ▶ Controlli e correzioni
+[00:19:31]    giro 1: nessun problema (611 parole, massimo 736)
+[00:19:31] ✔ Controlli e correzioni — nessun problema residuo
+[00:19:31] ▶ Titolo, descrizione, articolo — titolo
+[00:19:42] ▶ Titolo, descrizione, articolo — descrizione
+[00:19:59]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[00:20:34] ▶ Titolo, descrizione, articolo — articolo per il sito
+[00:21:40] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #126 - OpenPhysics-Bench: quando l'AI fa» · articolo 821 parole
+[00:21:40] ▶ Copertina
+[00:21:40] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[00:21:40] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[00:21:47] ✔ Copertina — disegnata da Gemini
+[00:21:47] ▶ Voce
+[00:21:47] ▶ Voce — turno 1 di 40 (Carlo)
+[00:21:57]    voce: la porta 'interactions' non risponde, uso generateContent
+[00:22:00] ▶ Voce — turno 2 di 40 (Arianna)
+[00:22:14] ▶ Voce — turno 3 di 40 (Carlo)
+[00:22:28] ▶ Voce — turno 4 di 40 (Arianna)
+[00:22:41] ▶ Voce — turno 5 di 40 (Carlo)
+[00:22:54] ▶ Voce — turno 6 di 40 (Arianna)
+[00:23:07] ▶ Voce — turno 7 di 40 (Carlo)
+[00:23:19] ▶ Voce — turno 8 di 40 (Arianna)
+[00:23:34] ▶ Voce — turno 9 di 40 (Carlo)
+[00:23:46] ▶ Voce — turno 10 di 40 (Arianna)
+[00:23:59] ▶ Voce — turno 11 di 40 (Carlo)
+[00:24:11] ▶ Voce — turno 12 di 40 (Arianna)
+[00:24:28] ▶ Voce — turno 13 di 40 (Carlo)
+[00:24:39] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[00:24:49]    voce: la porta 'interactions' non risponde, uso generateContent
+[00:24:50] ▶ Voce — turno 14 di 40 (Arianna)
+[00:25:03] ▶ Voce — turno 15 di 40 (Carlo)
+[00:25:14] ▶ Voce — turno 16 di 40 (Arianna)
+[00:25:27] ▶ Voce — turno 17 di 40 (Carlo)
+[00:25:37]    limite al minuto raggiunto, aspetto 22 secondi
+[00:26:01] ▶ Voce — turno 18 di 40 (Arianna)
+[00:26:12] ▶ Voce — turno 19 di 40 (Carlo)
+[00:26:24] ▶ Voce — turno 20 di 40 (Arianna)
+[00:26:36] ▶ Voce — turno 21 di 40 (Carlo)
+[00:26:48] ▶ Voce — turno 22 di 40 (Arianna)
+[00:26:58] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[00:27:08]    voce: la porta 'interactions' non risponde, uso generateContent
+[00:27:11] ▶ Voce — turno 23 di 40 (Carlo)
+[00:27:24] ▶ Voce — turno 24 di 40 (Arianna)
+[00:27:38] ▶ Voce — turno 25 di 40 (Carlo)
+[00:27:51] ▶ Voce — turno 26 di 40 (Arianna)
+[00:28:04] ▶ Voce — turno 27 di 40 (Carlo)
+[00:28:16] ▶ Voce — turno 28 di 40 (Arianna)
+[00:28:30] ▶ Voce — turno 29 di 40 (Carlo)
+[00:28:42] ▶ Voce — turno 30 di 40 (Arianna)
+[00:28:56] ▶ Voce — turno 31 di 40 (Carlo)
+[00:29:08] ▶ Voce — turno 32 di 40 (Arianna)
+[00:29:22] ▶ Voce — turno 33 di 40 (Carlo)
+[00:29:35] ▶ Voce — turno 34 di 40 (Arianna)
+[00:29:48] ▶ Voce — turno 35 di 40 (Carlo)
+[00:30:01] ▶ Voce — turno 36 di 40 (Arianna)
+[00:30:15] ▶ Voce — turno 37 di 40 (Carlo)
+[00:30:31] ▶ Voce — turno 38 di 40 (Arianna)
+[00:30:43] ▶ Voce — turno 39 di 40 (Carlo)
+[00:30:56] ▶ Voce — turno 40 di 40 (Arianna)
+[00:31:10] ⚠ voce sospetta per Carlo (182 Hz, attesa sotto 151 Hz): rifaccio il turno
+[00:31:10] ▶ Voce — rifaccio turno_033_corpo_carlo.wav
+[00:31:23] ⚠ voce sospetta per Carlo (165 Hz, attesa sotto 151 Hz): rifaccio il turno
+[00:31:23] ▶ Voce — rifaccio turno_033_corpo_carlo.wav
+[00:31:35]    controllo voci: Carlo ~129 Hz, Arianna ~172 Hz, tutto in ordine
+[00:31:35] ✔ Voce — 40 turni, una voce per richiesta + frase finale
+[00:31:36] ▶ Montaggio audio
+[00:31:42] ✔ Montaggio audio — 4.7 minuti in tutto, voce 4.0 minuti, 151 parole al minuto
+[00:31:43] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[00:31:43] ▶ Consegna su Telegram
+[00:31:48] ✔ Consegna su Telegram — 5 file inviati
+[00:31:49] ▶ Registro e chiusura
+[00:31:49] Richieste al modello di testo: 10
+[00:31:49] memoria video non misurata (nvidia-smi assente)
