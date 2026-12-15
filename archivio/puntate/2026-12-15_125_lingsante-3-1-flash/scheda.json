@@ -1,0 +1,88 @@
+{
+  "nome_breve": "LingSante-3.1-flash",
+  "problema": "Molti sistemi di intelligenza artificiale faticano ad affrontare compiti sanitari realistici, dove i dati clinici evolvono e mancano informazioni decisive. Invece di verificare i fatti e consultare le cartelle, rischiano di formulare conclusioni affrettate o di perdersi in ragionamenti inutilmente lunghi.",
+  "idea": "Gli autori hanno sviluppato un modello aperto capace di agire come un assistente clinico pratico, che interroga fonti esterne e verifica le evidenze prima di decidere. Il sistema integra le competenze di più modelli esperti e taglia i passaggi superflui per non sprecare calcolo.",
+  "come_funziona": [
+    "Il modello acquisisce una base di conoscenze cliniche attraverso testi ed evidenze mediche.",
+    "Viene addestrato a seguire percorsi diagnostici e a consultare database o eseguire codice.",
+    "Un modulo di controllo riduce le ripetizioni e accorcia la lunghezza dei passaggi di ragionamento.",
+    "Le competenze di molteplici modelli esperti vengono trasferite al modello principale preservando le sue soluzioni valide."
+  ],
+  "risultati": [
+    {
+      "fatto": "Accuratezza nei quesiti medici complessi guidati da evidenze cliniche",
+      "numero": "59.59%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Risolve correttamente quasi sei quesiti clinici complessi su dieci quando viene guidato dalle evidenze mediche."
+    },
+    {
+      "fatto": "Riduzione della lunghezza media del testo di ragionamento interno",
+      "numero": "21.28%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Taglia di circa un quinto i discorsi superflui, arrivando alla conclusione in modo più diretto."
+    },
+    {
+      "fatto": "Percentuale di consultazioni cliniche simulate portate a termine con tutti i requisiti",
+      "numero": "18.89%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riesce a completare l'intera visita simulata senza errori in meno di un caso su cinque."
+    }
+  ],
+  "limiti": [
+    "Resta un divario rispetto ai modelli più avanzati nei ragionamenti medici di livello altamente specialistico.",
+    "Nei test di telemedicina simulata completa con successo l'intera consultazione solo nel 18,89% dei casi.",
+    "L'aumento dei passaggi di ricerca e il ragionamento esteso comportano tempi di risposta più lenti e costi di calcolo elevati."
+  ],
+  "esempio_concreto": "Un paziente comunica al sistema di prendere ogni giorno una medicina ma non ricorda il dosaggio esatto; il modello non improvvisa un consiglio, ma interroga prima la cartella clinica informatica per trovare la prescrizione corretta prima di suggerire la terapia.",
+  "perche_ti_riguarda": "In prospettiva, gli assistenti digitali usati negli ospedali o nei servizi sanitari saranno più cauti e verificheranno i referti invece di inventare risposte quando mancano dettagli importanti.",
+  "gancio": "Quando un paziente non ricorda il dosaggio di un farmaco, tirare a indovinare può essere pericoloso. LingSante-3.1-flash è addestrato a fermarsi, interrogare le banche dati cliniche e rispondere solo dopo aver raccolto le prove necessarie.",
+  "termini": [
+    {
+      "termine": "LingSante-3.1-flash",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale per compiti clinici complessi presentato nello studio.",
+      "usa": "termine",
+      "pronuncia": "Ling-Sant tre punto uno flèsc"
+    },
+    {
+      "termine": "E-MOPD",
+      "tipo": "sigla",
+      "espansione_inglese": "Exploratory Multi-Teacher On-Policy Distillation",
+      "significato": "distillazione esplorativa su policy da più insegnanti",
+      "spiegazione": "Un metodo per trasmettere le abilità da più modelli esperti a un unico allievo salvaguardando le buone risposte trovate autonomamente.",
+      "usa": "spiegazione",
+      "pronuncia": "e emme o pi di"
+    },
+    {
+      "termine": "RA-Toggle",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un meccanismo che evita ripetizioni e accorcia i percorsi di ragionamento del modello.",
+      "usa": "spiegazione",
+      "pronuncia": "èrre a tòggol"
+    },
+    {
+      "termine": "MIMIC-IV",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un grande archivio pubblico di cartelle cliniche e dati di ricovero ospedaliero usato per i test.",
+      "usa": "spiegazione",
+      "pronuncia": "mìmic quàttro"
+    }
+  ],
+  "soggetto_immagine": "a medical cross enclosed inside a simplified digital circuit node icon",
+  "hashtag": [
+    "AI",
+    "SanitaDigitale",
+    "RagionamentoClinico",
+    "CartelleCliniche",
+    "AgentiIntelligenti"
+  ]
+}

@@ -1,0 +1,17 @@
+AI Paper in Pillole #125 - LingSante-3.1-flash: quando l'AI verifica i referti invece di tirare a indovinare
+
+Un paziente assume ogni giorno un farmaco, ma non ne ricorda la dose esatta. Molti sistemi di intelligenza artificiale rischiano di tirare a indovinare. Formulano conclusioni affrettate invece di consultare i documenti clinici. In ambito sanitario, agire senza dati certi può diventare pericoloso per la salute.
+
+I ricercatori hanno sviluppato un modello capace di agire come un assistente clinico pratico. Il sistema interroga fonti esterne e cartelle informatiche prima di decidere. Impara da molteplici modelli esperti, conservando le soluzioni corrette trovate in autonomia. Un meccanismo interno blocca le ripetizioni e accorcia i ragionamenti superflui. Così facendo, il modello analizza solo le evidenze utili senza sprecare calcoli.
+
+Nei quesiti medici complessi guidati dalle evidenze cliniche, il sistema raggiunge un'accuratezza del 59,59 per cento. In pratica, risolve correttamente quasi sei quesiti clinici complessi su dieci. Inoltre, riduce la lunghezza media del ragionamento interno del 21,28 per cento. Questo taglio elimina circa un quinto dei discorsi superflui e fa arrivare il modello alla conclusione in modo più diretto. Come limite principale, resta ancora un divario rispetto ai sistemi più avanzati nei ragionamenti di livello altamente specialistico.
+
+Il paper è di LingSante Team, e conta 44 pagine.
+
+Link al paper: https://arxiv.org/abs/2612.16318
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #SanitaDigitale #RagionamentoClinico #CartelleCliniche #AgentiIntelligenti
