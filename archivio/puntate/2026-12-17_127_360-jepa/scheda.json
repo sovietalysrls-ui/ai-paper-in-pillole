@@ -1,0 +1,113 @@
+{
+  "nome_breve": "360°-JEPA",
+  "problema": "I modelli di intelligenza artificiale visiva sono progettati per normali foto piatte e rettangolari. Quando devono analizzare immagini panoramiche a 360 gradi, le forti distorsioni e le inclinazioni della telecamera mandano in tilt il riconoscimento di oggetti e distanze. Adattarli finora richiedeva modifiche complesse e tempi lunghi di calcolo.",
+  "idea": "Gli autori insegnano ai modelli visivi standard la geometria della sfera usando solo la predizione interna. Il sistema allena il modello a riconoscere che le stesse linee visive corrispondono allo stesso punto nello spazio, anche quando l'inquadratura ruota o si distorce.",
+  "come_funziona": [
+    "Si prende un modello visivo standard già preaddestrato senza modificarne la struttura interna.",
+    "Il modello osserva una stessa scena sferica ruotata e impara a prevedere le caratteristiche latenti viste dall'inquadratura di riferimento.",
+    "L'allineamento sfrutta la corrispondenza esatta dei raggi visivi che collegano il centro della sfera ai dettagli della scena.",
+    "A fine addestramento i moduli extra di predizione vengono rimossi, lasciando intatta la velocità di calcolo originale."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riconoscimento semantico degli oggetti nelle regioni polari dell'immagine panoramica per il modello DINOv3-L",
+      "numero": "46.78 mIoU",
+      "prima": "19.72 mIoU",
+      "scala": "su 100",
+      "in_pratica": "la capacità di riconoscere correttamente gli elementi in alto e in basso è più che raddoppiata"
+    },
+    {
+      "fatto": "Capacità di individuare oggetti che cadono lungo la linea di cucitura dell'immagine a 360 gradi",
+      "numero": "67.26%",
+      "prima": "26.73%",
+      "scala": "",
+      "in_pratica": "si passa dal riconoscere appena un oggetto su quattro a individuarne più di due su tre"
+    },
+    {
+      "fatto": "Accuratezza nella stima della profondità e delle distanze",
+      "numero": "+10.94",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "un balzo in avanti netto di oltre dieci punti nella precisione con cui calcola la distanza degli oggetti"
+    },
+    {
+      "fatto": "Tempo di calcolo necessario per completare l'adattamento del modello su 85.000 panorami",
+      "numero": "1.2 – 1.5 GPU-hours",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "un addestramento velocissimo che si conclude in meno di un'ora e mezza di lavoro della scheda grafica"
+    }
+  ],
+  "limiti": [
+    "Funziona solo su rotazioni con telecamera ferma nello stesso punto e non gestisce spostamenti nello spazio o oggetti in movimento.",
+    "La suddivisione dell'immagine in blocchi perde dettagli fini ad altissima frequenza, utili per restaurare foto rovinate.",
+    "Insegnando al modello a ignorare l'inclinazione, si riduce la sua capacità di sfruttare il senso della gravità per stimare l'altezza reale."
+  ],
+  "esempio_concreto": "Un robot aspirapolvere o un visore per la realtà virtuale dotato di telecamera a 360 gradi che viene inclinato bruscamente o capovolto: il sistema continua a riconoscere pareti, soffitti e mobili senza farsi ingannare dalla distorsione della prospettiva.",
+  "perche_ti_riguarda": "I droni, i robot domestici e i visori per la realtà virtuale potranno orientarsi e capire l'ambiente circostante con telecamere panoramiche senza consumare più batteria o richiedere chip dedicati più costosi.",
+  "gancio": "Se capovolgi completamente una telecamera a 360 gradi, la maggior parte delle intelligenze artificiali non capisce più dov'è il pavimento. Un nuovo metodo risolve l'orientamento sferico allenando il modello in poco più di un'ora.",
+  "termini": [
+    {
+      "termine": "360°-JEPA",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il metodo proposto nel paper per adattare modelli visivi alle immagini sferiche tramite predizione interna.",
+      "usa": "termine",
+      "pronuncia": "tre-sessanta gépa"
+    },
+    {
+      "termine": "ViT",
+      "tipo": "sigla",
+      "espansione_inglese": "Vision Transformer",
+      "significato": "trasformatore per la visione artificiale",
+      "spiegazione": "Un tipo di intelligenza artificiale che analizza le immagini dividendole in una griglia di piccoli tasselli.",
+      "usa": "spiegazione",
+      "pronuncia": "vi i ti"
+    },
+    {
+      "termine": "ERP",
+      "tipo": "sigla",
+      "espansione_inglese": "Equirectangular Projection",
+      "significato": "proiezione equirettangolare",
+      "spiegazione": "Il metodo geometrico per appiattire una sfera a 360 gradi su una normale immagine rettangolare bidimensionale.",
+      "usa": "spiegazione",
+      "pronuncia": "e erre pi"
+    },
+    {
+      "termine": "DINOv3",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una nota famiglia di modelli visivi sviluppati per riconoscere forme e oggetti senza bisogno di etichette umane.",
+      "usa": "termine",
+      "pronuncia": "dàino vi tre"
+    },
+    {
+      "termine": "360RepBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La serie di quattordici test introdotta nel paper per misurare quanto bene i modelli capiscono le immagini a 360 gradi.",
+      "usa": "spiegazione",
+      "pronuncia": "tre-sessanta rep bènch"
+    },
+    {
+      "termine": "PanoEnhance-10K",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una raccolta di trentamila coppie di immagini panoramiche usata per testare la rimozione di pioggia, nebbia e disturbi.",
+      "usa": "spiegazione",
+      "pronuncia": "pàno enhàns ten kèi"
+    }
+  ],
+  "soggetto_immagine": "a wireframe sphere with latitude lines rotating beside an unwrapped rectangular panoramic map",
+  "hashtag": [
+    "AI",
+    "VisioneArtificiale",
+    "Panoramica360",
+    "Robotica",
+    "ComputerVision"
+  ]
+}

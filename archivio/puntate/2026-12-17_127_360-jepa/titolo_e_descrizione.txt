@@ -1,0 +1,17 @@
+AI Paper in Pillole #127 - 360°-JEPA: come insegnare all'AI a capire le immagini a 360 gradi
+
+Un robot aspirapolvere o un visore per la realtà virtuale usa spesso una telecamera a 360 gradi. Se il dispositivo si inclina bruscamente o si capovolge, l'intelligenza artificiale non capisce più dove si trovano il pavimento e il soffitto. I modelli visivi attuali sono progettati per foto piatte e rettangolari. Le forti distorsioni delle immagini sferiche mandano in tilt il riconoscimento degli spazi e degli oggetti.
+
+Il metodo 360°-JEPA risolve questo ostacolo insegnando al sistema la geometria della sfera tramite una predizione interna. Si prende un modello visivo standard senza modificarne la struttura. Il sistema osserva la stessa scena sferica da angolazioni ruotate e impara a prevedere le caratteristiche interne dell'inquadratura originale. Al termine del processo i moduli aggiuntivi vengono rimossi, lasciando intatta la velocità di calcolo originale.
+
+Grazie a questa soluzione, la capacità di individuare oggetti lungo la linea di cucitura della panoramica sale al 67,26 per cento, rispetto al 26,73 per cento precedente. In pratica, il sistema passa dal riconoscere appena un oggetto su quattro a individuarne più di due su tre. L'intero processo richiede meno di un'ora e mezza di lavoro della scheda grafica. Come limite, il metodo funziona solo con la telecamera ferma nello stesso punto e non gestisce oggetti in movimento.
+
+Il paper è di Yao Zhang, Shijie Lian, Bin Yu e altri 12 autori.
+
+Link al paper: https://arxiv.org/abs/2612.22573
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #VisioneArtificiale #Panoramica360 #Robotica #ComputerVision

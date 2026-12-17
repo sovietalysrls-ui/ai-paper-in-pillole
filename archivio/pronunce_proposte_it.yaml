@@ -1,4 +1,6 @@
 # Pronunce proposte dal modello. Copia in lingue/it/pronuncia.yaml quelle giuste (correggendole se serve).
+360RepBench: tre-sessanta rep bènch
+360°-JEPA: tre-sessanta gépa
 3D Slicer: Tri Dì Slàiser
 AAAWorld: A A A Uèrld
 AGI: a gi i
@@ -34,6 +36,7 @@ Coding2Anything: Còuding tu èniting
 CoordMem: Kòord Mèm
 CrossDiT: Cròs Di Ai Tì
 DINOv2: dino vì due
+DINOv3: dàino vi tre
 DMD: di emme di
 DSpark: Di Spàrk
 Diffusion Policy: Difiùscion Pòlisi
@@ -135,6 +138,7 @@ OpenCode: Òupen Còud
 OpenPhysics-Bench: Òupen Fìsiks Bènch
 PROWBench: Pròu Bènch
 PaddleOCR: Pàddel o ci erre
+PanoEnhance-10K: pàno enhàns ten kèi
 Parallel KV caching: pàrallel ka-vù kèshing
 PatchWAM: Pàcc-Uàm
 Phi-4-mini-instruct: Fi quattro mìni instràct
