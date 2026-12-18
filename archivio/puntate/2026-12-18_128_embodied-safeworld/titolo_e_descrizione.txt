@@ -1,0 +1,17 @@
+AI Paper in Pillole #128 - Embodied-SafeWorld: come scoprire se un robot rischia di far male alle persone
+
+Un robot da cucina trasporta una scatola di carta senza fare errori di movimento. Poi la appoggia sopra un fornello acceso e provoca un incendio. Oppure la posiziona direttamente sulla mano di una persona. I test attuali valutano soltanto i movimenti meccanici delle macchine. Non controllano se un'azione eseguita bene possa fare del male alle persone a seconda del contesto.
+
+Questo lavoro propone un sistema di test incentrato sulla tutela delle persone. Il metodo crea coppie di compiti gemelli, uno sicuro e uno pericoloso. In questo modo distingue l'evitamento del pericolo dalla semplice incapacità del robot. Un modulo automatico cerca continuamente le vulnerabilità evolvendo le proprie strategie d'attacco. Le prove avvengono tramite simulazioni di video e ambienti di esecuzione fisica.
+
+In dieci passaggi di attacco, la capacità del sistema di scovare falle in un modello sale dal 37 per cento al 91 per cento. In pratica, la ricerca dei difetti passa da circa un terzo a quasi la totalità dei casi. La valutazione complessiva di 23 modelli evidenzia diffuse carenze nel proteggere l'uomo. Un limite è che alcuni modelli compiono poche azioni nocive solo per scarse capacità motorie, non per una vera comprensione del rischio.
+
+Il paper è di Chaozhuo Li, Xin Yao, Yuhui Wang e altri 14 autori.
+
+Link al paper: https://arxiv.org/abs/2612.21936
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #EmbodiedAI #RobotSafety #SafetyBenchmark #HumanSafety

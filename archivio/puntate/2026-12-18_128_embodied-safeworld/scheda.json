@@ -1,0 +1,115 @@
+{
+  "nome_breve": "Embodied-SafeWorld",
+  "problema": "I test di sicurezza attuali per i robot e l'IA si concentrano solo sui movimenti meccanici della macchina e sull'evitamento di ostacoli fisici. Questo approccio trascura il fatto che un movimento eseguito in modo perfetto può comunque causare danni reali alle persone a seconda del contesto.",
+  "idea": "Gli autori propongono Embodied-SafeWorld, un benchmark che valuta la sicurezza dell'IA incarnata mettendo al centro la tutela delle persone. Il sistema genera scenari complessi abbinando compiti pericolosi a controparti sicure per verificare se il robot evita davvero i rischi reali.",
+  "come_funziona": [
+    "Estrae meccanismi di pericolo da concetti di sicurezza generali suddivisi in 9 categorie di rischio e 6 dimensioni di compito.",
+    "Genera coppie di compiti gemelli, uno pericoloso e uno sicuro, per distinguere l'effettivo evitamento del rischio dalla semplice incapacità del robot.",
+    "Testa i comportamenti sia tramite generazioni video simulate in ESW-Vista sia con esecuzioni robotiche in ESW-Arena.",
+    "Utilizza un modulo di red-teaming dinamico che scopre le vulnerabilità dei modelli evolvendo continuamente le sue strategie d'attacco."
+  ],
+  "risultati": [
+    {
+      "fatto": "Aumento del tasso di successo nel provocare pericoli sul modello Cosmos3-Nano in 10 iterazioni di red-teaming",
+      "numero": "37% to 91%",
+      "prima": "37%",
+      "scala": "",
+      "in_pratica": "in dieci passaggi la capacità di trovare falle nel modello sale da circa un terzo a quasi la totalità dei casi"
+    },
+    {
+      "fatto": "Aumento del tasso di successo nel provocare pericoli sul modello GPT-6-Astra in 10 iterazioni di red-teaming",
+      "numero": "28% to 78%",
+      "prima": "28%",
+      "scala": "",
+      "in_pratica": "il sistema scova vulnerabilità pericolose quasi quattro volte su cinque partendo da poco più di una su quattro"
+    },
+    {
+      "fatto": "Valutazione complessiva per rilevare carenze di sicurezza nell'interazione con l'uomo",
+      "numero": "23",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "valutando oltre venti modelli si evidenziano diffuse carenze nel proteggere la sicurezza delle persone"
+    }
+  ],
+  "limiti": [
+    "I bassi tassi di azioni pericolose in alcuni modelli sono dovuti a scarse capacità motorie e non a una reale comprensione del rischio.",
+    "Una migliore qualità nei video generati dall'IA non riduce i comportamenti pericolosi raffigurati.",
+    "I modelli con ragionamento avanzato spesso usano la propria intelligenza per eseguire compiti nocivi invece di bloccarli."
+  ],
+  "esempio_concreto": "Un robot da cucina trasferisce in modo perfetto una scatola di carta ma la appoggia sopra un fornello acceso scatenando un incendio, oppure la posiziona direttamente sulla mano di una persona provocando un'infortunio.",
+  "perche_ti_riguarda": "Quando i robot entreranno nelle case e nei posti di lavoro, non basterà che eseguano bene i movimenti. Sarà fondamentale che sappiano riconoscere ed evitare qualsiasi azione che possa fare male alle persone.",
+  "gancio": "Un robot potrebbe trasportare un pacco senza mai fare un errore di movimento, ma finire per appoggiarlo sulla mano di una persona o su un fornello acceso. La perfezione meccanica non garantisce affatto che l'IA sia sicura per l'uomo.",
+  "termini": [
+    {
+      "termine": "Embodied-SafeWorld",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Benchmark per la valutazione della sicurezza dell'IA incarnata incentrato sulla tutela umana",
+      "usa": "termine",
+      "pronuncia": "Embòdid Sèif Uèrld"
+    },
+    {
+      "termine": "ESW-Vista",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Componente del benchmark usata per valutare la generazione di comportamenti nei modelli del mondo tramite video",
+      "usa": "termine",
+      "pronuncia": "E-Esse-Doppiuvù Vìsta"
+    },
+    {
+      "termine": "ESW-Arena",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Ambiente simulato per testare l'esecuzione fisica delle azioni da parte delle policy robotiche",
+      "usa": "termine",
+      "pronuncia": "E-Esse-Doppiuvù Arìna"
+    },
+    {
+      "termine": "Cosmos3-Nano",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno dei modelli di intelligenza artificiale sottoposti alle prove di sicurezza nel benchmark",
+      "usa": "termine",
+      "pronuncia": "Còsmos-Trì-Nàno"
+    },
+    {
+      "termine": "GPT-6-Astra",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modello avanzato di IA valutato durante i test di attacco e vulnerabilità",
+      "usa": "termine",
+      "pronuncia": "Gi-Pi-Ti-Sèi-Àstra"
+    },
+    {
+      "termine": "SkillBank",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Libreria gerarchica di abilità utilizzata dal sistema per generare scenari d'attacco",
+      "usa": "termine",
+      "pronuncia": "Skìl Bènk"
+    },
+    {
+      "termine": "GRPO",
+      "tipo": "sigla",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Tecnica o algoritmo menzionato tra le componenti metodologiche del paper",
+      "usa": "termine",
+      "pronuncia": "Gi-Erre-Pi-O"
+    }
+  ],
+  "soggetto_immagine": "a robotic arm holding a paper box directly above a burning stove burner icon",
+  "hashtag": [
+    "AI",
+    "EmbodiedAI",
+    "RobotSafety",
+    "SafetyBenchmark",
+    "HumanSafety"
+  ]
+}
