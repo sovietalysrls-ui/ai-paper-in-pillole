@@ -1,0 +1,17 @@
+AI Paper in Pillole #129 - AASIST4: come smascherare le voci clonate anche tra rumori e lingue diverse
+
+Un impiegato riceve una telefonata urgente dal suo dirigente, che ordina un bonifico immediato. La voce sembra autentica, ma è stata clonata al computer usando brevi registrazioni prese dai social network. I sistemi attuali per riconoscere l'audio sintetico funzionano bene nei test di laboratorio. Tuttavia, falliscono nella realtà appena incontrano rumori di fondo, nuove tecniche di clonazione o lingue diverse.
+
+I ricercatori hanno sviluppato un sistema addestrato su ventiseimila ore di parlato in oltre quaranta lingue. Il modello ascolta una breve registrazione vocale e analizza la struttura del suono. Una speciale rete informatica esamina le relazioni tra le frequenze e il tempo per scoprire anomalie nascoste. Infine, il sistema calcola un punteggio che stabilisce se la voce appartiene a una persona reale oppure se è stata generata da un computer.
+
+Sui test pubblici, il tasso di errore è sceso al 4,05 per cento rispetto al 16,3 per cento del miglior sistema precedente. In pratica, gli sbagli si sono ridotti a un quarto. Sulle registrazioni inedite, l'errore medio è stato del 3,44 per cento, distinguendo le voci vere da quelle clonate quasi sempre. Tuttavia, l'accuratezza peggiora contro le voci prodotte da note piattaforme commerciali.
+
+Il paper è di Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin, Ksenia Lysikova, Nikita Vasiliev, Ivan Viakhirev e Grach Mkrtchian, e conta 95 pagine con 37 figure.
+
+Link al paper: https://arxiv.org/abs/2612.23279
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #DeepfakeVocali #SicurezzaAudio #SintesiVocale #MachineLearning
