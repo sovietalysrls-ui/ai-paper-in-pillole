@@ -1,0 +1,29 @@
+<p>Chiedere a una persona di preparare una stanza d&#x27;albergo per un ospite è un compito semplice. La persona entra nella camera, cerca le tazze pulite e sistema i cuscini sul letto. Se all&#x27;improvviso scatta un allarme, si ferma per capire cosa succede e poi riprende l&#x27;attività da dove era rimasta. Per un robot, invece, svolgere questa stessa sequenza senza una lista minuziosa di istruzioni resta un ostacolo enorme.</p>
+<h2>Il divario tra parole ed esecuzione</h2>
+<p>I robot intelligenti mostrano grandi difficoltà quando ricevono comandi generici invece di ordini precisi passo dopo passo. Muoversi in uno spazio tridimensionale richiede di comprendere la forma, il peso e la posizione degli oggetti circostanti.</p>
+<p>Davanti a un imprevisto improvviso, i sistemi attuali vanno subito in crisi e interrompono l&#x27;azione. Fino a oggi mancava una prova standard per misurare con precisione la capacità di ragionamento e di adattamento fisico delle macchine.</p>
+<h2>Una patente speciale per le macchine</h2>
+<p>I ricercatori hanno sviluppato ARC-AGI-3D, una sigla che indica un banco di prova di astrazione e ragionamento per intelligenza artificiale generale in 3D. Questo strumento serve a valutare la capacità dei robot di capire compiti astratti in ambienti tridimensionali.</p>
+<p>Possiamo pensare a questo sistema come all&#x27;esame pratico per la patente di guida. L&#x27;esaminatore non controlla soltanto se l&#x27;allievo sa girare il volante a comando, ma lo mette alla prova nel traffico reale tra deviazioni impreviste e ostacoli improvvisi. Il banco di prova valuta sia la capacità pura di ragionare sul da farsi, sia l&#x27;abilità meccanica nel manipolare oggetti rigidi o morbidi.</p>
+<h2>Cinque passi nella stanza virtuale</h2>
+<p>La valutazione avviene all&#x27;interno di MuJoCo, un programma ampiamente usato nella ricerca per simulare con grande precisione le leggi della fisica e il movimento dei corpi. Il processo di test si sviluppa attraverso cinque passaggi principali:</p>
+<ul>
+<li>Si colloca il robot dentro una stanza virtuale con oggetti fisici realistici, impiegando modelli come l&#x27;Unitree G1, un robot commerciale dalle sembianze umane, o il Quanta X1 Pro/G, un robot simulato utilizzato per verificare la fattibilità fisica e meccanica delle prove.</li>
+<li>Viene assegnato un compito, formulato con istruzioni dirette oppure con una richiesta vaga e astratta.</li>
+<li>L&#x27;agente virtuale esplora visivamente l&#x27;ambiente e agisce consumando una quantità prefissata di energia, guidato da VISTA, un&#x27;architettura software che guida l&#x27;agente combinando esplorazione visiva e pianificazione.</li>
+<li>Durante lo svolgimento scattano emergenze a tempo che interrompono il piano iniziale e impongono una risposta rapida.</li>
+<li>Il sistema misura se l&#x27;obiettivo finale è stato raggiunto correttamente rispettando le regole del mondo fisico.</li>
+</ul>
+<h2>I risultati delle prove</h2>
+<p>I test hanno messo a confronto le persone e i modelli software più avanzati su compiti indipendenti. Gli esseri umani hanno completato con successo l&#x27;88,1 per cento delle prove, cioè quasi nove volte su dieci. Il migliore agente di intelligenza artificiale si è fermato al 45,8 per cento: l&#x27;intelligenza artificiale più avanzata riesce a risolvere poco meno della metà delle sfide, mentre una persona in carne e ossa ne porta a termine quasi nove su dieci.</p>
+<p>Lo studio ha poi misurato quante informazioni pratiche vengono omesse quando si usano richieste generiche al posto di ordini dettagliati. Nei comandi astratti manca il 66,49 per cento dei dettagli. In pratica, nei comandi astratti mancano circa due terzi dei dettagli pratici, costringendo il robot a dedurre da solo cosa fare per completare l&#x27;opera.</p>
+<p>L&#x27;ultimo dato riguarda la capacità di reagire a eventi imprevisti durante il lavoro. Su un totale di 240 compiti di emergenza testati su tutte le configurazioni, gli agenti ne hanno risolti con successo solo 4 su 240. Davanti a un imprevisto improvviso che blocca il lavoro, le macchine falliscono quasi sistematicamente, riuscendo a cavarsela solo in rarissimi casi isolati.</p>
+<h2>I nodi ancora da risolvere</h2>
+<p>Lo studio mette in luce alcuni ostacoli tecnici rilevanti. Gli attuali modelli che controllano direttamente i motori non riescono ancora a svolgere in piena autonomia la sequenza completa di azioni fisiche complesse. Inoltre, le intelligenze artificiali non sanno gestire le interruzioni improvvise e perdono il filo del lavoro durante le emergenze.</p>
+<p>C&#x27;è poi una questione legata alle risorse di calcolo necessarie per far girare questi mondi virtuali. A causa degli elevati costi di calcolo, la valutazione approfondita è stata limitata a una singola serie di condizioni simulate.</p>
+<h2>Perché questa ricerca ci riguarda</h2>
+<p>Questi risultati aiutano a capire quanto siamo davvero vicini ad avere collaboratori artificiali nelle nostre attività quotidiane. Prima di poter affidare a un robot domestico le faccende di casa o l&#x27;assistenza ad anziani, dobbiamo essere certi che capisca richieste quotidiane non banali.</p>
+<p>Una richiesta di tutti i giorni non include quasi mai l&#x27;elenco completo di ogni singola mossa da fare. Soprattutto, dobbiamo avere la certezza che la macchina non vada nel panico se succede un imprevisto mentre opera attorno a noi.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2612.28817" target="_blank" rel="noopener">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</a> — Haoyuan Chen, Shuo Liang, Hexin Wang e altri 18 autori</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

@@ -1,0 +1,98 @@
+{
+  "nome_breve": "ARC-AGI-3D",
+  "problema": "I robot intelligenti faticano a svolgere compiti nel mondo reale quando le istruzioni sono vaghe invece che dettagliate passo dopo passo. Inoltre, muoversi in ambienti tridimensionali e reagire a imprevisti improvvisi mette ancora in crisi i sistemi attuali. Mancava finora una prova standard per misurare questa capacità di ragionamento e adattamento nello spazio fisico.",
+  "idea": "I ricercatori hanno creato un banco di prova in simulazione 3D che sfida i robot a capire obiettivi astratti e ad agire in ambienti fisici realistici. Il sistema valuta sia la capacità pura di ragionare ed esplorare, sia l'abilità meccanica di manipolare oggetti rigidi o morbidi.",
+  "come_funziona": [
+    "Si colloca il robot all'interno di una stanza simulata con oggetti fisici realistici.",
+    "Viene assegnato un compito formulato in modo diretto oppure con una richiesta vaga e astratta.",
+    "L'agente virtuale esplora visivamente l'ambiente e compie azioni consumando un budget di energia prefissato.",
+    "Durante lo svolgimento possono verificarsi emergenze a tempo che interrompono il piano iniziale.",
+    "Il sistema misura se l'obiettivo è stato raggiunto correttamente rispettando le regole del mondo fisico."
+  ],
+  "risultati": [
+    {
+      "fatto": "Percentuale di compiti indipendenti completati con successo dal miglior agente di intelligenza artificiale rispetto agli esseri umani.",
+      "numero": "45.8%",
+      "prima": "88.1%",
+      "scala": "",
+      "in_pratica": "L'intelligenza artificiale più avanzata riesce a risolvere poco meno della metà delle sfide, mentre una persona in carne e ossa ne porta a termine quasi nove su dieci."
+    },
+    {
+      "fatto": "Numero totale di compiti di emergenza imprevisti risolti con successo da tutte le configurazioni di agenti testate.",
+      "numero": "4/240",
+      "prima": "",
+      "scala": "su 240",
+      "in_pratica": "Davanti a un imprevisto improvviso che blocca il lavoro, le macchine falliscono quasi sistematicamente, riuscendo a cavarsela solo in rarissimi casi isolati."
+    },
+    {
+      "fatto": "Percentuale di dettagli e informazioni omessi nelle richieste astratte rispetto alle istruzioni esplicite.",
+      "numero": "66.49%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Nei comandi astratti mancano circa due terzi dei dettagli pratici, costringendo il robot a dedurre da solo cosa fare per completare l'opera."
+    }
+  ],
+  "limiti": [
+    "Gli attuali modelli che controllano direttamente i motori non riescono ancora a svolgere in autonomia la sequenza completa di azioni fisiche complesse.",
+    "Le intelligenze artificiali non sanno gestire le interruzioni improvvise e perdono il filo del lavoro durante le emergenze.",
+    "A causa degli elevati costi di calcolo, la valutazione approfondita è stata limitata a una singola serie di condizioni simulate."
+  ],
+  "esempio_concreto": "Se chiediamo a un robot di preparare una stanza d'albergo per un ospite senza spiegargli ogni passaggio, la macchina deve esplorare la camera, trovare le tazze pulite, disporre gli oggetti nel posto giusto e gestire subito un allarme se scatta all'improvviso.",
+  "perche_ti_riguarda": "Prima di poter affidare a un robot domestico le faccende di casa o l'assistenza ad anziani, dobbiamo essere certi che capisca richieste quotidiane non banali e non vada nel panico se succede un imprevisto.",
+  "gancio": "Chiedere a un robot di sistemare una camera da letto sembra semplice, ma se il comando omette due dettagli su tre e scoppia un imprevisto, le migliori intelligenze artificiali si bloccano quasi del tutto.",
+  "termini": [
+    {
+      "termine": "ARC-AGI-3D",
+      "tipo": "sigla",
+      "espansione_inglese": "Abstraction and Reasoning Corpus for Artificial General Intelligence in 3D",
+      "significato": "banco di prova di astrazione e ragionamento per intelligenza artificiale generale in 3D",
+      "spiegazione": "Il sistema di test ideato per valutare la capacità dei robot di capire compiti astratti in ambienti tridimensionali.",
+      "usa": "termine",
+      "pronuncia": "àrk a ggi ì tre ddì"
+    },
+    {
+      "termine": "MuJoCo",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un programma ampiamente usato nella ricerca per simulare con grande precisione le leggi della fisica e il movimento dei corpi.",
+      "usa": "termine",
+      "pronuncia": "mu iò co"
+    },
+    {
+      "termine": "Unitree G1",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello commerciale di robot dalle sembianze umane riprodotto nella simulazione.",
+      "usa": "termine",
+      "pronuncia": "iunìtri ggì ùno"
+    },
+    {
+      "termine": "VISTA",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un'architettura software che guida l'agente virtuale combinando esplorazione visiva e pianificazione.",
+      "usa": "termine",
+      "pronuncia": "vìsta"
+    },
+    {
+      "termine": "Quanta X1 Pro/G",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un robot simulato utilizzato per verificare la fattibilità fisica e meccanica delle prove.",
+      "usa": "termine",
+      "pronuncia": "quànta ìks ùno prò ggi"
+    }
+  ],
+  "soggetto_immagine": "a simple 3d room outline with a robotic arm and scattered everyday geometric objects",
+  "hashtag": [
+    "AI",
+    "Robotica",
+    "SimulazioneFisica",
+    "IntelligenzaArtificiale",
+    "Benchmark3D"
+  ]
+}

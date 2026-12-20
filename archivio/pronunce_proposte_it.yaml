@@ -8,6 +8,7 @@ AGI: a gi i
 ALFWorld: Àlf uòrld
 APEX: Èipex
 ARC-AGI-3: A-Erre-Ci A-Gi-I tre
+ARC-AGI-3D: àrk a ggi ì tre ddì
 ARX X5: A Erre Ics Ics Cinque
 ATAS: à-tas
 AV-TFGridNet: a vi ti effe grid net
@@ -127,6 +128,7 @@ MiniMax-H3: Mìnimacs àcca tre
 Model Context Protocol: Mòdel Còntext Pròtocol
 MolmoSpaces: Mòlmo Spèisis
 Motion Mamba 2.0: Mòscion Màmba due punto zero
+MuJoCo: mu iò co
 NAVSIM: Nàv-sim
 NVIDIA H100: En-vìdia Àcca-Cènto
 NVIDIA Isaac Sim: En-vìdia Àizac Sim
@@ -155,6 +157,7 @@ PhysicalAI-AV: Fìsikal Ei-Ai Ei-Vi
 PuzzleMixEscape: Pàzl Mìks Eskèip
 PyRUA-Coder 1.0: Pai-Rù-a Còder ùno punto zèro
 Q-Former: Chi Fòrmer
+Quanta X1 Pro/G: quànta ìks ùno prò ggi
 Qwen-Image 20B: kùen imaj venti bi
 Qwen2.5-7B-Instruct: Kuèn due punto cinque sètte bi instràct
 Qwen2.5-Omni: Kuèn dùe punto cìnque òmni
@@ -224,6 +227,7 @@ VBVR-Pro-Bench: vi bi vi erre pro bench
 VBench: Vì-bènch
 VFlash: Vi Flèsh
 VGGSound: vi gi gi sàund
+VISTA: vìsta
 ViStory: Vi-stòri
 Video-LLaVA: Vìdeo Liàva
 Vidu S2 Avatar: Vìdu Essi Dù Àvatar

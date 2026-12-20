@@ -1,0 +1,17 @@
+AI Paper in Pillole #130 - ARC-AGI-3D: quando un robot deve cavarsela con ordini vaghi e imprevisti
+
+Chiediamo a un robot di preparare una camera d'albergo per un ospite, senza spiegargli ogni singolo passaggio. La macchina deve esplorare la stanza da sola. Deve trovare le tazze pulite e sistemare gli oggetti al posto giusto. I robot intelligenti attuali faticano moltissimo con richieste così generiche. Muoversi nello spazio reale e reagire a eventi inattesi mette ancora in crisi i sistemi attuali.
+
+I ricercatori hanno creato un banco di prova virtuale in tre dimensioni per misurare questa capacità. Il robot viene posizionato dentro una stanza simulata con oggetti realistici. Riceve una richiesta astratta, priva di istruzioni dettagliate. L'agente virtuale esplora visivamente l'ambiente e prova ad agire consumando una quantità prefissata di energia. Durante il lavoro possono verificarsi anche imprevisti a tempo che interrompono il piano iniziale.
+
+Il migliore agente artificiale ha completato con successo il 45,8% dei compiti. In pratica, la macchina più avanzata riesce a risolvere poco meno della metà delle sfide. Davanti a un imprevisto improvviso che blocca il lavoro, le intelligenze artificiali hanno avuto successo solo in 4 casi su 240. Le macchine falliscono quindi quasi sistematicamente di fronte alle emergenze. Come limite attuale, i modelli che guidano i motori non riescono ancora a svolgere da soli una sequenza completa di movimenti complessi.
+
+Il paper è di Haoyuan Chen, Shuo Liang, Hexin Wang e altri 18 autori, e conta 35 pagine con 12 figure.
+
+Link al paper: https://arxiv.org/abs/2612.28817
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Robotica #SimulazioneFisica #IntelligenzaArtificiale #Benchmark3D
