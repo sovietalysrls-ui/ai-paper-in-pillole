@@ -1,0 +1,103 @@
+[03:16:40] ===== Avvio 2026-12-21 03:16 =====
+Telegram non raggiungibile: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+[03:16:56] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:57]    liste trovate: 2026-12-18 (50 paper), 2026-12-17 (46 paper), 2026-12-16 (39 paper), 2026-12-15 (48 paper), 2026-12-14 (48 paper)
+[03:16:57]    provo 2612.29160 (69 voti, lista del 2026-12-18): ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-P
+[03:16:57]    (i paper più votati erano già stati usati)
+[03:16:57] ✔ Scelta e lettura del paper — 2612.29160 · 69 voti · arxiv-html · 5211 parole utili
+[03:16:57] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:57] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + ESPA Overview + Experimen
+[03:16:58]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:18]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:38] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:17:38]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:59]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:19] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:18:48] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:20:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:33] ✔ Scheda dei fatti — ESPA · 5 risultati · 4 termini
+[03:21:33] ▶ Dialogo — puntata #131
+[03:22:44] ✔ Dialogo — 48 battute, 630 parole
+[03:22:44] ▶ Controlli e correzioni
+[03:22:44]    giro 1: nessun problema (630 parole, massimo 736)
+[03:22:44] ✔ Controlli e correzioni — nessun problema residuo
+[03:22:44] ▶ Titolo, descrizione, articolo — titolo
+[03:22:57] ▶ Titolo, descrizione, articolo — descrizione
+[03:23:27]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[03:24:46] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:26:01]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:44] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #131 - ESPA: come far girare assistenti » · articolo 690 parole
+[03:26:44] ▶ Copertina
+[03:26:45] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:26:45]    limite al minuto raggiunto, aspetto 30 secondi
+[03:27:15]    limite al minuto raggiunto, aspetto 30 secondi
+[03:27:45] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:27:52] ✔ Copertina — disegnata da Gemini
+[03:27:52] ▶ Voce
+[03:27:52] ▶ Voce — turno 1 di 48 (Arianna)
+[03:28:02]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:28:06] ▶ Voce — turno 2 di 48 (Carlo)
+[03:28:20] ▶ Voce — turno 3 di 48 (Arianna)
+[03:28:33] ▶ Voce — turno 4 di 48 (Carlo)
+[03:28:47] ▶ Voce — turno 5 di 48 (Arianna)
+[03:29:01] ▶ Voce — turno 6 di 48 (Carlo)
+[03:29:15] ▶ Voce — turno 7 di 48 (Arianna)
+[03:29:29] ▶ Voce — turno 8 di 48 (Carlo)
+[03:29:44] ▶ Voce — turno 9 di 48 (Arianna)
+[03:29:58] ▶ Voce — turno 10 di 48 (Carlo)
+[03:30:09] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:30:19]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:30:21] ▶ Voce — turno 11 di 48 (Arianna)
+[03:30:34] ▶ Voce — turno 12 di 48 (Carlo)
+[03:30:47] ▶ Voce — turno 13 di 48 (Arianna)
+[03:31:00] ▶ Voce — turno 14 di 48 (Carlo)
+[03:31:12] ▶ Voce — turno 15 di 48 (Arianna)
+[03:31:25] ▶ Voce — turno 16 di 48 (Carlo)
+[03:31:38] ▶ Voce — turno 17 di 48 (Arianna)
+[03:31:51] ▶ Voce — turno 18 di 48 (Carlo)
+[03:32:03] ▶ Voce — turno 19 di 48 (Arianna)
+[03:32:14]    limite al minuto raggiunto, aspetto 45 secondi
+[03:33:01] ▶ Voce — turno 20 di 48 (Carlo)
+[03:33:26] ▶ Voce — turno 21 di 48 (Arianna)
+[03:33:36] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:33:46]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:33:50] ▶ Voce — turno 22 di 48 (Carlo)
+[03:34:03] ▶ Voce — turno 23 di 48 (Arianna)
+[03:34:17] ▶ Voce — turno 24 di 48 (Carlo)
+[03:34:30] ▶ Voce — turno 25 di 48 (Arianna)
+[03:34:44] ▶ Voce — turno 26 di 48 (Carlo)
+[03:35:08] ▶ Voce — turno 27 di 48 (Arianna)
+[03:35:27] ▶ Voce — turno 28 di 48 (Carlo)
+[03:35:41] ▶ Voce — turno 29 di 48 (Arianna)
+[03:35:55] ▶ Voce — turno 30 di 48 (Carlo)
+Telegram non raggiungibile: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8609338429:AAFw_HyOOuf7HLSxDfOC3bpc0irdgWwTqyU/editMessageText (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+[03:36:23] ▶ Voce — turno 31 di 48 (Arianna)
+[03:36:37] ▶ Voce — turno 32 di 48 (Carlo)
+[03:36:51] ▶ Voce — turno 33 di 48 (Arianna)
+[03:37:05] ▶ Voce — turno 34 di 48 (Carlo)
+[03:37:19] ▶ Voce — turno 35 di 48 (Arianna)
+[03:37:33] ▶ Voce — turno 36 di 48 (Carlo)
+[03:37:47] ▶ Voce — turno 37 di 48 (Arianna)
+[03:38:00] ▶ Voce — turno 38 di 48 (Carlo)
+[03:38:14] ▶ Voce — turno 39 di 48 (Arianna)
+[03:38:27] ▶ Voce — turno 40 di 48 (Carlo)
+[03:38:41] ▶ Voce — turno 41 di 48 (Arianna)
+[03:38:54] ▶ Voce — turno 42 di 48 (Carlo)
+[03:39:08] ▶ Voce — turno 43 di 48 (Arianna)
+[03:39:25] ▶ Voce — turno 44 di 48 (Carlo)
+[03:39:39] ▶ Voce — turno 45 di 48 (Arianna)
+[03:39:52] ▶ Voce — turno 46 di 48 (Carlo)
+[03:40:06] ▶ Voce — turno 47 di 48 (Arianna)
+[03:40:19] ▶ Voce — turno 48 di 48 (Carlo)
+[03:40:36] ⚠ voce sospetta per Carlo (167 Hz, attesa sotto 150 Hz): rifaccio il turno
+[03:40:36] ▶ Voce — rifaccio turno_026_corpo_carlo.wav
+[03:40:50]    controllo voci: Carlo ~126 Hz, Arianna ~175 Hz, tutto in ordine
+[03:40:50] ✔ Voce — 48 turni, una voce per richiesta + frase finale
+[03:40:51] ▶ Montaggio audio
+[03:41:02] ✔ Montaggio audio — 4.9 minuti in tutto, voce 4.2 minuti, 149 parole al minuto
+[03:41:02] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:41:02] ▶ Consegna su Telegram
+[03:41:11] ✔ Consegna su Telegram — 5 file inviati
+[03:41:12] ▶ Registro e chiusura
+[03:41:12] Richieste al modello di testo: 10
+[03:41:12] memoria video non misurata (nvidia-smi assente)

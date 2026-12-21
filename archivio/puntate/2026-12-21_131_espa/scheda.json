@@ -1,0 +1,102 @@
+{
+  "nome_breve": "ESPA",
+  "problema": "Usare gli assistenti di intelligenza artificiale avanzati richiede l'invio di dati personali riservati a server remoti in cloud. Allo stesso tempo, i dispositivi personali come telefoni e portatili non hanno abbastanza memoria per far girare modelli con centinaia di miliardi di parametri.",
+  "idea": "ESPA organizza l'esecuzione dell'intelligenza artificiale distribuendo le informazioni tra scheda video, memoria RAM e disco fisso del dispositivo locale. In questo modo elimina i passaggi inutili e permette di eseguire modelli enormi sul proprio computer o telefono in totale privacy.",
+  "come_funziona": [
+    "Suddivide la memoria del modello tra la scheda grafica, la memoria di sistema e il disco fisso SSD.",
+    "Conserva la cronologia della conversazione come una sequenza progressiva per non rielaborare ogni volta i testi già scritti.",
+    "Unifica le operazioni di ricerca su internet, lettura dei siti ed estrazione dei dati in un solo passaggio rapido.",
+    "Esegue ogni ricerca ed elaborazione in un ambiente isolato e sicuro sul dispositivo dell'utente."
+  ],
+  "risultati": [
+    {
+      "fatto": "Accelerazione della velocità di decoding su portatile MacBook Pro",
+      "numero": "15x",
+      "prima": "oMLX",
+      "scala": "",
+      "in_pratica": "quindici volte più veloce rispetto al sistema precedente"
+    },
+    {
+      "fatto": "Riduzione del testo superfluo restituito al modello dopo una ricerca web",
+      "numero": "6.3x",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "riduce di oltre sei volte la quantità di testo inutile da elaborare"
+    },
+    {
+      "fatto": "Aumento della dimensione massima dei modelli eseguibili su portatile",
+      "numero": "2.1x",
+      "prima": "sistemi locali precedenti",
+      "scala": "",
+      "in_pratica": "consente di eseguire modelli con più del doppio dei parametri su un normale portatile"
+    },
+    {
+      "fatto": "Aumento della velocità di generazione su smartphone",
+      "numero": "26%",
+      "prima": "LES",
+      "scala": "",
+      "in_pratica": "un incremento di velocità di oltre un quarto rispetto alle tecnologie esistenti per smartphone"
+    },
+    {
+      "fatto": "Tempo medio per completare una ricerca sul web e riassumerne i risultati",
+      "numero": "6.8 s",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "restituisce la risposta completa da internet in meno di sette secondi"
+    }
+  ],
+  "limiti": [
+    "L'estrazione selettiva del testo può dimenticare dettagli importanti se non sono nominati direttamente nell'ultima domanda.",
+    "La previsione dei componenti del modello da caricare a volte fallisce, rallentando la generazione del testo fino al 20%.",
+    "Il limite di tempo impostato per la ricerca web può ridurre il numero di pagine consultate."
+  ],
+  "esempio_concreto": "Un professionista deve analizzare un documento riservato da 200 pagine sul proprio portatile e cercare aggiornamenti sul web senza rischiare di inviare dati aziendali o chiavi d'accesso personali ai server di terze parti.",
+  "perche_ti_riguarda": "Potrai usare un assistente IA potente quanto quelli online direttamente sul tuo smartphone o PC, mantenendo tutti i tuoi dati privati al sicuro nel tuo dispositivo.",
+  "gancio": "Ora è possibile eseguire sul proprio portatile un assistente IA gigante da oltre un triliardo di parametri senza che nessun dato esca dal dispositivo.",
+  "termini": [
+    {
+      "termine": "ESPA",
+      "tipo": "sigla",
+      "espansione_inglese": "Efficient and Secure Personal Assistant",
+      "significato": "assistente personale efficiente e sicuro",
+      "spiegazione": "sistema per far girare modelli di intelligenza artificiale giganti direttamente sui dispositivi personali",
+      "usa": "termine",
+      "pronuncia": "è s p a"
+    },
+    {
+      "termine": "LUMI",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "motore che gestisce la memoria su tre livelli per caricare solo le parti del modello necessarie al momento",
+      "usa": "termine",
+      "pronuncia": "lù mi"
+    },
+    {
+      "termine": "Log-Structured Context",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "tecnica che salva la conversazione come un registro continuo evitando di rielaborare i messaggi passati",
+      "usa": "spiegazione",
+      "pronuncia": "lòg stràccerd còntecst"
+    },
+    {
+      "termine": "FusedSearch",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "strumento che combina la ricerca online e la selezione dei passaggi chiave in un'unica operazione veloce",
+      "usa": "termine",
+      "pronuncia": "fiùsd sèrc"
+    }
+  ],
+  "soggetto_immagine": "a laptop connected to a smartphone next to a small glowing padlock icon",
+  "hashtag": [
+    "AI",
+    "PrivacyDati",
+    "IAonDevice",
+    "EfficienzaAlgoritmica",
+    "AssistentiVirtuali"
+  ]
+}

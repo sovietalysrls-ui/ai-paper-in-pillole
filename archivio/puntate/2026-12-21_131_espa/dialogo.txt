@@ -1,0 +1,97 @@
+Arianna: Ora è possibile eseguire sul proprio portatile un assistente gigante senza inviare dati all'esterno.
+
+Carlo: Senza rischiare di mandare informazioni riservate o chiavi d'accesso personali a server remoti in cloud.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 131. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di come far girare modelli enormi sui nostri dispositivi personali.
+
+Arianna: Usare gli assistenti di intelligenza artificiale avanzati richiede l'invio di dati personali riservati a server remoti.
+
+Carlo: E perché non possiamo farli funzionare direttamente sui nostri computer di casa o sui telefoni?
+
+Arianna: I dispositivi personali come telefoni e portatili non hanno abbastanza memoria per modelli con centinaia di miliardi di parametri.
+
+Carlo: Quindi o rinunciamo alla nostra privacy oppure rinunciamo alla potenza dell'intelligenza artificiale.
+
+Arianna: Per superare questo ostacolo i ricercatori hanno creato ESPA, cioè assistente personale efficiente e sicuro.
+
+Carlo: In parole semplici, che cosa fa questo nuovo sistema?
+
+Arianna: È una tecnologia per far girare modelli di intelligenza artificiale giganti direttamente sui dispositivi personali.
+
+Carlo: Un po' come far entrare una biblioteca intera dentro uno zainetto da passeggio.
+
+Arianna: Organizza l'esecuzione distribuendo le informazioni tra la scheda video, la memoria RAM e il disco fisso.
+
+Carlo: Quindi sfrutta tutte le risorse del computer lavorando in squadra.
+
+Arianna: In questo modo elimina i passaggi inutili e permette di eseguire modelli enormi in totale privacy.
+
+Carlo: E per quanto riguarda la conversazione? Come evita di rallentare quando parliamo a lungo?
+
+Arianna: Conserva la cronologia della conversazione come una sequenza progressiva.
+
+Carlo: Significa che evita di rielaborare ogni volta i testi già scritti?
+
+Arianna: Non deve rileggere tutta la storia fin dall'inizio per rispondere a un nuovo messaggio.
+
+Carlo: Praticamente come prendere appunti sul blocco invece di ricominciare il libro da capo.
+
+Arianna: Unifica le operazioni di ricerca su internet, lettura dei siti ed estrazione dati in un solo passaggio rapido.
+
+Carlo: E dove viene fatta tutta questa elaborazione?
+
+Arianna: Esegue ogni ricerca ed elaborazione in un ambiente isolato e sicuro sul dispositivo dell'utente.
+
+Carlo: Vediamo l'esempio di un caso concreto della vita reale.
+
+Arianna: Un professionista deve analizzare un documento riservato molto lungo sul proprio portatile.
+
+Carlo: Ha anche bisogno di cercare aggiornamenti in tempo reale sul web.
+
+Arianna: Può farlo senza rischiare di inviare dati aziendali o chiavi d'accesso ai server di terze parti.
+
+Carlo: Che tipo di miglioramenti hanno misurato i ricercatori nelle loro prove?
+
+Arianna: Su un portatile la velocità di generazione del testo è 15 volte più veloce rispetto al sistema precedente.
+
+Carlo: Significa risposte quasi immediate senza dover aspettare davanti allo schermo.
+
+Arianna: Inoltre consente di eseguire modelli con più del doppio dei parametri, arrivando a 2,1 volte tanto.
+
+Carlo: In pratica possiamo usare modelli due volte più grandi sul nostro computer di tutti i giorni.
+
+Arianna: I numeri precisi e tutti i dettagli si trovano nell'articolo sul nostro sito e nel paper allegato in descrizione.
+
+Carlo: Quali sono i limiti di questa soluzione che i ricercatori hanno evidenziato?
+
+Arianna: L'estrazione selettiva del testo può dimenticare dettagli importanti se non sono nominati direttamente nell'ultima domanda.
+
+Carlo: Bisogna quindi fare attenzione a come si formulano le domande.
+
+Arianna: In più la previsione dei componenti del modello da caricare a volte fallisce.
+
+Carlo: E cosa succede quando questo meccanismo di previsione commette un errore?
+
+Arianna: La generazione del testo rallenta fino al 20 per cento.
+
+Carlo: Ci sono altri aspetti da prendere in considerazione durante l'uso?
+
+Arianna: Il limite di tempo impostato per la ricerca web può ridurre il numero di pagine consultate.
+
+Carlo: Perché tutto questo riguarda da vicino chi ci sta ascoltando in questo momento?
+
+Arianna: Potrai usare un assistente potente quanto quelli online direttamente sul tuo smartphone o PC.
+
+Carlo: Mantenendo tutti i dati personali e riservati al sicuro nel tuo dispositivo.
+
+Arianna: Se la puntata vi è piaciuta, lasciate un like e le cinque stelle di valutazione.
+
+Carlo: Seguite il podcast sulla vostra app preferita per non perdere la prossima puntata.
+
+Arianna: Un saluto caloroso a tutte le ascoltatrici e a tutti gli ascoltatori.
+
+Carlo: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.

@@ -1,0 +1,17 @@
+AI Paper in Pillole #131 - ESPA: come far girare assistenti IA giganti sul PC in totale privacy
+
+Un professionista deve analizzare un documento riservato di duecento pagine sul suo computer. Deve anche cercare aggiornamenti sul web senza inviare dati aziendali a server remoti. Usare gli assistenti di intelligenza artificiale avanzati richiede l'invio di informazioni private in cloud. I computer personali non hanno abbastanza memoria per eseguire modelli con centinaia di miliardi di parametri.
+
+Il sistema ESPA permette di eseguire modelli giganti sul proprio computer in totale privacy. Distribuisce le informazioni tra la scheda grafica, la memoria di sistema e il disco fisso. Il motore LUMI carica soltanto le parti del modello necessarie al momento. Una tecnica apposita salva la conversazione come un registro continuo per non rielaborare i messaggi passati. Lo strumento FusedSearch unifica la ricerca su internet e la lettura dei dati in un solo passaggio rapido. Ogni operazione avviene in un ambiente isolato sul dispositivo.
+
+Su un portatile, l'accelerazione della velocità raggiunge il valore di 15x. Il sistema risulta quindici volte più veloce rispetto al sistema precedente. Per completare una ricerca sul web e riassumerne i risultati servono 6,8 secondi. L'assistente restituisce la risposta completa da internet in meno di sette secondi. Come limite, la previsione dei componenti del modello da caricare a volte fallisce. Questo errore rallenta la generazione del testo fino al 20%.
+
+Il paper è di Zhixuan Liu, Ziyue Xu, Yixing Zhang e altri 7 autori.
+
+Link al paper: https://arxiv.org/abs/2612.29160
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #PrivacyDati #IAonDevice #EfficienzaAlgoritmica #AssistentiVirtuali
