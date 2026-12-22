@@ -1,0 +1,17 @@
+AI Paper in Pillole #132 - Thinking With Images: quando l'AI ritaglia e ingrandisce le immagini per ragionare
+
+Se sostituite il dettaglio ingrandito di una fotografia con un riquadro completamente nero, molti sistemi visivi danno comunque la risposta esatta. Questo fatto svela un difetto diffuso nelle intelligenze artificiali attuali. Spesso questi programmi perdono tempo a ritagliare particolari di cui non hanno alcun bisogno. Finora non era chiaro se questa operazione aiutasse davvero a capire la scena o se fosse solo un inutile spreco di calcolo.
+
+I ricercatori hanno smontato il metodo pezzo per pezzo per verificarne l'utilità. Hanno isolato i passaggi con cui il modello seleziona un'area visiva e la ingrandisce per analizzarla. Hanno scoperto che lo zoom serve solo quando l'immagine di partenza è poco definita. Nelle domande ordinarie, complicare l'analisi fa solo perdere accuratezza. Il sistema può quindi imparare a ritagliare la foto soltanto quando mancano informazioni essenziali.
+
+Nei problemi comuni, rispondere subito senza fare ritagli funziona leggermente meglio, con un vantaggio dell'1,38 per cento. Quando invece bisogna analizzare immagini molto grandi e piene di dettagli minuti, il metodo Thyme compie un balzo in avanti, migliorando la precisione del 12,62 per cento. Un limite resta il comportamento rigido dei modelli attuali, che ritagliano porzioni visive anche per domande che sanno già risolvere.
+
+Il paper è di Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu, Nuno Vasconcelos e Yijiang Li.
+
+Link al paper: https://arxiv.org/abs/2612.12272
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #VisioneArtificiale #ThinkingWithImages #Multimodale #AltaRisoluzione
