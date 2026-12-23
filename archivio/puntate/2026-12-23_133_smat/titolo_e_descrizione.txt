@@ -1,0 +1,17 @@
+AI Paper in Pillole #133 - SMAT: quando gli agenti IA creano e gestiscono la propria squadra da soli
+
+Un programma deve sviluppare un software audio complesso. L'agente di intelligenza artificiale iniziale capisce che servono componenti specifici. Nei sistemi tradizionali, l'organizzazione del lavoro viene decisa in anticipo da una persona o da un unico coordinatore centrale. Quando i compiti diventano lunghi e complessi, l'evoluzione del lavoro non può essere prevista da una singola mente.
+
+Il metodo SMAT permette agli agenti virtuali di gestire la propria squadra in modo autonomo. L'agente iniziale crea da solo due colleghi esperti in specifici componenti audio. Ogni membro del gruppo ha pari autorità. Gli agenti possono reclutare autonomamente nuovi colleghi oppure disattivarli quando il lavoro è completato. Tutti condividono e aggiornano i dati tramite una bacheca comune. La dimensione della squadra si adatta in modo dinamico fino alla risoluzione del problema.
+
+Nel compito di ricostruzione di un software, il sistema ha ottenuto un tasso di completamento del 48,67 per cento, rispetto al precedente 18,68 per cento. Questo rappresenta più del doppio del tasso di completamento raggiunto dai sistemi tradizionali. Nella risoluzione di problemi logici, il sistema ha mostrato un vantaggio dell'86,8 per cento rispetto ai programmi vincitori di una competizione internazionale. Questo è un risultato nettamente superiore a quello sviluppato da esperti umani in diversi anni di lavoro. Un limite riguarda la capacità di gestire i colleghi, che dipende dalla qualità del modello di intelligenza artificiale di base.
+
+Il paper è di Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo, Xueting Han e Jing Bai.
+
+Link al paper: https://arxiv.org/abs/2612.34628
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AgentiIntelligenti #IntelligenzaCollettiva #SMAT #SviluppoSoftware

@@ -1,0 +1,79 @@
+{
+  "nome_breve": "SMAT",
+  "problema": "Nei sistemi di intelligenza artificiale con più agenti, l'organizzazione del lavoro viene decisa in anticipo da un progettista umano o da un singolo coordinatore centrale. Quando i compiti diventano lunghi e complessi, l'evoluzione del lavoro non può essere prevista da un'unica mente centrale.",
+  "idea": "SMAT consente agli agenti stessi di gestire l'organizzazione del team in modo distribuito. Ogni membro ha pari autorità per reclutare, sospendere o riattivare colleghi e per aggiornare le informazioni sulla bacheca condivisa del gruppo.",
+  "come_funziona": [
+    "Un singolo agente principale avvia il lavoro e analizza quali competenze o risorse sono necessarie.",
+    "Gli agenti reclutano autonomamente nuovi colleghi, li mettono in pausa o li disattivano in base all'evoluzione del compito.",
+    "Tutti i membri condividono e aggiornano le informazioni su una bacheca comune tramite pubblicazioni e ricerche.",
+    "La dimensione e la struttura del team si adattano dinamicamente fino alla risoluzione del problema."
+  ],
+  "risultati": [
+    {
+      "fatto": "Superamento del tasso di successo medio nei test di programmazione rispetto a sedici esecuzioni indipendenti.",
+      "numero": "8.4%",
+      "prima": "Union@16",
+      "scala": "",
+      "in_pratica": "Un miglioramento netto dei risultati spendendo più di un terzo in meno rispetto al metodo tradizionale."
+    },
+    {
+      "fatto": "Tasso di completamento ottenuto nel compito di ricostruzione software FFmpeg.",
+      "numero": "48.67%",
+      "prima": "18.68%",
+      "scala": "",
+      "in_pratica": "Più del doppio del tasso di completamento raggiunto dai sistemi tradizionali."
+    },
+    {
+      "fatto": "Vantaggio mediano del punteggio del risolutore SMT creato da zero rispetto ai vincitori della competizione.",
+      "numero": "86.8%",
+      "prima": "vincitori di SMT-COMP 2026",
+      "scala": "",
+      "in_pratica": "Un risultato nettamente superiore a quello sviluppato da esperti umani in diversi anni di lavoro."
+    }
+  ],
+  "limiti": [
+    "I benchmark attuali per agenti misurano principalmente le prestazioni dei singoli e non l'intelligenza collettiva.",
+    "La capacità di decidere quando reclutare o fermare colleghi dipende dalla qualità del modello di base.",
+    "Eventuali difetti nella specifica iniziale del compito possono bloccare l'intero team."
+  ],
+  "esempio_concreto": "Un programma deve sviluppare un software audio complesso: l'agente iniziale capisce che servono componenti specifiche, crea da solo due colleghi esperti in codec audio, coordina il loro lavoro e li disattiva quando il codice è completato.",
+  "perche_ti_riguarda": "Permette di automatizzare la creazione di software complessi e la risoluzione di problemi in poche ore anziché in anni, abbattendo costi e necessità di supervisione umana.",
+  "gancio": "Partendo da un singolo agente, una squadra virtuale si è organizzata da sola arrivando a 147 membri e ha costruito in tre ore un programma più forte di quelli creati da esperti umani in anni di lavoro.",
+  "termini": [
+    {
+      "termine": "SMAT",
+      "tipo": "sigla",
+      "espansione_inglese": "Self-Managing Agent Teams",
+      "significato": "squadre di agenti che si gestiscono da sole",
+      "spiegazione": "Un sistema in cui gli agenti di intelligenza artificiale decidono autonomamente come strutturare la propria squadra e dividersi il lavoro.",
+      "usa": "termine",
+      "pronuncia": "esse emme a ti"
+    },
+    {
+      "termine": "ProgramBench",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un insieme di test informatici usati per valutare la capacità degli agenti di scrivere codice e risolvere problemi di programmazione.",
+      "usa": "spiegazione",
+      "pronuncia": "prògram bènch"
+    },
+    {
+      "termine": "SMT-COMP 2026",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una competizione internazionale in cui si sfidano i migliori programmi per la risoluzione di problemi logici complessi.",
+      "usa": "spiegazione",
+      "pronuncia": "esse emme ti còmp due-mila-ventisei"
+    }
+  ],
+  "soggetto_immagine": "a digital whiteboard icon with dynamic interconnected nodes branching out continuously",
+  "hashtag": [
+    "AI",
+    "AgentiIntelligenti",
+    "IntelligenzaCollettiva",
+    "SMAT",
+    "SviluppoSoftware"
+  ]
+}
