@@ -1,0 +1,17 @@
+AI Paper in Pillole #134 - WorkX: come dividere i compiti tra PC e cloud per proteggere i tuoi dati
+
+Durante la preparazione di una relazione di lavoro con un assistente digitale, ogni richiesta finisce su server remoti. Questo passaggio continuo mette a rischio la riservatezza delle informazioni personali o aziendali. Inoltre, affidarsi sempre a server lontani comporta spese elevate per ogni singola operazione.
+
+Il sistema WorkX distribuisce il lavoro tra il computer personale e il cloud in modo dinamico. Un modulo automatico valuta la difficoltà della richiesta appena ricevuta. Le operazioni semplici e delicate rimangono sul dispositivo, come la lettura di un foglio di calcolo riservato. Al cloud viene affidato solo il lavoro più complesso, come la scrittura del testo finale. Il sistema controlla anche il calore del processore per regolare l'attività ed evitare che la macchina si surriscaldi.
+
+Con questo approccio, i dati inviati ai server calano del 42,61 per cento: quasi la metà dei dati di calcolo non ha più bisogno di viaggiare su internet. Inoltre, le spese stimate per i servizi cloud si riducono del 38,05 per cento, garantendo un risparmio economico di oltre un terzo rispetto a fare tutto online. Come limite, quando il compito passa dal computer al cloud, a volte le decisioni prese in precedenza vengono perse.
+
+Il paper è di DreamX Team, Yong Wang, Xiangxiang Chu e altri 11 autori.
+
+Link al paper: https://arxiv.org/abs/2612.36899
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AssistentiDesktop #PrivacyDigitale #CalcoloIbrido #EfficienzaCloud

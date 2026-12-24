@@ -1,0 +1,93 @@
+{
+  "nome_breve": "WorkX",
+  "problema": "Gli assistenti digitali per computer inviano continuamente ogni richiesta ai server cloud, mettendo a rischio la privacy dei dati personali. Inoltre, affidarsi sempre all'elaborazione remota comporta costi elevati per ogni singola operazione.",
+  "idea": "WorkX distribuisce i compiti tra il computer locale e il cloud in modo dinamico. Le operazioni semplici e delicate restano sul dispositivo, mentre al cloud vengono affidati solo i passaggi più complessi.",
+  "come_funziona": [
+    "Un classificatore analizza la difficoltà della richiesta e decide se affidarla al computer o al cloud.",
+    "I due modelli condividono lo storico delle attività svolte preservando i rispettivi contesti di calcolo.",
+    "Il sistema applica tecniche di quantizzazione e memoria rapida per accelerare le risposte sul dispositivo.",
+    "Un meccanismo termico regola il lavoro in base al calore del processore e alla velocità della ventola."
+  ],
+  "risultati": [
+    {
+      "fatto": "Riduzione del consumo di token di testo inviati ai server rispetto all'uso esclusivo del cloud",
+      "numero": "42.61%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "quasi la metà dei dati di calcolo non ha più bisogno di viaggiare su internet"
+    },
+    {
+      "fatto": "Taglio delle spese stimate per le chiamate ai servizi cloud rispetto alla modalità solo cloud",
+      "numero": "38.05%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "un risparmio economico di oltre un terzo rispetto a fare tutto online"
+    },
+    {
+      "fatto": "Punteggio di prestazione complessiva del sistema ibrido rispetto alla configurazione solo cloud",
+      "numero": "86.44",
+      "prima": "95.53",
+      "scala": "non indicato",
+      "in_pratica": "un piccolo calo di qualità a fronte di un notevole risparmio economico e maggiore riservatezza"
+    },
+    {
+      "fatto": "Accelerazione della velocità di risposta per il modello visivo locale rispetto alla versione standard",
+      "numero": "3.40x",
+      "prima": "BF16",
+      "scala": "",
+      "in_pratica": "più di tre volte più veloce rispetto alla versione base"
+    },
+    {
+      "fatto": "Velocizzazione dell'elaborazione per il modello linguistico locale rispetto alla versione non ottimizzata",
+      "numero": "2.83x",
+      "prima": "BF16",
+      "scala": "",
+      "in_pratica": "quasi il triplo della velocità di generazione sul proprio computer"
+    }
+  ],
+  "limiti": [
+    "La scelta del modello valuta la difficoltà del momento senza prevedere i costi successivi o l'esito finale del lavoro.",
+    "Quando il compito passa da un modello all'altro, a volte vengono perse o disattese le decisioni precedenti.",
+    "L'uso prolungato sul computer è limitato dalla memoria disponibile e dal surriscaldamento del dispositivo."
+  ],
+  "esempio_concreto": "Durante la preparazione di una relazione vendite, il computer esamina in locale i dati riservati di un foglio di calcolo, inviando poi al cloud solo la richiesta di scrivere il testo descrittivo finale.",
+  "perche_ti_riguarda": "I tuoi file e le tue informazioni sensibili possono restare sul tuo computer senza essere spediti all'esterno a ogni comando. Questo rende gli assistenti intelligenti più economici, veloci e rispettosi della tua riservatezza.",
+  "gancio": "Usare l'intelligenza artificiale per modificare documenti o immagini sul proprio PC significa quasi sempre consegnare file privati a server remoti. Una nuova architettura dimostra che un computer portatile e il cloud possono collaborare dividendo compiti e riservatezza.",
+  "termini": [
+    {
+      "termine": "WorkX",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di assistenza per computer che integra l'elaborazione locale e remota.",
+      "usa": "termine",
+      "pronuncia": "Uòrc-Ics"
+    },
+    {
+      "termine": "MCP",
+      "tipo": "sigla",
+      "espansione_inglese": "Model Context Protocol",
+      "significato": "protocollo di contesto per modelli",
+      "spiegazione": "Uno standard tecnico che consente ai modelli di collegarsi direttamente ai programmi e ai file del computer.",
+      "usa": "spiegazione",
+      "pronuncia": "emme ci pi"
+    },
+    {
+      "termine": "BF16",
+      "tipo": "sigla",
+      "espansione_inglese": "Brain Floating Point 16",
+      "significato": "formato a virgola mobile a sedici bit per reti neurali",
+      "spiegazione": "Un formato numerico standard ad alta precisione usato nei modelli linguistici prima dell'ottimizzazione.",
+      "usa": "spiegazione",
+      "pronuncia": "bi effe sédici"
+    }
+  ],
+  "soggetto_immagine": "a laptop connected by a thin line to a small cloud icon",
+  "hashtag": [
+    "AI",
+    "AssistentiDesktop",
+    "PrivacyDigitale",
+    "CalcoloIbrido",
+    "EfficienzaCloud"
+  ]
+}
