@@ -1,0 +1,87 @@
+{
+  "nome_breve": "WebsiteBench",
+  "problema": "Gli agenti di intelligenza artificiale promettono di programmare interi siti web in autonomia. Tuttavia, capire come funziona un sito reale solo esplorandolo da un browser e ricrearne la logica interna senza vederne il codice originale è un problema ancora irrisolto.",
+  "idea": "Gli autori hanno creato WebsiteBench, una serie di 70 compiti di prova con siti web reali. Gli agenti IA hanno 16 ore per navigare sul sito di riferimento, capirne il funzionamento e scriverne una copia funzionante offline.",
+  "come_funziona": [
+    "L'agente IA naviga sul sito web di riferimento attraverso un browser per esplorare le pagine e i comportamenti.",
+    "Ha a disposizione 16 ore per analizzare la struttura, scrivere il codice da zero e fare test locali.",
+    "Il sistema sottopone la replica offline a migliaia di test automatici nascosti per verificare risposte, grafica e salvataggio dei dati."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio complessivo massimo ottenuto dal modello migliore nella ricostruzione dei siti web rispetto al modello con le prestazioni più basse",
+      "numero": "26.1%",
+      "prima": "7.3%",
+      "scala": "",
+      "in_pratica": "Il modello migliore supera poco più di un quarto dei test complessivi, facendo meglio del modello peggiore che fallisce quasi del tutto."
+    },
+    {
+      "fatto": "Percentuale di workflow con salvataggio dei dati che gli agenti non riescono a riprodurre anche dopo averli esplorati nel sito originale",
+      "numero": "89.7%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi nove volte su dieci l'intelligenza artificiale non riesce a replicare una funzione complessa, anche se l'ha vista e provata di persona."
+    },
+    {
+      "fatto": "Punteggio medio del modello Grok 4.6 fornendo le tracce di esplorazione registrate da un essere umano anziché lasciarlo navigare da solo",
+      "numero": "9.8%",
+      "prima": "2.8%",
+      "scala": "",
+      "in_pratica": "Se una persona mostra all'intelligenza artificiale esattamente dove cliccare, la sua capacità di ricostruire il sito più che triplica."
+    }
+  ],
+  "limiti": [
+    "Gli ambienti di test utilizzano gateway che bloccano JavaScript e CSS, riducendo il realismo rispetto al web reale.",
+    " I controlli visivi automatici sono sensibili a piccolissime differenze di rendering che non incidono sulla reale usabilità.",
+    "La valutazione si limita a verificare workflow predefiniti e conformità al riferimento anziché la completa equivalenza."
+  ],
+  "esempio_concreto": "Un agente IA naviga sul sito di un cinema per capire come funziona la vendita dei biglietti: riesce a mostrare le schede dei film, ma quando deve ricreare la selezione dei posti a sedere o il calcolo del prezzo finale non salva le prenotazioni se si ricarica la pagina.",
+  "perche_ti_riguarda": "Ci mostra che gli agenti IA non sono ancora pronti per creare da soli servizi web complessi e sicuri, poiché faticano a gestire la memoria dei dati e le azioni a più passaggi che usiamo ogni giorno online.",
+  "gancio": "Un'intelligenza artificiale passa 16 ore a navigare sul sito di un cinema per capire come funziona, ma quando prova a ricrearlo dimentica i biglietti prenotati non appena aggiorni la pagina.",
+  "termini": [
+    {
+      "termine": "WebsiteBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "La suite di test creata per valutare la capacità delle IA di esplorare e ricreare siti web.",
+      "usa": "termine",
+      "pronuncia": "Uèbsait Bènch"
+    },
+    {
+      "termine": "Claude Opus 5.5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale che ha ottenuto il punteggio più alto nei test di ricostruzione.",
+      "usa": "termine",
+      "pronuncia": "Clòd Òpus cinque punto cinque"
+    },
+    {
+      "termine": "Grok 4.6",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un modello di IA che è stato testato fornendogli le registrazioni della navigazione svolta da umani.",
+      "usa": "termine",
+      "pronuncia": "Gròk quattro punto sei"
+    },
+    {
+      "termine": "Playwright",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno strumento che consente ai programmi e alle IA di controllare un browser e interagire con le pagine web.",
+      "usa": "termine",
+      "pronuncia": "Pléi-rait"
+    }
+  ],
+  "soggetto_immagine": "a website wireframe splitting into code blocks inside a browser frame",
+  "hashtag": [
+    "AI",
+    "WebsiteBench",
+    "AgentiIA",
+    "SviluppoWeb",
+    "BenchmarkIA"
+  ]
+}

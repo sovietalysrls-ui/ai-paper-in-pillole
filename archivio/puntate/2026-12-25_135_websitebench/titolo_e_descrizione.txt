@@ -1,0 +1,17 @@
+AI Paper in Pillole #135 - WebsiteBench: quando l'IA naviga sui siti web per provare a ricrearli da zero
+
+Un agente di intelligenza artificiale naviga sul sito di un cinema per capire come funziona la vendita dei biglietti. Riesce a mostrare le schede dei film. Quando deve ricreare la selezione dei posti a sedere o il calcolo del prezzo finale, non salva le prenotazioni se si ricarica la pagina. Gli agenti promettono di programmare interi siti web in autonomia. Tuttavia, capire come funziona un sito reale solo esplorandolo da un browser e ricrearne la logica interna senza vederne il codice originale è un problema irrisolto.
+
+Gli autori del paper hanno creato una serie di settanta compiti di prova con siti web reali. L'agente naviga sul sito di riferimento attraverso un browser per esplorare le pagine e i comportamenti. Ha a disposizione 16 ore per analizzare la struttura, scrivere il codice da zero e fare test locali. Infine, un sistema automatico sottopone la replica offline a migliaia di test nascosti per verificare risposte, grafica e salvataggio dei dati.
+
+Il modello migliore ha ottenuto un punteggio del 26,1 per cento, superando poco più di un quarto dei test complessivi. Nell'89,7 per cento dei processi con salvataggio dei dati l'intelligenza artificiale non riesce a replicare la funzione complessa, anche se l'ha vista e provata di persona. Un limite dello studio riguarda i controlli visivi automatici. Questi controlli sono sensibili a piccolissime differenze di resa grafica che non incidono sulla reale usabilità.
+
+Il paper è di Yuxuan Zhang, Yiwen Xie, Haoxiang Cao e altri 52 autori.
+
+Link al paper: https://arxiv.org/abs/2612.39766
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #WebsiteBench #AgentiIA #SviluppoWeb #BenchmarkIA

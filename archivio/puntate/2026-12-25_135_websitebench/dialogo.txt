@@ -1,0 +1,71 @@
+Carlo: Un'intelligenza artificiale passa diverse ore a navigare sul sito di un cinema per capire come funziona.
+
+Arianna: Ma quando prova a ricrearlo, dimentica i biglietti prenotati non appena aggiorni la pagina.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 135. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di come i modelli di intelligenza artificiale faticano a ricostruire i siti web reali.
+
+Arianna: Si sente spesso dire che gli agenti artificiali potranno presto creare interi siti web da soli.
+
+Carlo: Praticamente noi chiediamo un sito e l'intelligenza artificiale scrive tutto il codice al posto nostro.
+
+Arianna: L'idea sarebbe quella. Capire come funziona un servizio reale navigando dal browser è però un problema ancora irrisolto.
+
+Carlo: Per quale motivo è così difficile? Un programmatore umano non fa la stessa cosa?
+
+Arianna: Un umano comprende la logica nascosta dietro una pagina. L'intelligenza artificiale vede solo ciò che appare sullo schermo. Ricreare la logica interna senza guardare il codice originale richiede ragionamenti molto complessi.
+
+Carlo: Immagino che serva un modo chiaro per misurare questa capacità.
+
+Arianna: I ricercatori hanno creato un sistema chiamato WebsiteBench per mettere alla prova gli agenti artificiali. Si tratta di una serie di compiti basati su siti web reali.
+
+Carlo: E come si svolge questa sfida?
+
+Arianna: L'agente di intelligenza artificiale naviga sul sito di riferimento per studiarlo. Durante questo tempo esplora le pagine e osserva come si comportano i vari elementi. Poi analizza la struttura, scrive il codice da zero e fa delle verifiche locali.
+
+Carlo: E poi come capiscono se il lavoro è fatto bene?
+
+Arianna: Il sistema sottopone la replica a migliaia di test automatici nascosti per controllare risposte, grafica e salvataggio dei dati.
+
+Carlo: È come un cuoco che assaggia un piatto al ristorante e prova a rifare la ricetta a casa!
+
+Arianna: Il paragone funziona benissimo. Il cuoco deve capire tutti gli ingredienti segreti soltanto assaggiando la pietanza.
+
+Carlo: E nel caso del sito web del cinema che dicevamo all'inizio, cosa succede?
+
+Arianna: L'agente naviga sul sito del cinema e impara a mostrare le schede dei film. Quando deve ricreare la selezione dei posti o il prezzo finale, sorgono i problemi. Non salva le prenotazioni se ricarichi la pagina.
+
+Carlo: Come se il cinema perdesse il nostro posto appena premiamo il tasto di aggiornamento! Ma quali sono stati i risultati generali di queste prove?
+
+Arianna: Il modello migliore arriva al 26,1 per cento. Supera poco più di un quarto dei test, contro il 7,3 del peggiore.
+
+Carlo: Un risultato piuttosto basso per un compito di cui si parla tanto. E per le funzioni più complesse?
+
+Arianna: Quando si tratta di funzioni con salvataggio dei dati, l'89,7 per cento delle volte gli agenti falliscono. Quasi nove volte su dieci l'intelligenza artificiale non riesce a ricreare la funzione, anche dopo averla esplorata.
+
+Carlo: In pratica, se le chiediamo di ricreare un negozio online, non registra gli acquisti degli utenti.
+
+Arianna: I numeri precisi si trovano nell'articolo sul sito e nel paper, con il link nella descrizione.
+
+Carlo: Ci sono aspetti che questa serie di prove non riesce a valutare del tutto?
+
+Arianna: Esistono tre limiti principali. Gli ambienti di prova usano filtri che bloccano elementi del web come JavaScript e CSS. Inoltre, i controlli visivi automatici bocciano il codice per differenze grafiche minime che non influiscono sull'usabilità.
+
+Carlo: E qual è il terzo limite?
+
+Arianna: La valutazione controlla solo percorsi predefiniti, anziché la completa equivalenza del sito.
+
+Carlo: Perché questa ricerca riguarda da vicino anche chi non sviluppa software?
+
+Arianna: Ci dimostra che gli agenti artificiali non sono ancora pronti per creare da soli servizi web complessi e sicuri. Faticano a gestire la memoria dei dati e le operazioni a più passaggi che usiamo ogni giorno online.
+
+Carlo: Se la puntata vi è piaciuta, lasciateci un like e le 5 stelle sulla vostra applicazione preferita.
+
+Arianna: Seguite il podcast per non perdere i prossimi episodi.
+
+Carlo: Un abbraccio a tutti e a domani!
+
+Arianna: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.
