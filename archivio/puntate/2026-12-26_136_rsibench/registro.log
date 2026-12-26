@@ -1,0 +1,106 @@
+[03:16:42] ===== Avvio 2026-12-26 03:16 =====
+[03:16:42] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:43]    liste trovate: 2026-12-25 (42 paper), 2026-12-24 (42 paper), 2026-12-23 (50 paper), 2026-12-22 (50 paper), 2026-12-21 (36 paper)
+[03:16:43]    provo 2612.41450 (101 voti, lista del 2026-12-25): RSIBench: Can AI Agents Improve Their Own Harnesses?
+[03:16:43] ✔ Scelta e lettura del paper — 2612.41450 · 101 voti · arxiv-html · 4365 parole utili
+[03:16:43] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:43] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + RSIBench + Experiments + 
+[03:16:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:14]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:22] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:21:23]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:43]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:03] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:22:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:24]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:22:44] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:23:13] ✔ Scheda dei fatti — RSIBench · 3 risultati · 4 termini
+[03:23:14] ▶ Dialogo — puntata #136
+[03:23:17]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:38]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:30:15] ✔ Dialogo — 43 battute, 668 parole
+[03:30:15] ▶ Controlli e correzioni
+[03:30:15]    giro 1: 2 battute da sistemare, 0 problemi generali (668 parole)
+[03:31:12]    giro 2: 2 battute da sistemare, 0 problemi generali (665 parole)
+[03:31:27]    giro 3: 2 battute da sistemare, 0 problemi generali (665 parole)
+[03:31:44] ⚠ [it] dialogo, battuta 22: è la terza battuta di fila della stessa persona: falla dire all'altro conduttore, o uniscila a quella prima
+[03:31:44] ⚠ [it] dialogo, battuta 36: è la terza battuta di fila della stessa persona: falla dire all'altro conduttore, o uniscila a quella prima
+[03:31:44] ✔ Controlli e correzioni — 2 problemi residui
+[03:31:44] ▶ Titolo, descrizione, articolo — titolo
+[03:32:07] ▶ Titolo, descrizione, articolo — descrizione
+[03:32:36]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:32:57]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:33:35] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:33:35]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:34:23]    rivedi articolo: 2 problemi, correggo (giro 1)
+[03:34:45]    rivedi articolo: 1 problemi, correggo (giro 2)
+[03:34:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:35:40]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:36:32]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:36:52]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:37:13] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[03:37:31] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #136 - RSIBench: quando l'IA impara a ri» · articolo 779 parole
+[03:37:32] ▶ Copertina
+[03:37:32] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:37:32]    limite al minuto raggiunto, aspetto 30 secondi
+[03:38:02]    limite al minuto raggiunto, aspetto 30 secondi
+[03:38:32]    limite al minuto raggiunto, aspetto 30 secondi
+[03:39:02] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:39:08] ✔ Copertina — disegnata da Gemini
+[03:39:08] ▶ Voce
+[03:39:08] ▶ Voce — turno 1 di 32 (Arianna)
+[03:39:18]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:39:21] ▶ Voce — turno 2 di 32 (Carlo)
+[03:39:34] ▶ Voce — turno 3 di 32 (Arianna)
+[03:39:48] ▶ Voce — turno 4 di 32 (Carlo)
+[03:40:01] ▶ Voce — turno 5 di 32 (Carlo)
+[03:40:12]    limite al minuto raggiunto, aspetto 47 secondi
+[03:41:02] ▶ Voce — turno 6 di 32 (Arianna)
+[03:41:19] ▶ Voce — turno 7 di 32 (Carlo)
+[03:41:33] ▶ Voce — turno 8 di 32 (Arianna)
+[03:41:48] ▶ Voce — turno 9 di 32 (Carlo)
+[03:42:01] ▶ Voce — turno 10 di 32 (Arianna)
+[03:42:15] ▶ Voce — turno 11 di 32 (Carlo)
+[03:42:28]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:42:51] ▶ Voce — turno 12 di 32 (Arianna)
+[03:43:01] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:43:11]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:43:14] ▶ Voce — turno 13 di 32 (Carlo)
+[03:43:40] ▶ Voce — turno 14 di 32 (Arianna)
+[03:43:52] ▶ Voce — turno 15 di 32 (Carlo)
+[03:44:05] ▶ Voce — turno 16 di 32 (Arianna)
+[03:44:18] ▶ Voce — turno 17 di 32 (Carlo)
+[03:44:30] ▶ Voce — turno 18 di 32 (Arianna)
+[03:44:44] ▶ Voce — turno 19 di 32 (Carlo)
+[03:45:45] ▶ Voce — turno 20 di 32 (Arianna)
+[03:45:58] ▶ Voce — turno 21 di 32 (Carlo)
+[03:46:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:46:29] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:46:39]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:46:42] ▶ Voce — turno 22 di 32 (Arianna)
+[03:46:57] ▶ Voce — turno 23 di 32 (Carlo)
+[03:47:10] ▶ Voce — turno 24 di 32 (Arianna)
+[03:47:24] ▶ Voce — turno 25 di 32 (Carlo)
+[03:47:37] ▶ Voce — turno 26 di 32 (Arianna)
+[03:47:53] ▶ Voce — turno 27 di 32 (Carlo)
+[03:48:06] ▶ Voce — turno 28 di 32 (Arianna)
+[03:48:21] ▶ Voce — turno 29 di 32 (Carlo)
+[03:48:34] ▶ Voce — turno 30 di 32 (Arianna)
+[03:48:48] ▶ Voce — turno 31 di 32 (Carlo)
+[03:49:00] ▶ Voce — turno 32 di 32 (Arianna)
+[03:49:15] ⚠ voce sospetta per Carlo (159 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:49:15] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:49:28] ⚠ voce sospetta per Carlo (176 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:49:28] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:49:41] ⚠ voce sospetta per Carlo (158 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:49:41] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:49:54]    controllo voci: Carlo ~124 Hz, Arianna ~171 Hz, tutto in ordine
+[03:49:54] ✔ Voce — 32 turni, una voce per richiesta + frase finale
+[03:49:54] ▶ Montaggio audio
+[03:50:03] ✔ Montaggio audio — 4.9 minuti in tutto, voce 4.3 minuti, 156 parole al minuto
+[03:50:03] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:50:03] ▶ Consegna su Telegram
+[03:50:09] ✔ Consegna su Telegram — 5 file inviati
+[03:50:10] ▶ Registro e chiusura
+[03:50:10] Richieste al modello di testo: 14
+[03:50:10] memoria video non misurata (nvidia-smi assente)

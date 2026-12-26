@@ -1,0 +1,17 @@
+AI Paper in Pillole #136 - RSIBench: quando l'IA impara a riscrivere da sola le proprie regole
+
+Un agente di intelligenza artificiale sta lavorando alla correzione di un programma, ma incontra un errore imprevisto. Oggi questi sistemi seguono regole rigide scritte dai programmatori umani. Se il programma di controllo presenta dei difetti, l'agente non è in grado di correggerli da solo e continua a commettere gli stessi errori.
+
+I ricercatori hanno creato un sistema per verificare se gli agenti siano capaci di migliorare autonomamente le proprie regole. L'agente esegue alcuni esercizi e analizza le azioni che hanno causato gli sbagli. Poi propone modifiche al codice della sua impalcatura, cioè al programma che gestisce i suoi strumenti e le sue istruzioni. Le modifiche vengono collaudate e mantenute solo se migliorano i risultati. L'agente usa quindi la nuova versione per affrontare compiti del tutto nuovi.
+
+Nel gate di addestramento, il tasso di accettazione delle modifiche è del 22,9 per cento. Questo significa che circa una proposta su quattro si rivela utile e viene conservata. Sui compiti mai visti prima, i modelli ottengono un miglioramento medio di 3,75 punti percentuali, registrando un piccolo ma chiaro progresso generale. Un limite dello studio è che la valutazione si basa su un'unica sequenza di cinque cicli ed è soggetta a variazioni.
+
+Il paper è di Yuxuan Zhang, Haoxiang Cao, Weicheng Gu e altri 59 autori.
+
+Link al paper: https://arxiv.org/abs/2612.41450
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #RSIBench #AgentiIA #AutoMiglioramento #Benchmark

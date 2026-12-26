@@ -1,0 +1,89 @@
+{
+  "nome_breve": "RSIBench",
+  "problema": "Gli agenti di intelligenza artificiale attuali sono limitati dalle istruzioni e dai programmi che regolano il loro funzionamento, definiti a mano dai programmatori. Se questi sistemi di controllo presentano difetti, l'agente non è in grado di correggerli da solo e continua a commettere gli stessi errori.",
+  "idea": "I ricercatori hanno creato un sistema per verificare se gli agenti intelligenza artificiale siano in grado di modificare e migliorare autonomamente il proprio programma di controllo. L'agente propone modifiche alla sua struttura e le conserva solo se dimostrano di aumentare le sue prestazioni nei test.",
+  "come_funziona": [
+    "L'agente esegue compiti di esercizio e analizza le azioni che hanno portato a errori.",
+    "Propone modifiche al codice dell'impalcatura che gestisce i suoi strumenti e i suoi prompt.",
+    "Le modifiche vengono collaudate e accettate solo se migliorano i risultati senza causare gravi peggioramenti.",
+    "L'agente impiega la versione aggiornata del sistema per affrontare nuovi cicli e cercare ulteriori miglioramenti.",
+    "L'impalcatura finale viene messa alla prova su compiti di test del tutto nuovi e mai visti in precedenza."
+  ],
+  "risultati": [
+    {
+      "fatto": "Miglioramento medio ottenuto dai sette modelli analizzati sui compiti di test non visti prima",
+      "numero": "+3.75 pp",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "un piccolo ma chiaro progresso generale nella capacità di risolvere compiti inediti"
+    },
+    {
+      "fatto": "Miglioramento complessivo ottenuto da Claude Opus 5 sui compiti di test non visti prima",
+      "numero": "+8.33 pp",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "un netto passo in avanti nel correggere i propri difetti di funzionamento"
+    },
+    {
+      "fatto": "Tasso di accettazione delle proposte di revisione dell'impalcatura nel gate di addestramento",
+      "numero": "22.9%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "circa una proposta di modifica su quattro si rivela utile e viene conservata"
+    }
+  ],
+  "limiti": [
+    "La valutazione si basa su un'unica sequenza di cinque cicli per ciascuna coppia di modello e dominio, ed è soggetta a variazioni.",
+    "La dimensione contenuta del set di test rende sensibili le misurazioni a piccole variazioni di punteggio.",
+    "Nei test prolungati a 30 cicli le regole rigide sui punteggi bloccano l'accettazione di nuove modifiche."
+  ],
+  "esempio_concreto": "Durante l'esecuzione di un compito di sviluppo software, un agente incontra un errore di versione nel programma Actionlint. Analizzando l'errore, aggiunge una verifica di completamento al proprio sistema che riapre la sessione di lavoro e permette di correggere il problema.",
+  "perche_ti_riguarda": "In futuro gli assistenti virtuali potrebbero essere capaci di riscrivere da soli le proprie regole di funzionamento per risolvere problemi complessi, senza dover attendere che un programmatore aggiorni il loro codice.",
+  "gancio": "Un agente di intelligenza artificiale sta lavorando alla riparazione di un software, ma sbaglia. Invece di fermarsi, riscrive le istruzioni con cui lavora e trova da solo il modo di correggere l'errore.",
+  "termini": [
+    {
+      "termine": "RSIBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Piattaforma di test creata per misurare se gli agenti di intelligenza artificiale riescono a migliorare da soli la propria impalcatura di controllo.",
+      "usa": "termine",
+      "pronuncia": "Erre Esse I Bènch"
+    },
+    {
+      "termine": "Claude Opus 5",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Uno dei modelli di intelligenza artificiale analizzati all'interno dello studio.",
+      "usa": "termine",
+      "pronuncia": "Clòd Òpus Cìnque"
+    },
+    {
+      "termine": "Pi",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'impalcatura di controllo open source che gli agenti possono modificare durante i test.",
+      "usa": "termine",
+      "pronuncia": "Pài"
+    },
+    {
+      "termine": "SWE",
+      "tipo": "sigla",
+      "espansione_inglese": "Software Engineering",
+      "significato": "ingegneria del software",
+      "spiegazione": "L'ambito di compiti che riguarda la scrittura e la correzione di codice informatico.",
+      "usa": "spiegazione",
+      "pronuncia": "esse doppia vu e"
+    }
+  ],
+  "soggetto_immagine": "a robotic arm modifying gears inside a transparent computer frame icon",
+  "hashtag": [
+    "AI",
+    "RSIBench",
+    "AgentiIA",
+    "AutoMiglioramento",
+    "Benchmark"
+  ]
+}
