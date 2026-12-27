@@ -1,0 +1,28 @@
+<p>Chiedi a un programma di intelligenza artificiale di modificare una regola nel tuo videogioco 3D. L&#x27;intelligenza artificiale esegue la modifica alla perfezione. Senza avvisarti, però, fa sparire l&#x27;obiettivo principale dal livello. Al decimo messaggio della conversazione, gli chiedi di modificare la velocità del personaggio principale e la frequenza di tiro dei nemici. Il sistema applica le modifiche richieste, ma cancella silenziosamente le impostazioni create all&#x27;inizio della chat.</p>
+<h2>Quando l&#x27;intelligenza artificiale si dimentica le regole</h2>
+<p>Oggi gli agenti di intelligenza artificiale per la programmazione possono creare videogiochi in tre dimensioni partendo da semplici istruzioni in linguaggio naturale. Il problema nasce quando la conversazione dura a lungo.</p>
+<p>Durante i dialoghi su più turni con l&#x27;utente, l&#x27;aggiunta o la modifica di nuovi requisiti crea spesso problemi inattesi. Ogni nuova richiesta rischia di rompere funzionalità introdotte in precedenza. I test tradizionali spesso non si accorgono di questi guasti invisibili.</p>
+<h2>Un esaminatore con la memoria lunga</h2>
+<p>Gli autori della ricerca hanno ideato una soluzione chiamata 3DGameAgentBench. Con questo termine si indica il sistema di test creato dai ricercatori per valutare gli agenti di programmazione nella creazione di giochi 3D su più turni.</p>
+<p>Il sistema funziona come un collaudatore dotato di una memoria di ferro. Invece di valutare soltanto l&#x27;ultima versione del software, rilegge l&#x27;intera storia delle richieste fatte dall&#x27;utente. In questo modo verifica che le vecchie regole rimangano valide e che i nuovi requisiti vengano integrati correttamente.</p>
+<h2>Come viene valutata l&#x27;intelligenza artificiale</h2>
+<p>Il processo di valutazione segue un percorso preciso in più passaggi.</p>
+<p>Un agente di programmazione riceve il compito di creare e modificare un gioco 3D da eseguire direttamente nel browser. La grafica si appoggia a Three.js, una libreria di programmazione usata per creare e visualizzare grafica 3D all&#x27;interno dei browser web. Il lavoro di sviluppo prosegue attraverso un dialogo che dura da 5 a 11 turni.</p>
+<p>A ogni turno della conversazione, l&#x27;utente aggiunge, modifica o rimuove alcune regole di gioco. 3DGameAgentBench genera automaticamente dei test basati sull&#x27;intera cronologia delle richieste raccolte fino a quel momento.</p>
+<p>Il sistema esegue i controlli all&#x27;interno di Chromium, il motore di navigazione web open source su cui si basano diversi browser moderni. Le verifiche vengono applicate sia alle funzionalità dell&#x27;ultimo turno sia a quelle dei turni precedenti. I punteggi ottenuti in automatico vengono infine confrontati con il giudizio espresso da giocatori umani che provano i giochi alla cieca.</p>
+<h2>Cosa hanno scoperto i ricercatori</h2>
+<p>I ricercatori hanno condotto una serie di misurazioni per capire dove sbagliano i modelli di intelligenza artificiale.</p>
+<p>Un primo controllo ha misurato quanti giochi non mantenevano i vecchi requisiti, nonostante avessero superato con successo i test dell&#x27;ultimo turno. I ricercatori hanno contato 25 casi su 53. Quasi la metà dei giochi che sembravano perfetti all&#x27;ultimo turno nascondeva in realtà la rottura di una regola impostata nei turni precedenti.</p>
+<p>Un altro dato riguarda la corrispondenza tra i punteggi assegnati dai modelli automatici e le preferenze dei giocatori umani. I ricercatori hanno calcolato la correlazione di Spearman, una misura statistica che serve a confrontare due classifiche diverse. Questo indicatore ha raggiunto il valore di 0,891. Significa che i punteggi assegnati dal benchmark automatico rispecchiano quasi perfettamente le valutazioni fornite dalle persone che giocano.</p>
+<p>Per ottenere questi risultati, gli autori hanno eseguito 1.071 test complessivi sulle diverse configurazioni tra turni finali e precedenti. Si tratta di una serie imponente di verifiche per valutare nel dettaglio il comportamento di 25 configurazioni di modelli.</p>
+<h2>I limiti dello studio</h2>
+<p>La ricerca presenta alcune limitazioni dichiarate dagli stessi autori.</p>
+<p>Il campione di regole modificate più di due volte all&#x27;interno della stessa sessione era contenuto. Questa scelta limita la stima generale del tasso di regressione nei dialoghi più lunghi.</p>
+<p>Inoltre, i test valutano le meccaniche in situazioni di gioco preparate in precedenza. Non misurano la frequenza con cui i giocatori le incontrano giocando liberamente.</p>
+<p>Infine, gli agenti avevano accesso al codice precedente o ricevevano promemoria durante la conversazione. Questo elemento rende incerto l&#x27;impatto isolato della sola memoria conversazionale del modello.</p>
+<h2>Cosa cambia per chi lavora con il digitale</h2>
+<p>I risultati di questo studio offrono indicazioni utili per chi sviluppa e utilizza strumenti basati sull&#x27;intelligenza artificiale.</p>
+<p>Questa ricerca aiuta a sviluppare assistenti alla programmazione più affidabili. In futuro questi sistemi saranno in grado di aggiornare software complessi su tua richiesta senza dimenticare o guastare le funzioni create in precedenza.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2612.41291" target="_blank" rel="noopener">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a> — Yuanhang Xiao, Weijia Zhang, Qiyi Wang e altri 90 autori</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

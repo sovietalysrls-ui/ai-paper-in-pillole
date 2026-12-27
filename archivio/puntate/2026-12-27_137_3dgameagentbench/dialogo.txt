@@ -1,0 +1,63 @@
+Carlo: Chiedi a un'intelligenza artificiale di modificare una regola nel tuo videogioco 3D.
+
+Arianna: L'intelligenza artificiale esegue la modifica alla perfezione, ma senza avvisarti fa sparire l'obiettivo principale dal livello.
+
+Carlo: Benvenuti ad AI Paper in Pillole, puntata numero 137. Io sono Carlo.
+
+Arianna: E io sono Arianna. Oggi parliamo di come l'intelligenza artificiale tende a dimenticare le vecchie istruzioni quando le chiediamo di aggiornare un programma.
+
+Carlo: Succede come al ristorante quando chiedi di cambiare il contorno e il cameriere dimentica di portare il piatto principale.
+
+Arianna: Accade la stessa cosa quando interagiamo con gli assistenti di programmazione. Un utente chiede a un programma di intelligenza artificiale di creare un videogioco 3D da giocare nel browser.
+
+Carlo: E poi cosa succede procedendo nella chat?
+
+Arianna: Il dialogo procede per vari turni, da 5 fino a 11 passaggi. Al decimo messaggio di chat, ad esempio, l'utente chiede di modificare la velocità del personaggio e la frequenza di tiro dei nemici.
+
+Carlo: L'assistente modifica la velocità del personaggio come richiesto, ma guasta il meccanismo del tiro o cancella una funzione precedente senza avvisare nessuno.
+
+Arianna: I test tradizionali controllano soltanto l'ultimo messaggio e l'ultima versione del codice. Così non vedono se le vecchie regole del gioco funzionano ancora.
+
+Carlo: Non si accorgono minimamente che il gioco si è rotto strada facendo, passaggio dopo passaggio!
+
+Arianna: Per studiare nel dettaglio questo problema, i ricercatori hanno creato 3DGameAgentBench, un nuovo sistema di test per valutare gli agenti di programmazione.
+
+Carlo: Come funziona esattamente questo nuovo sistema di verifica?
+
+Arianna: Il sistema fa sviluppare all'assistente un gioco 3D per browser attraverso un dialogo diviso in vari turni. A ogni turno, l'utente aggiunge, modifica o rimuove alcune regole di gioco.
+
+Carlo: E il test controlla tutta la storia della conversazione per vedere cosa succede?
+
+Arianna: Ricostruisce l'intera cronologia delle richieste dell'utente. Poi genera ed esegue automaticamente le verifiche sia sulle nuove funzioni sia su quelle create nei turni precedenti.
+
+Carlo: In questo modo scopre subito se l'assistente ha fatto passi indietro ed è incorso in una regressione.
+
+Arianna: I risultati mostrano che 25 giochi su 53 che sembravano perfetti all'ultimo turno nascondevano in realtà la rottura di una regola impostata in precedenza.
+
+Carlo: In pratica, quasi la metà dei giochi apparentemente riusciti nascondeva un errore nelle vecchie istruzioni!
+
+Arianna: I ricercatori hanno eseguito un'imponente serie di test su 25 configurazioni di modelli. I punteggi automatici rispecchiano quasi perfettamente i giudizi espressi dai giocatori che provavano i giochi alla cieca.
+
+Carlo: Questo significa che le verifiche automatiche del sistema rispecchiano quasi perfettamente le valutazioni fornite dalle persone.
+
+Arianna: I numeri precisi e i dettagli tecnici si trovano nell'articolo sul nostro sito e nel paper con il link nella descrizione.
+
+Carlo: Arianna, secondo te quali possono essere i limiti di questo studio?
+
+Arianna: Il campione di regole modificate più di due volte era contenuto, e questo limita la stima generale del tasso di regressione.
+
+Carlo: Inoltre i test valutano le meccaniche in situazioni di gioco preparate e non durante il gioco libero e spontaneo delle persone.
+
+Arianna: E bisogna aggiungere che gli assistenti avevano sempre il codice precedente o dei promemoria a disposizione, rendendo incerto l'impatto isolato della sola memoria conversazionale.
+
+Carlo: Ma perché questo lavoro è importante per noi e come ci riguarda da vicino?
+
+Arianna: Questo lavoro aiuta a sviluppare assistenti alla programmazione molto più affidabili. Saranno in grado di aggiornare software complessi senza guastare le funzioni create in precedenza.
+
+Carlo: Se la puntata vi è piaciuta, lasciateci un like e le 5 stelle sulla vostra piattaforma preferita.
+
+Arianna: Seguite il podcast per non perdere la prossima puntata. Un saluto caloroso a tutti!
+
+Carlo: A domani!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.

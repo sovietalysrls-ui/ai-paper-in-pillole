@@ -1,0 +1,80 @@
+{
+  "nome_breve": "3DGameAgentBench",
+  "problema": "Gli agenti di intelligenza artificiale per la programmazione possono creare giochi 3D da istruzioni in linguaggio naturale. Tuttavia, durante conversazioni su piu turni con l utente, l aggiunta o la modifica di nuovi requisiti rischia di rompere funzionalita introdotte in precedenza senza che i test tradizionali se ne accorgano.",
+  "idea": "Gli autori hanno creato 3DGameAgentBench, un punto di riferimento per testare gli agenti mentre sviluppano giochi 3D per browser attraverso vari turni di conversazione. Il sistema ricostruisce la storia delle richieste dell utente per verificare che i vecchi requisiti rimangano validi e che i nuovi vengano integrati correttamente.",
+  "come_funziona": [
+    "Un agente di programmazione riceve il compito di creare e modificare un gioco 3D in browser attraverso un dialogo di 5-11 turni.",
+    "Ad ogni turno, l utente aggiunge, modifica o rimuove alcune regole di gioco.",
+    "Il benchmark genera automaticamente dei test basati sull intera cronologia delle richieste fino a quel momento.",
+    "Il sistema esegue i test sia sulle funzionalita finali sia su quelle dei turni precedenti per rilevare eventuali regressioni o errori.",
+    "I punteggi ottenuti in automatico vengono confrontati con il giudizio espresso da giocatori umani che provano i giochi alla cieca."
+  ],
+  "risultati": [
+    {
+      "fatto": "Mancato mantenimento di vecchi requisiti tra le versioni che superavano i test dell ultimo turno",
+      "numero": "25 su 53",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Quasi la meta dei giochi che sembravano perfetti all ultimo turno nascondeva in realta la rottura di una regola impostata nei turni precedenti."
+    },
+    {
+      "fatto": "Correlazione di Spearman tra i punteggi automatici dei modelli e le preferenze Elo dei giocatori umani",
+      "numero": "0.891",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "I punteggi assegnati dal benchmark automatico rispecchiano quasi perfettamente le valutazioni fornite dalle persone che giocano."
+    },
+    {
+      "fatto": "Test complessivi eseguiti sulle diverse configurazioni tra turni finali e precedenti",
+      "numero": "1,071",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Una serie imponente di verifiche per valutare nel dettaglio il comportamento di 25 configurazioni di modelli."
+    }
+  ],
+  "limiti": [
+    "Il campione di regole modificate piu di due volte era contenuto, limitando la stima generale del tasso di regressione.",
+    "I test valutano le meccaniche in situazioni di gioco preparate e non la frequenza con cui i giocatori le incontrano giocando liberamente.",
+    "Gli agenti avevano accesso al codice precedente o ricevevano promemoria, rendendo incerto l impatto isolato della sola memoria conversazionale."
+  ],
+  "esempio_concreto": "Un utente chiede a un programma di intelligenza artificiale di creare un videogioco 3D e poi, al decimo messaggio di chat, gli chiede di modificare la velocita del personaggio principale e la frequenza di tiro dei nemici.",
+  "perche_ti_riguarda": "Aiuta a sviluppare assistenti alla programmazione piu affidabili, in grado di aggiornare software complessi su tua richiesta senza dimenticare o guastare le funzioni create in precedenza.",
+  "gancio": "Chiedi a un intelligenza artificiale di modificare una regola nel tuo videogioco 3D. L IA esegue la modifica alla perfezione, ma senza avvisarti fa sparire l obiettivo principale dal livello.",
+  "termini": [
+    {
+      "termine": "3DGameAgentBench",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il sistema di test creato dagli autori per valutare gli agenti di programmazione nella creazione di giochi 3D su piu turni.",
+      "usa": "termine",
+      "pronuncia": "Trì Dì Guéim Éigent Bènch"
+    },
+    {
+      "termine": "Three.js",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una libreria di programmazione usata per creare ed visualizzare grafica 3D all interno dei browser web.",
+      "usa": "termine",
+      "pronuncia": "Trì Géi Ès"
+    },
+    {
+      "termine": "Chromium",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il motore di navigazione web open source su cui si basano diversi browser moderni.",
+      "usa": "termine",
+      "pronuncia": "Cromìum"
+    }
+  ],
+  "soggetto_immagine": "a browser window showing a simple 3D video game level with geometric shapes",
+  "hashtag": [
+    "AI",
+    "3DGameAgentBench",
+    "CodingAgents",
+    "GameDevelopment",
+    "Benchmark"
+  ]
+}

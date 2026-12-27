@@ -1,0 +1,85 @@
+[03:16:44] ===== Avvio 2026-12-27 03:16 =====
+[03:16:45] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:45]    liste trovate: 2026-12-25 (42 paper), 2026-12-24 (42 paper), 2026-12-23 (50 paper), 2026-12-22 (50 paper), 2026-12-21 (36 paper)
+[03:16:45]    provo 2612.41291 (142 voti, lista del 2026-12-25): 3DGameAgentBench: Evaluating Coding Agents under Changing Game Require
+[03:16:45]    (i paper più votati erano già stati usati)
+[03:16:45] ✔ Scelta e lettura del paper — 2612.41291 · 142 voti · arxiv-html · 3178 parole utili
+[03:16:46] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:46] ▶ Scheda dei fatti — pezzo 1 di 1: . Introduction + . The Benchmark: Tasks 
+[03:16:51]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:25]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:47] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:20:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:43]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:07] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:21:24] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:21:57] ✔ Scheda dei fatti — 3DGameAgentBench · 3 risultati · 3 termini
+[03:21:58] ▶ Dialogo — puntata #137
+[03:22:38] ✔ Dialogo — 29 battute, 429 parole
+[03:22:38] ▶ Controlli e correzioni
+[03:22:38]    giro 1: 0 battute da sistemare, 1 problemi generali (429 parole)
+[03:23:12]    giro 2: 3 battute da sistemare, 0 problemi generali (593 parole)
+[03:23:30]    giro 3: nessun problema (580 parole, massimo 736)
+[03:23:30] ✔ Controlli e correzioni — nessun problema residuo
+[03:23:31] ▶ Titolo, descrizione, articolo — titolo
+[03:23:47] ▶ Titolo, descrizione, articolo — descrizione
+[03:23:49]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:26:36] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:27:50]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:29:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:29:53] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #137 - 3DGameAgentBench: quando l'AI mod» · articolo 718 parole
+[03:29:53] ▶ Copertina
+[03:29:53] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:29:53] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:29:59] ✔ Copertina — disegnata da Gemini
+[03:29:59] ▶ Voce
+[03:29:59] ▶ Voce — turno 1 di 31 (Carlo)
+[03:30:09]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:30:12] ▶ Voce — turno 2 di 31 (Arianna)
+[03:30:25] ▶ Voce — turno 3 di 31 (Carlo)
+[03:30:39] ▶ Voce — turno 4 di 31 (Arianna)
+[03:30:52] ▶ Voce — turno 5 di 31 (Carlo)
+[03:31:06] ▶ Voce — turno 6 di 31 (Arianna)
+[03:31:20] ▶ Voce — turno 7 di 31 (Carlo)
+[03:31:33] ▶ Voce — turno 8 di 31 (Arianna)
+[03:31:47] ▶ Voce — turno 9 di 31 (Carlo)
+[03:32:00] ▶ Voce — turno 10 di 31 (Arianna)
+[03:32:14] ▶ Voce — turno 11 di 31 (Carlo)
+[03:32:24] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:32:34]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:32:36] ▶ Voce — turno 12 di 31 (Arianna)
+[03:32:49] ▶ Voce — turno 13 di 31 (Carlo)
+[03:33:01] ▶ Voce — turno 14 di 31 (Arianna)
+[03:33:14] ▶ Voce — turno 15 di 31 (Carlo)
+[03:33:26] ▶ Voce — turno 16 di 31 (Arianna)
+[03:33:39] ▶ Voce — turno 17 di 31 (Carlo)
+[03:33:52] ▶ Voce — turno 18 di 31 (Arianna)
+[03:34:04] ▶ Voce — turno 19 di 31 (Carlo)
+[03:34:17] ▶ Voce — turno 20 di 31 (Arianna)
+[03:34:30] ▶ Voce — turno 21 di 31 (Carlo)
+[03:34:40] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:34:50]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:34:53] ▶ Voce — turno 22 di 31 (Arianna)
+[03:35:07] ▶ Voce — turno 23 di 31 (Carlo)
+[03:35:20] ▶ Voce — turno 24 di 31 (Arianna)
+[03:35:33] ▶ Voce — turno 25 di 31 (Carlo)
+[03:35:47] ▶ Voce — turno 26 di 31 (Arianna)
+[03:36:01] ▶ Voce — turno 27 di 31 (Carlo)
+[03:36:14] ▶ Voce — turno 28 di 31 (Arianna)
+[03:36:28] ▶ Voce — turno 29 di 31 (Carlo)
+[03:36:42] ▶ Voce — turno 30 di 31 (Arianna)
+[03:36:55] ▶ Voce — turno 31 di 31 (Carlo)
+[03:37:10] ⚠ voce sospetta per Carlo (197 Hz, attesa sotto 146 Hz): rifaccio il turno
+[03:37:10] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:23] ⚠ voce sospetta per Carlo (181 Hz, attesa sotto 146 Hz): rifaccio il turno
+[03:37:23] ▶ Voce — rifaccio turno_031_corpo_carlo.wav
+[03:37:35]    controllo voci: Carlo ~122 Hz, Arianna ~171 Hz, tutto in ordine
+[03:37:35] ✔ Voce — 31 turni, una voce per richiesta + frase finale
+[03:37:35] ▶ Montaggio audio
+[03:37:43] ✔ Montaggio audio — 4.5 minuti in tutto, voce 3.8 minuti, 152 parole al minuto
+[03:37:43] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:37:43] ▶ Consegna su Telegram
+[03:37:49] ✔ Consegna su Telegram — 5 file inviati
+[03:37:49] ▶ Registro e chiusura
+[03:37:49] Richieste al modello di testo: 11
+[03:37:49] memoria video non misurata (nvidia-smi assente)

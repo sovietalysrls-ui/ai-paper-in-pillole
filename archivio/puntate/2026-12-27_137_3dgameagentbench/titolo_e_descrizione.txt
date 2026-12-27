@@ -1,0 +1,17 @@
+AI Paper in Pillole #137 - 3DGameAgentBench: quando l'AI modifica un videogioco 3D ma rompe le vecchie regole
+
+Chiedete a un programma di intelligenza artificiale di creare un videogioco 3D. Al decimo messaggio di chat, gli chiedete di cambiare la velocità del personaggio. Il sistema esegue la modifica alla perfezione. Purtroppo, fa anche sparire l'obiettivo principale del livello. L'aggiunta di nuove richieste rischia infatti di rompere le funzionalità create in precedenza. I test di controllo tradizionali spesso non si accorgono di questi errori.
+
+Gli autori della ricerca hanno creato 3DGameAgentBench. Si tratta di un sistema di test per valutare l'intelligenza artificiale mentre sviluppa giochi 3D per il browser web. Lo sviluppo avviene attraverso una conversazione in vari turni. Ad ogni turno l'utente aggiunge, modifica o rimuove alcune regole di gioco. Il sistema ricostruisce la storia di tutti i messaggi inviati. Genera quindi dei controlli automatici per verificare che i vecchi requisiti rimangano validi insieme a quelli nuovi.
+
+In 25 casi su 53 che superavano i controlli dell'ultimo turno, l'intelligenza artificiale aveva rotto una regola impostata prima. In pratica, quasi la metà dei giochi apparentemente perfetti nascondeva il malfunzionamento di una vecchia istruzione. Inoltre, i voti del sistema automatico rispecchiano quasi perfettamente le valutazioni fornite da persone che provano i giochi. Un limite del test riguarda il campione ridotto di regole modificate più di due volte, che limita la stima generale del fenomeno.
+
+Il paper è di Yuanhang Xiao, Weijia Zhang, Qiyi Wang e altri 90 autori, e conta 29 pagine con 16 figure.
+
+Link al paper: https://arxiv.org/abs/2612.41291
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #3DGameAgentBench #CodingAgents #GameDevelopment #Benchmark
