@@ -1,0 +1,13 @@
+{
+  "titolo": "ReSink: come evitare che l'AI ripeta la stessa frase all'infinito",
+  "estratto": "I programmi intelligenti rischiano di incantarsi durante i compiti più lunghi. Un nuovo metodo riparte dalla prima parola per non far perdere il filo. Questo garantisce risposte rapide ed economiche.",
+  "tag": [
+    "AI",
+    "ModelliIbridi",
+    "ReSink",
+    "MemoriaCache",
+    "EfficienzaAI"
+  ],
+  "categoria": "AI Paper in Pillole",
+  "parole": 763
+}

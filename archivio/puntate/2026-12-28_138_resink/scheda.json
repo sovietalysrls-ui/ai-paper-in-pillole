@@ -1,0 +1,85 @@
+{
+  "nome_breve": "ReSink",
+  "problema": "Per non esaurire la memoria durante compiti molto lunghi, i modelli ibridi cancellano i dati vecchi lasciando intatto solo un riassunto interno. Questa pulizia però cancella un ancoraggio invisibile sulla prima parola e fa impazzire il modello, facendolo ripetere all'infinito.",
+  "idea": "Gli studiosi hanno capito che il primo pezzo di frase per creare l'ancoraggio deve essere letto ripartendo da zero. Hanno quindi ideato un trucco che riavvia a zero la memoria solo per la prima parola e la trasmette intatta a tutte le parole successive.",
+  "come_funziona": [
+    "Isola la primissima parola della sequenza che funge da ancoraggio per l'attenzione.",
+    "Elabora questa singola parola azzerando lo stato precedente per ricreare il naturale punto fermo.",
+    "Propaga normalmente la memoria accumulata e lo stato ricorrente a tutti i token successivi.",
+    "Si applica all'istante sui programmi di calcolo già esistenti senza dover riaddestrare il modello."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di volte in cui il modello si blocca a ripetere le stesse parole a vuoto su 24 turni di dialogo continuo.",
+      "numero": "0.0%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Elimina del tutto il rischio che la conversazione finisca in un loop di frasi ripetute."
+    },
+    {
+      "fatto": "Velocità di ripresa dell'elaborazione delle risposte rispetto all'uso della memoria completa di base.",
+      "numero": "964.9x",
+      "prima": "Full-KV",
+      "scala": "",
+      "in_pratica": "Riesce a riattivare le risposte quasi mille volte più rapidamente rispetto a prima."
+    },
+    {
+      "fatto": "Riduzione dello spazio di memoria cache temporanea salvata rispetto al metodo completo classico.",
+      "numero": "911.2x",
+      "prima": "Full-KV",
+      "scala": "",
+      "in_pratica": "Occupa una frazione minuscola della memoria rispetto a prima, quasi mille volte inferiore."
+    },
+    {
+      "fatto": "Aumento del ritardo temporale aggiunto dall'operazione nel flusso di lavoro.",
+      "numero": "0.7%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un impatto sui tempi di attesa praticamente invisibile durante l'uso."
+    }
+  ],
+  "limiti": [
+    "Una memoria fissa da 72 MB non può rimpiazzare del tutto la memoria dettagliata per ritrovare piccoli dettagli casuali in testi smisurati.",
+    "Con alcune tecniche di selezione per i video che tengono già i primi fotogrammi, i punteggi sono leggermente inferiori a metodi specializzati."
+  ],
+  "esempio_concreto": "Quando chiediamo a un assistente di analizzare un'intera conferenza video di due ore, il sistema svuota i fotogrammi passati per non riempire la memoria ma riesce a rispondere senza iniziare a balbettare in loop la stessa frase.",
+  "perche_ti_riguarda": "Rende i servizi di chat e analisi video molto più economici e veloci, evitando che il programma perda il filo o si blocchi quando affronta compiti lunghi.",
+  "gancio": "Quando si cerca di alleggerire la memoria di un modello di intelligenza artificiale per non far bloccare i computer, questo spesso inizia a ripetere la stessa frase all'infinito. Il motivo è la perdita di un minuscolo ancoraggio invisibile proprio sulla prima parola della frase.",
+  "termini": [
+    {
+      "termine": "ReSink",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il metodo proposto dallo studio per ripristinare l'ancoraggio della memoria isolando il primo elemento.",
+      "usa": "termine",
+      "pronuncia": "Ri-Sink"
+    },
+    {
+      "termine": "vLLM",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un diffuso programma utilizzato sui server per far funzionare i modelli linguistici in modo veloce ed efficiente.",
+      "usa": "termine",
+      "pronuncia": "vi elle elle emme"
+    },
+    {
+      "termine": "Mamba-2",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una famiglia di modelli avanzati basati su meccanismi ricorrenti lineari anziché sulla sola attenzione classica.",
+      "usa": "termine",
+      "pronuncia": "Màmba dùe"
+    }
+  ],
+  "soggetto_immagine": "a small anchor resetting a segmented glowing memory ribbon on plain surface",
+  "hashtag": [
+    "AI",
+    "ModelliIbridi",
+    "ReSink",
+    "MemoriaCache",
+    "EfficienzaAI"
+  ]
+}

@@ -1,0 +1,17 @@
+AI Paper in Pillole #138 - ReSink: come evitare che l'AI ripeta la stessa frase all'infinito
+
+Un assistente virtuale deve analizzare una lunghissima conferenza video di due ore. Per non esaurire la memoria del computer, il programma cancella i dati vecchi e conserva solo un breve riassunto. Questa pulizia cancella però un invisibile punto di ancoraggio sulla prima parola. Senza questo riferimento, l'intelligenza artificiale perde il filo e inizia a ripetere la stessa frase all'infinito.
+
+Gli studiosi hanno ideato il metodo ReSink per risolvere questo blocco. Il sistema isola la primissima parola della sequenza per ricreare il naturale punto fermo. La memoria viene riavviata a zero solo per questo singolo elemento. Poi, lo stato accumulato viene trasmesso normalmente a tutte le parole successive. La soluzione si applica all'istante sui programmi di calcolo esistenti senza riaddestrare il modello.
+
+Con questo trucco, il tasso di ripetizioni a vuoto scende allo 0 per cento, eliminando del tutto il rischio che la conversazione finisca in un ciclo continuo. Inoltre, le risposte si riattivano 964,9 volte più rapidamente rispetto all'uso della memoria completa classica. Come limite, una memoria fissa molto piccola non può rimpiazzare del tutto i dati dettagliati per ritrovare piccoli dettagli casuali in testi smisurati.
+
+Il paper è di Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang e Zhuo Cai.
+
+Link al paper: https://arxiv.org/abs/2612.32186
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #ModelliIbridi #ReSink #MemoriaCache #EfficienzaAI
