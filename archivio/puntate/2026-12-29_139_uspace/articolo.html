@@ -1,0 +1,36 @@
+<p>Una persona cammina per una stanza registrando un video con lo smartphone. A un certo punto si gira verso la finestra. L&#x27;armadio e il tavolo non si vedono più nello schermo.</p>
+<p>Se qualcuno le chiedesse dove si trova la sedia vista in precedenza, lei lo saprebbe dire subito. La persona ricorda la forma dello spazio intorno a sé. Capisce dove rimangono gli oggetti anche quando escono dalla vista.</p>
+<p>Per le intelligenze artificiali questo compito è sempre stato difficile. I sistemi che analizzano le riprese video tendono a dimenticare quello che è uscito dall&#x27;inquadratura pochi secondi prima.</p>
+<h2>Due cervelli separati per lo spazio e per le parole</h2>
+<p>Oggi esistono modelli dedicati alla ricostruzione in tre dimensioni. Questi sistemi calcolano la geometria del luogo con buona accuratezza. Tuttavia non sanno ragionare sugli oggetti visibili e non sanno rispondere a una semplice domanda.</p>
+<p>Dall&#x27;altra parte abbiamo i modelli linguistici multimodali. Un modello linguistico multimodale è un&#x27;intelligenza artificiale capace di elaborare sia il testo sia le immagini. Questi sistemi descrivono bene cosa c&#x27;è in una foto. Purtroppo non ricostruiscono bene lo spazio 3D oppure devono usare programmi esterni.</p>
+<p>Inoltre elaborare i singoli fotogrammi in modo separato crea dei problemi. Questa modalità rende difficile capire come si muove la telecamera in un video continuo.</p>
+<h2>Un solo sistema per la geometria e il ragionamento</h2>
+<p>Un gruppo di ricercatori ha creato Uspace. Uspace è un modello nativo che unisce la ricostruzione 3D e il ragionamento spaziale su video in streaming. Con il termine streaming si intende la visione continua di un flusso di dati video mentre vengono registrati.</p>
+<p>Invece di usare software separati, Uspace usa un unico modello linguistico. Si può paragonare a un guidatore esperto. Il guidatore controlla gli specchietti per calcolare le distanze e contemporaneamente decide come rispondere alle domande del passeggero.</p>
+<p>Uspace sfrutta i suoi stati interni per due compiti paralleli. Da una parte stima la profondità e i movimenti della telecamera. Dall&#x27;altra risponde alle domande sull&#x27;ambiente circostante.</p>
+<h2>Come funziona l&#x27;elaborazione del video</h2>
+<p>Il funzionamento del modello si basa su una sequenza diretta di passaggi:</p>
+<ul>
+<li>Il modulo StreamLink collega ogni fotogramma visivo del video ai fotogrammi precedenti. StreamLink è il componente che permette di tracciare la geometria nel tempo.</li>
+<li>I dati visivi elaborati entrano nel modello linguistico multimodale principale.</li>
+<li>Dalle rappresentazioni interne del modello, apposite componenti calcolano la profondità della scena e la posizione della telecamera.</li>
+<li>Il modello sfrutta le stesse informazioni per rispondere a domande spaziali e scegliere il momento adatto per dare la risposta.</li>
+</ul>
+<p>Mentre una persona riprende la stanza con lo smartphone, il sistema lavora in continuo. Calcola gli spostamenti fatti negli ultimi otto secondi. In questo modo indica la direzione di un oggetto che non è più visibile nell&#x27;inquadratura.</p>
+<h2>I numeri emersi dai test</h2>
+<p>I ricercatori hanno valutato le prestazioni del sistema attraverso diversi test quantitativi.</p>
+<p>Il primo test riguarda l&#x27;accuratezza nel tempismo della risposta durante la visione del flusso video. Il sistema deve capire quando possiede informazioni sufficienti prima di parlare. Uspace ha ottenuto un valore del 96,1 per cento. In pratica, più di nove volte su dieci il sistema sceglie il momento esatto in cui ha raccolto abbastanza informazioni per rispondere.</p>
+<p>Un secondo indicatore misura la velocità di calcolo. I ricercatori hanno calcolato il tempo di elaborazione di ciascun fotogramma su una singola scheda grafica. Il risultato è di 33 millisecondi per fotogramma. Significa che l&#x27;intelligenza artificiale analizza ciascun fotogramma in circa un trentesimo di secondo, garantendo un funzionamento in tempo reale.</p>
+<p>Infine, lo studio misura l&#x27;errore di profondità nei video con il test chiamato KITTI. KITTI è un insieme di dati di prova basato su riprese stradali reali. L&#x27;errore misurato sul parametro AbsRel è stato pari a 0,077. Questo parametro non indica un voto massimo, ma serve a confrontare la precisione tra diversi software. Più il numero è basso, minore è l&#x27;errore commesso. Uspace riesce a stimare la profondità meglio di modelli specializzati precedenti.</p>
+<h2>I limiti da considerare</h2>
+<p>Lo studio evidenzia anche alcune limitazioni della tecnologia attuale.</p>
+<p>La stima della posizione relativa diventa meno precisa quando si confrontano punti di vista molto differenti. Se la ripresa cambia angolazione in modo drastico, il sistema rischia di perdere precisione nei calcoli spaziali.</p>
+<p>Il secondo limite riguarda le risorse informatiche. La memoria necessaria al sistema aumenta continuamente man mano che il flusso video si allunga. Le riprese molto lunghe richiedono quindi una gestione della memoria sempre più impegnativa.</p>
+<h2>Cosa cambia per le applicazioni pratiche</h2>
+<p>Questo progresso ha riflessi importanti per chi lavora con l&#x27;innovazione digitale e il commercio.</p>
+<p>In futuro questo approccio permetterà a visori di realtà aumentata e robot di comprendere la geometria dello spazio. I dispositivi potranno rispondere alle domande degli utenti usando un unico software integrato e veloce.</p>
+<p>Un visore usato in un punto vendita o un robot in un magazzino sapranno dove si trovano i prodotti non visibili. L&#x27;operatore potrà chiedere indicazioni e ottenere una risposta immediata basata sulla mappa tridimensionale dell&#x27;ambiente.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2612.41456" target="_blank" rel="noopener">One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</a> — Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang e Xiang Bai</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

@@ -1,0 +1,17 @@
+AI Paper in Pillole #139 - Uspace: come l'AI misura lo spazio 3D e risponde a domande in tempo reale
+
+Una persona riprende una stanza camminando con lo smartphone. Durante il movimento, alcuni oggetti escono dalla ripresa. I modelli di intelligenza artificiale dedicati alla ricostruzione tridimensionale calcolano la geometria dello spazio. Essi però non sanno ragionare sugli oggetti. I classici modelli visivi comprendono le immagini, ma non capiscono bene la profondità o il movimento continuo.
+
+La nuova soluzione Uspace unifica la ricostruzione tridimensionale e il ragionamento visivo in un unico modello linguistico. Un componente chiamato StreamLink collega ogni fotogramma visivo a quelli precedenti. I dati elaborati entrano nel modello principale. Dalle sue rappresentazioni interne, il sistema calcola la profondità dello spazio e la posizione della telecamera. Allo stesso tempo, sfrutta queste informazioni per rispondere a domande sugli oggetti usciti dall'inquadratura.
+
+Il sistema individua il momento esatto per dare la risposta con un'accuratezza del 96,1 per cento. Più di nove volte su dieci sceglie l'istante giusto in cui ha abbastanza informazioni. Inoltre elabora ciascun fotogramma in 33 ms, garantendo un'analisi in tempo reale. Un limite emerge quando si confrontano punti di vista molto differenti. In quel caso la stima della posizione relativa diventa meno precisa.
+
+Il paper è di Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang e Xiang Bai.
+
+Link al paper: https://arxiv.org/abs/2612.41456
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #Ricostruzione3D #VisioneArtificiale #RagionamentoSpaziale #VideoStreaming

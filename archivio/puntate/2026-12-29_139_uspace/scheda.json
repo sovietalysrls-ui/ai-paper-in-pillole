@@ -1,0 +1,85 @@
+{
+  "nome_breve": "Uspace",
+  "problema": "I modelli dedicati alla ricostruzione 3D calcolano la geometria ma non sanno ragionare sugli oggetti, mentre i modelli multimodali classici non ricostruiscono bene lo spazio 3D o usano moduli esterni. Inoltre, elaborare i fotogramma separatamente rende difficile capire il movimento in un video continuo.",
+  "idea": "Uspace è un unico modello linguistico multimodale che ricostruisce lo spazio 3D e risponde a domande in tempo reale sul video. Utilizza i suoi stati interni sia per stimare profondità e movimenti della telecamera, sia per capire quando ha abbastanza dati per rispondere.",
+  "come_funziona": [
+    "Il modulo StreamLink collega ogni fotogramma visivo del video ai fotogrammi precedenti.",
+    "I dati visivi elaborati entrano nel modello linguistico multimodale principale.",
+    "Dalle rappresentazioni interne del modello, apposite testate calcolano la profondità e la posizione della telecamera.",
+    "Il modello sfrutta le stesse informazioni per rispondere a domande spaziali e scegliere il momento adatto per dare la risposta."
+  ],
+  "risultati": [
+    {
+      "fatto": "Accuratezza nel tempismo della risposta durante la visione del flusso video",
+      "numero": "96.1%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Più di nove volte su dieci il sistema sceglie il momento esatto in cui ha raccolto abbastanza informazioni per rispondere."
+    },
+    {
+      "fatto": "Tempo di elaborazione di ciascun fotogramma in streaming su singola GPU",
+      "numero": "33 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Analizza ciascun fotogramma in circa un trentesimo di secondo, garantendo un'elaborazione in tempo reale."
+    },
+    {
+      "fatto": "Stima della posizione della telecamera su Co3Dv2",
+      "numero": "75.8 AUC@30",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Raggiunge la stessa precisione dei modelli dedicati alla ricostruzione in streaming."
+    },
+    {
+      "fatto": "Errore di profondità video AbsRel su KITTI",
+      "numero": "0.077",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a stimare la profondità meglio di modelli specializzati precedenti."
+    }
+  ],
+  "limiti": [
+    "La stima della posizione relativa diventa meno precisa quando si confrontano punti di vista molto differenti.",
+    "La memoria necessaria aumenta continuamente man mano che il flusso video si allunga."
+  ],
+  "esempio_concreto": "Mentre una persona riprende una stanza camminando con lo smartphone, il sistema calcola gli spostamenti fatti negli ultimi otto secondi e indica la direzione di un oggetto che non è più visibile nell'inquadratura.",
+  "perche_ti_riguarda": "In futuro permetterà a visori di realtà aumentata e robot di capire la geometria dello spazio e rispondere alle nostre domande usando un unico software integrato e veloce.",
+  "gancio": "Un'intelligenza artificiale riesce ora a capire dove si trovano gli oggetti usciti dalla ripresa e a calcolare i propri movimenti in tempo reale mentre guarda un video.",
+  "termini": [
+    {
+      "termine": "Uspace",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modello nativo che unisce la ricostruzione 3D e il ragionamento spaziale su video in streaming.",
+      "usa": "termine",
+      "pronuncia": "Iùspeis"
+    },
+    {
+      "termine": "StreamLink",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Componente che collega i fotogrammi attuali con quelli passati per tracciare la geometria nel tempo.",
+      "usa": "termine",
+      "pronuncia": "Strìm Link"
+    },
+    {
+      "termine": "CUT3R",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Modello di riferimento per la ricostruzione 3D da flusso video usato nei confronti.",
+      "usa": "termine",
+      "pronuncia": "Càt Trì Erre"
+    }
+  ],
+  "soggetto_immagine": "a video camera symbol with depth lines and a spatial grid around it",
+  "hashtag": [
+    "AI",
+    "Ricostruzione3D",
+    "VisioneArtificiale",
+    "RagionamentoSpaziale",
+    "VideoStreaming"
+  ]
+}
