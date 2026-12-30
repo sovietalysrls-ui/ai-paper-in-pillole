@@ -108,16 +108,22 @@ def annunci_dal_web(cfg, avanz, giorni):
              "generationConfig": {"temperature": 0.1}}
     chiavi = Chiavi(avanz, "Gemini ricerca")
     modelli = [cfg["gemini_testo"]["modello"]] + list(cfg["gemini_testo"].get("modelli_riserva", []))
-    for modello in modelli:
-        try:
-            d = chiama(chiavi, f"{BASE}/models/{modello}:generateContent", corpo, avanz)
-            testo = "".join(p.get("text", "") for p in
-                            ((d.get("candidates") or [{}])[0].get("content", {}).get("parts", [])))
-            voci = json.loads(estrai_json(testo) or "[]")
+    voci = None
+    # La ricerca web gratuita ha un limite basso: se tutti i modelli dicono "troppe
+    # richieste" con la chiave gratuita, si riprova con la chiave a pagamento.
+    for giro in range(2):
+        for modello in modelli:
+            try:
+                d = chiama(chiavi, f"{BASE}/models/{modello}:generateContent", corpo, avanz, tentativi=2)
+                testo = "".join(p.get("text", "") for p in
+                                ((d.get("candidates") or [{}])[0].get("content", {}).get("parts", [])))
+                voci = json.loads(estrai_json(testo) or "[]")
+                break
+            except Exception as e:     # un modello che non risponde non ferma la news
+                avanz.avviso(f"ricerca web con {modello} (chiave {chiavi.tipo}) non riuscita ({str(e)[:120]})")
+        if voci is not None or not chiavi.passa_alla_prossima("ricerca web: limite della chiave gratuita"):
             break
-        except Exception as e:     # un modello che non risponde non ferma la news
-            avanz.avviso(f"ricerca web con {modello} non riuscita ({str(e)[:150]})")
-    else:
+    if voci is None:
         return []
     buone = []
     for v in voci if isinstance(voci, list) else []:
