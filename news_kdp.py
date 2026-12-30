@@ -89,6 +89,32 @@ def avvisi_pagina_aiuto(avanz):
     return voci
 
 
+def leggi_lista_json(testo):
+    """Legge una lista JSON anche se il modello aggiunge testo o scrive gli
+    oggetti uno dopo l'altro senza parentesi quadre."""
+    t = testo.strip()
+    a, b = t.find("["), t.rfind("]")
+    if a != -1 and b > a:
+        try:
+            v = json.loads(t[a:b + 1])
+            if isinstance(v, list):
+                return v
+        except ValueError:
+            pass
+    dec, voci, i = json.JSONDecoder(), [], 0
+    while True:
+        i = t.find("{", i)
+        if i == -1:
+            return voci
+        try:
+            obj, fine = dec.raw_decode(t, i)
+            if isinstance(obj, dict):
+                voci.append(obj)
+            i = fine
+        except ValueError:
+            i += 1
+
+
 def annunci_dal_web(cfg, avanz, giorni):
     """Annunci ufficiali degli ultimi giorni, trovati con la ricerca web di Gemini."""
     oggi = dt.date.today()
@@ -107,6 +133,9 @@ def annunci_dal_web(cfg, avanz, giorni):
              "tools": [{"google_search": {}}],
              "generationConfig": {"temperature": 0.1}}
     chiavi = Chiavi(avanz, "Gemini ricerca")
+    # Con la chiave gratuita la ricerca web risponde sempre "troppe richieste":
+    # si parte direttamente da quella a pagamento, se c'è (costa pochi centesimi).
+    chiavi.passa_alla_prossima("la ricerca web gratuita ha un limite troppo basso")
     modelli = [cfg["gemini_testo"]["modello"]] + list(cfg["gemini_testo"].get("modelli_riserva", []))
     voci = None
     # La ricerca web gratuita ha un limite basso: se tutti i modelli dicono "troppe
@@ -117,7 +146,7 @@ def annunci_dal_web(cfg, avanz, giorni):
                 d = chiama(chiavi, f"{BASE}/models/{modello}:generateContent", corpo, avanz, tentativi=2)
                 testo = "".join(p.get("text", "") for p in
                                 ((d.get("candidates") or [{}])[0].get("content", {}).get("parts", [])))
-                voci = json.loads(estrai_json(testo) or "[]")
+                voci = leggi_lista_json(testo)
                 break
             except Exception as e:     # un modello che non risponde non ferma la news
                 avanz.avviso(f"ricerca web con {modello} (chiave {chiavi.tipo}) non riuscita ({str(e)[:120]})")
