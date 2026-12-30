@@ -2,7 +2,7 @@
 /**
  * Plugin Name: AI Paper in Pillole - Importa articoli
  * Description: Il sito va a prendere da solo gli articoli del podcast su GitHub e li pubblica. Serve perché il firewall di Tophost blocca i server di GitHub quando sono loro a cercare il sito.
- * Version: 1.5.3
+ * Version: 1.5.4
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Author: Sovietaly SRLS

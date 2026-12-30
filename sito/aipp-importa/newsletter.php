@@ -16,9 +16,9 @@
  * - le immagini sono le copertine del sito, uguali per tutti (nessun codice personale);
  * - ogni mail ha il link per disiscriversi con un clic e l'intestazione
  *   List-Unsubscribe (Gmail e Apple Mail mostrano il pulsante "Annulla iscrizione");
- * - chi si disiscrive non riceve più nulla: il plugin lo segna come disiscritto
- *   in Noptin e tiene solo un'impronta cifrata (hash) dell'indirizzo per non
- *   scrivergli più, senza conservare l'indirizzo in chiaro.
+ * - chi si disiscrive non riceve più nulla: il plugin CANCELLA il suo indirizzo
+ *   da Noptin e tiene solo un'impronta cifrata (hash) dell'indirizzo per non
+ *   scrivergli più per errore, senza conservare l'indirizzo in chiaro.
  */
 
 if (!defined('ABSPATH')) {
@@ -230,6 +230,19 @@ function aipp_nl_html($gruppi, $link_disiscrizione) {
 /*  Iscritti e disiscrizione                                           */
 /* ------------------------------------------------------------------ */
 
+/** Impronte dei disiscritti => momento della disiscrizione (accetta anche il vecchio formato a elenco). */
+function aipp_nl_esclusi($o) {
+    $out = array();
+    foreach ((array) $o['disiscritti'] as $k => $v) {
+        if (is_int($k)) {
+            $out[$v] = 0;        // vecchio formato: solo l'impronta
+        } else {
+            $out[$k] = (int) $v;
+        }
+    }
+    return $out;
+}
+
 function aipp_nl_impronta($email) {
     return hash('sha256', strtolower(trim($email)));
 }
@@ -242,24 +255,43 @@ function aipp_nl_iscritti() {
         return array();
     }
     $colonne = $wpdb->get_col("SHOW COLUMNS FROM `$tabella`", 0);
+    $data = in_array('date_created', $colonne, true) ? 'date_created' : "''";
     if (in_array('status', $colonne, true)) {
-        $righe = $wpdb->get_col("SELECT email FROM `$tabella` WHERE status = 'subscribed'");
+        $righe = $wpdb->get_results("SELECT email, $data AS creato FROM `$tabella` WHERE status = 'subscribed'");
     } elseif (in_array('active', $colonne, true)) {
         $dove = "active = 0";
         if (in_array('confirmed', $colonne, true)) {
             $dove .= " AND confirmed = 1";   // solo chi ha confermato con la doppia conferma
         }
-        $righe = $wpdb->get_col("SELECT email FROM `$tabella` WHERE $dove");
+        $righe = $wpdb->get_results("SELECT email, $data AS creato FROM `$tabella` WHERE $dove");
     } else {
         return array();
     }
     $o = aipp_nl_opzioni();
-    $esclusi = array_flip($o['disiscritti']);
+    $esclusi = aipp_nl_esclusi($o);
+    $cambiato = false;
     $buoni = array();
-    foreach ($righe as $email) {
-        if (is_email($email) && !isset($esclusi[aipp_nl_impronta($email)])) {
-            $buoni[strtolower($email)] = $email;
+    foreach ($righe as $r) {
+        $email = $r->email;
+        if (!is_email($email)) {
+            continue;
         }
+        $h = aipp_nl_impronta($email);
+        if (isset($esclusi[$h])) {
+            // Si è iscritto di nuovo DOPO la disiscrizione: torna a riceverla.
+            $creato = $r->creato ? strtotime(get_gmt_from_date($r->creato) . ' UTC') : 0;
+            if ($creato && $creato > $esclusi[$h]) {
+                unset($esclusi[$h]);
+                $cambiato = true;
+            } else {
+                continue;
+            }
+        }
+        $buoni[strtolower($email)] = $email;
+    }
+    if ($cambiato) {
+        $o['disiscritti'] = $esclusi;
+        aipp_nl_salva($o);
     }
     return array_values($buoni);
 }
@@ -306,18 +338,24 @@ function aipp_nl_disiscrivi($email) {
     global $wpdb;
     $o = aipp_nl_opzioni();
     $h = aipp_nl_impronta($email);
-    if (!in_array($h, $o['disiscritti'], true)) {
-        $o['disiscritti'][] = $h;
-        aipp_nl_salva($o);
-    }
+    $o['disiscritti'] = aipp_nl_esclusi($o);
+    $o['disiscritti'][$h] = time();   // quando si è disiscritto
+    aipp_nl_salva($o);
+    // L'indirizzo viene CANCELLATO da Noptin (iscritto e suoi dati aggiuntivi),
+    // non solo segnato come disiscritto. Resta solo l'impronta cifrata qui sopra.
     $tabella = $wpdb->prefix . 'noptin_subscribers';
     if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $tabella)) === $tabella) {
-        $colonne = $wpdb->get_col("SHOW COLUMNS FROM `$tabella`", 0);
-        if (in_array('status', $colonne, true)) {
-            $wpdb->update($tabella, array('status' => 'unsubscribed'), array('email' => $email));
-        } elseif (in_array('active', $colonne, true)) {
-            $wpdb->update($tabella, array('active' => 1), array('email' => $email));
+        $ids = $wpdb->get_col($wpdb->prepare("SELECT id FROM `$tabella` WHERE email = %s", $email));
+        foreach ($ids as $id) {
+            if (function_exists('delete_noptin_subscriber')) {
+                delete_noptin_subscriber((int) $id);   // funzione di Noptin, se c'è
+            }
+            $meta = $wpdb->prefix . 'noptin_subscriber_meta';
+            if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $meta)) === $meta) {
+                $wpdb->delete($meta, array('noptin_subscriber_id' => (int) $id));
+            }
         }
+        $wpdb->delete($tabella, array('email' => $email));
     }
     aipp_nl_log('una persona si è disiscritta');
 }
@@ -470,7 +508,7 @@ function aipp_nl_pagina() {
             <li><strong>Notizie nella mail:</strong> quante notizie entrano (di base 5). Si sceglie una notizia per rubrica a giro, seguendo l'ordine delle rubriche, la più recente di ognuna. In fondo c'è il pulsante per leggere tutte le altre sul sito.</li>
             <li><strong>Ordine delle rubriche:</strong> quali rubriche hanno la precedenza quando si scelgono le notizie.</li>
             <li><strong>Iscritti:</strong> li gestisce Noptin. Ricevono la mail solo quelli che hanno confermato l'iscrizione.</li>
-            <li><strong>Disiscrizione:</strong> automatica con un clic dal link in fondo alla mail. Chi si disiscrive non riceve più nulla.</li>
+            <li><strong>Disiscrizione:</strong> automatica con un clic dal link in fondo alla mail. L'indirizzo viene cancellato da Noptin; resta solo un'impronta cifrata (non leggibile) per non scrivergli più. Se quella persona si iscrive di nuovo dal modulo, torna a ricevere la newsletter.</li>
             <li><strong>Tracciamento:</strong> nessuno. Niente pixel, niente link di conteggio. Controlla che anche Noptin e SMTP2GO abbiano il tracciamento di aperture e clic spento.</li>
         </ul>
     </div>
