@@ -62,12 +62,8 @@ RUBRICHE = {
                             "per chi è utile davvero (e per chi no). Prezzo esatto in euro o dollari come nella "
                             "fonte. Mai tono promozionale, niente aggettivi entusiasti."),
         "temi": ["finestra strumento", "codice programma", "grafico risultati", "onde audio"],
-        "tavolozze": [
-            {"fondo": "#0E2A2F", "griglia": "#173E45", "linee": "#3DDC97", "accento": "#D4FFE9"},
-            {"fondo": "#16213E", "griglia": "#22315A", "linee": "#4CC9F0", "accento": "#DDF6FF"},
-            {"fondo": "#1F1B2E", "griglia": "#2D2843", "linee": "#A78BFA", "accento": "#EFE7FF"},
-            {"fondo": "#102A1E", "griglia": "#1A3E2D", "linee": "#9BE564", "accento": "#EEFFDD"},
-        ],
+        # Colore fisso della rubrica: verde acqua su fondo quasi nero
+        "tavolozze": [{"fondo": "#07181A", "griglia": "#0F2A2D", "linee": "#22E6C1", "accento": "#C8FFF3"}],
     },
     "creator": {
         "nome": "Creator economy",
@@ -96,12 +92,8 @@ RUBRICHE = {
                             "o vendi online. Chi scrive pubblica libri su Amazon KDP e vende online: il punto di vista "
                             "è quello di chi questi cambiamenti li subisce, ma senza inventare esperienze personali."),
         "temi": ["rete connessioni", "documento testo", "grafico risultati", "strati dati"],
-        "tavolozze": [
-            {"fondo": "#2B1331", "griglia": "#3D1C46", "linee": "#FF6B9A", "accento": "#FFE0EB"},
-            {"fondo": "#2E1A0E", "griglia": "#422716", "linee": "#FF8C42", "accento": "#FFE6D1"},
-            {"fondo": "#14213D", "griglia": "#1E2F55", "linee": "#FCA311", "accento": "#FFF0CC"},
-            {"fondo": "#231942", "griglia": "#322459", "linee": "#E0AAFF", "accento": "#F7EAFF"},
-        ],
+        # Colore fisso della rubrica: magenta su fondo quasi nero
+        "tavolozze": [{"fondo": "#1A0816", "griglia": "#2C1026", "linee": "#FF3FA4", "accento": "#FFD0EA"}],
     },
 }
 

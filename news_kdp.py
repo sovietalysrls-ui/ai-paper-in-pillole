@@ -41,14 +41,10 @@ CATEGORIA = "Amazon KDP"
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
         "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 
-# Colori delle copertine: stesso stile, una tavolozza diversa ogni settimana.
+# Colori delle copertine: ogni rubrica ha il suo colore fisso; cambia solo il disegno.
 TAVOLOZZE = [
-    {"fondo": "#14213D", "griglia": "#1E2F55", "linee": "#FF9900", "accento": "#FFE0B0"},
-    {"fondo": "#0F2E2A", "griglia": "#18443E", "linee": "#FFB347", "accento": "#FFF0D0"},
-    {"fondo": "#2A1438", "griglia": "#3C1F50", "linee": "#FF9F43", "accento": "#FFE4C4"},
-    {"fondo": "#1B1B1B", "griglia": "#2A2A2A", "linee": "#FFA41C", "accento": "#FFF3D6"},
-    {"fondo": "#0B2545", "griglia": "#13355F", "linee": "#F7B32B", "accento": "#FFF1C7"},
-    {"fondo": "#3A1C14", "griglia": "#4E2A1F", "linee": "#FFC15E", "accento": "#FFF5DC"},
+    # Amazon KDP: ambra su fondo quasi nero caldo (colore fisso della rubrica)
+    {"fondo": "#17110A", "griglia": "#2A1F12", "linee": "#FFB000", "accento": "#FFE7A8"},
 ]
 
 
