@@ -1,0 +1,98 @@
+[12:24:43] ===== Avvio 2026-12-30 12:24 =====
+[12:24:44] ▶ Raccolta — fonti USA
+[12:24:44]    Product Hunt: 28 voci
+[12:24:45]    GitHub Trending: 16 voci
+[12:24:45]    The Verge: 10 voci
+[12:24:45]    Ars Technica: 11 voci
+[12:24:46]    Publishers Weekly: 0 voci
+[12:24:47]    Good e-Reader: 5 voci
+[12:24:47]    TechCrunch: 18 voci
+[12:24:49]    Alliance of Independent Authors: 2 voci
+[12:24:49]    The Verge: 10 voci
+[12:24:49] ✔ Raccolta — 90 notizie nuove da valutare
+[12:24:51] ▶ Scelta — Gemini sceglie le notizie vere
+[12:25:34]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:25:59]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:26:19] ⚠ Gemini testo: finite le richieste di oggi per gemini-3.8-flash (chiave gratuita), passo a gemini-3.7-flash
+[12:26:50] ✔ Scelta — 4 da verificare
+[12:26:51] ▶ Verifica e scrittura — regole di pubblicazione
+[12:26:51] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:27:41] ⚠ verifica con gemini-3.8-flash: risposta non leggibile (STOP) «{"pubblicabile": true, "motivo": "Spotify ha annunciato ufficialmente il 15 dicembre 2026 la nuova Insights Suite per la piattaforma Spotify for Authors, fornendo nuovi strumenti di analisi e attribuz»
+[12:28:32] ⚠ verifica con gemini-3.7-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Entrambe le notizie sono state confermate da canali ufficiali: Spotify ha annunciato il lancio della Insights Suite il 15 dicembre 2026 su Spotify for Au»
+[12:28:48] ⚠ verifica con gemini-3.6-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "L'annuncio della 'Insights Suite' per Spotify for Authors è stato ufficialmente pubblicato sul portale ufficiale di Spotify (authors.spotify.com) a metà »
+[12:29:03] ⚠ verifica con gemini-3.5-flash: risposta non leggibile (STOP) «{
+  "pubblicabile": true,
+  "motivo": "Verified through Spotify for Authors' official announcement and platform documentation confirming the release of the Insights Suite.",
+  "cosa_cambia": "Spotify »
+[12:29:03]    verifica non riuscita, riprovo domani: News Summary: Spotify for Authors Launches Insights Suite; Barnes and 
+[12:29:03] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:29:16] ⚠ verifica con gemini-3.8-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Il lancio di Ideogram Canvas è confermato sia dalla pagina ufficiale e dai canali di Ideogram sia da Product Hunt e testate indipendenti, con dettagli co»
+[12:29:33] ⚠ verifica con gemini-3.7-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Il tool è stato verificato sia tramite la pagina ufficiale di Ideogram sia tramite Product Hunt e testate indipendenti di settore, con dettagli completi »
+[12:29:49] ⚠ verifica con gemini-3.6-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Notizia ampiamente verificata sia tramite la pagina ufficiale di Ideogram che su fonti indipendenti come Product Hunt.",
+  "cosa_fa": "Ideogram Canvas è »
+[12:30:07] ⚠ verifica con gemini-3.5-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Notizia ampiamente verificata sia tramite la pagina ufficiale del prodotto su Ideogram sia tramite il lancio su Product Hunt e analisi di terze parti.",
+»
+[12:30:07]    verifica non riuscita, riprovo domani: Ideogram Canvas
+[12:30:07] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:30:23] ⚠ verifica con gemini-3.8-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Notizia verificata: Telegram ha rilasciato TinyASR, una libreria e famiglia di modelli speech-to-text on-device leggeri, confermata tramite la pagina uff»
+[12:30:46] ⚠ verifica con gemini-3.7-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Notizia verificata tramite il repository ufficiale Hugging Face di Telegram e molteplici fonti di settore indipendenti.",
+  "cosa_fa": "TinyASR è una lib»
+[12:31:01] ⚠ verifica con gemini-3.6-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Informazioni completamente verificate tramite la pagina ufficiale del modello su Hugging Face/GitHub e fonti indipendenti.",
+  "cosa_fa": "TinyASR è un m»
+[12:31:13] ⚠ verifica con gemini-3.5-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Notizia verificata tramite fonte ufficiale (repository GitHub e Hugging Face di Telegram) e fonti d'informazione indipendenti.",
+  "cosa_fa": "Libreria o»
+[12:31:13]    verifica non riuscita, riprovo domani: TinyASR by Telegram
+[12:31:13] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:31:25] ⚠ verifica con gemini-3.8-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "",
+  "cosa_fa": "È una raccolta open source di oltre 50 playbook e 'skill' (file SKILL.md) per agenti AI e ambienti di sviluppo assistiti come Claude Cod»
+[12:31:36] ⚠ verifica con gemini-3.7-flash: risposta non leggibile (STOP) «{
+  "pubblicabile": true,
+  "motivo": "Il tool è reale, verificato tramite il repository GitHub ufficiale dell'autore (Corey Haines) e la documentazione del progetto.",
+  "cosa_fa": "È una raccolta op»
+[12:31:50] ⚠ verifica con gemini-3.6-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Informazioni verificate tramite la repository ufficiale GitHub e la documentazione ufficiale del progetto.",
+  "cosa_fa": "È una libreria open source con»
+[12:32:05] ⚠ verifica con gemini-3.5-flash: risposta non leggibile (STOP) «```json
+{
+  "pubblicabile": true,
+  "motivo": "Tutti i dati sul funzionamento, il prezzo (open source) e il target d'uso sono stati verificati tramite il repository ufficiale GitHub, il sito del proge»
+[12:32:05]    verifica non riuscita, riprovo domani: coreyhaines31/marketingskills
+[12:32:05] ✔ Verifica e scrittura — 0 articoli
+[12:32:06] ▶ Salvataggio — archivio
+[12:32:06] ✔ Salvataggio — pronto per il sito
+[12:32:06] ===== Finito in 7 minuti =====
