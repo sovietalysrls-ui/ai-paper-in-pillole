@@ -27,6 +27,7 @@ if (!defined('ABSPATH')) {
 
 const AIPP_NL_OPZIONI = 'aipp_newsletter';
 const AIPP_NL_EVENTO = 'aipp_newsletter_controllo';
+const AIPP_NL_PROVA = 'prova-disiscrizione@example.invalid';  // indirizzo finto per provare il link
 
 function aipp_nl_opzioni() {
     $o = get_option(AIPP_NL_OPZIONI, array());
@@ -284,6 +285,15 @@ add_action('init', function () {
     if (!$email || !is_email($email) || !hash_equals(aipp_nl_token($email), $token)) {
         wp_die('Link di disiscrizione non valido.', 'Newsletter', array('response' => 400));
     }
+    if (strtolower($email) === AIPP_NL_PROVA) {
+        // Prova dal pannello: il link funziona, ma non si tocca nessun iscritto.
+        aipp_nl_log('prova della disiscrizione riuscita (' . ($_SERVER['REQUEST_METHOD'] === 'POST' ? 'pulsante del programma di posta' : 'link nella mail') . ')');
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            status_header(200);
+            exit;
+        }
+        wp_die('Prova riuscita: il link di disiscrizione funziona. (Era un indirizzo di prova: nessuno è stato disiscritto.)', 'Newsletter', array('response' => 200));
+    }
     aipp_nl_disiscrivi($email);
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {   // List-Unsubscribe-Post: risposta senza pagina
         status_header(200);
@@ -444,6 +454,9 @@ function aipp_nl_pagina() {
             <h2>Anteprima</h2>
             <iframe srcdoc="<?php echo esc_attr($anteprima); ?>" style="width:100%;max-width:700px;height:800px;border:1px solid #ccc;background:#fff"></iframe>
         <?php endif; ?>
+        <h2>Prova della disiscrizione</h2>
+        <p>Apri questo link: è identico a quello delle mail, ma per un indirizzo finto. Deve comparire «Prova riuscita» e sotto, in «Ultimi invii», la riga «prova della disiscrizione riuscita».</p>
+        <p><a class="button" target="_blank" href="<?php echo esc_url(aipp_nl_link_disiscrizione(AIPP_NL_PROVA)); ?>">Prova il link di disiscrizione</a></p>
         <h2>Ultimi invii</h2>
         <ul><?php foreach ((array) $o['registro'] as $r) { echo '<li>' . esc_html($r) . '</li>'; } ?></ul>
 
