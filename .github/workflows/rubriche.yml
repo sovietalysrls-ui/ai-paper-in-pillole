@@ -1,0 +1,62 @@
+# Rubriche quotidiane «Strumenti utili» e «Creator economy» per andreamanini.it.
+# Raccolta notturna dalle fonti USA, al massimo 2 articoli in totale, solo se
+# superano le regole di pubblicazione. Salva in archivio/rubriche/: il plugin
+# del sito li va a prendere da lì.
+
+name: Rubriche
+
+on:
+  schedule:
+    # 03:07 UTC = 04:07 in Italia d'inverno (05:07 d'estate)
+    - cron: "7 3 * * *"
+  workflow_dispatch:
+    inputs:
+      ore:
+        description: "Quante ore indietro guardare nelle fonti"
+        required: false
+        default: "30"
+      solo:
+        description: "Solo una rubrica (strumenti o creator). Vuoto = tutte e due"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rubriche
+  cancel-in-progress: false
+
+jobs:
+  rubriche:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Prepara gli articoli
+        env:
+          TZ: Europe/Rome
+          GEMINI_API_KEY_GRATIS: ${{ secrets.GEMINI_API_KEY_GRATIS }}
+          GEMINI_API_KEY_PAGAMENTO: ${{ secrets.GEMINI_API_KEY_PAGAMENTO }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--ore ${{ inputs.ore || '30' }}"
+          if [ -n "${{ inputs.solo }}" ]; then ARGS="$ARGS --solo ${{ inputs.solo }}"; fi
+          python rubriche.py $ARGS
+      - name: Salva nel repository (il sito li prende da qui)
+        if: always()
+        run: |
+          git config user.name "AI Paper in Pillole"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f archivio/rubriche || exit 0
+          git diff --cached --quiet && { echo "Niente da salvare"; exit 0; }
+          git commit -q -m "Rubriche: $(TZ=Europe/Rome date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: AI Paper in Pillole - Importa articoli
  * Description: Il sito va a prendere da solo gli articoli del podcast su GitHub e li pubblica. Serve perché il firewall di Tophost blocca i server di GitHub quando sono loro a cercare il sito.
- * Version: 1.3.0
+ * Version: 1.4.0
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Author: Sovietaly SRLS
@@ -34,6 +34,7 @@ if (!defined('ABSPATH')) {
 const AIPP_OPZIONI = 'aipp_importa';
 const AIPP_EVENTO = 'aipp_importa_evento';
 const AIPP_INTERVALLI = array(1, 2, 3, 4, 6, 8, 12, 24);
+const AIPP_CARTELLE_BASE = "archivio/puntate\narchivio/news-kdp\narchivio/rubriche/strumenti\narchivio/rubriche/creator";
 const AIPP_MAX_IMMAGINE = 10485760; // 10 MB
 
 function aipp_opzioni() {
@@ -44,7 +45,7 @@ function aipp_opzioni() {
         'stato' => 'publish',
         'ora_inizio' => '04:00',
         'ogni_ore' => 6,
-        'cartelle' => "archivio/puntate\narchivio/news-kdp",
+        'cartelle' => '',
         'registro' => array(),
     ));
 }
@@ -190,9 +191,10 @@ function aipp_github($metodo, $percorso, $corpo = null, $grezzo = false) {
 function aipp_basi() {
     $o = aipp_opzioni();
     $basi = array();
-    foreach (preg_split('/[\r\n,]+/', (string) $o['cartelle']) as $b) {
+    // Le rubriche standard ci sono sempre; nel riquadro si possono aggiungere altre cartelle.
+    foreach (preg_split('/[\r\n,]+/', AIPP_CARTELLE_BASE . "\n" . (string) $o['cartelle']) as $b) {
         $b = trim($b, " /");
-        if ($b !== '' && preg_match('#^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$#', $b) && strpos($b, '..') === false) {
+        if ($b !== '' && !in_array($b, $basi, true) && preg_match('#^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$#', $b) && strpos($b, '..') === false) {
             $basi[] = $b;
         }
     }
@@ -491,7 +493,7 @@ function aipp_pagina() {
                 </td></tr>
                 <tr><th scope="row"><label for="aipp_cartelle">Rubriche da importare</label></th><td>
                     <textarea id="aipp_cartelle" name="cartelle" rows="3" class="large-text code"><?php echo esc_textarea($o['cartelle']); ?></textarea>
-                    <p class="description">Una cartella del repository per riga. archivio/puntate = podcast, archivio/news-kdp = news Amazon KDP.</p>
+                    <p class="description">Una cartella del repository per riga. Podcast, news KDP, Strumenti utili e Creator economy sono sempre incluse. Qui puoi aggiungere altre cartelle, una per riga.</p>
                 </td></tr>
                 <tr><th scope="row"><label for="aipp_stato">Articoli</label></th><td>
                     <select id="aipp_stato" name="stato">

@@ -9,6 +9,8 @@ on:
   schedule:
     # Lunedì 05:07 UTC = 06:07 in Italia d'inverno (07:07 d'estate)
     - cron: "7 5 * * 1"
+    # Controllo extra a metà mese: Amazon annuncia il fondo Kindle+ del mese prima
+    - cron: "7 5 16 * *"
   workflow_dispatch:
     inputs:
       giorni:
