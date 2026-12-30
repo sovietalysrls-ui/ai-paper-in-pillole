@@ -1,0 +1,32 @@
+{
+  "titolo": "Spotify lancia Insights Suite: nuovi dati per chi pubblica audiolibri",
+  "estratto": "Spotify introduce una dashboard gratuita con dati demografici e link di tracciamento per gli audiolibri. Ecco cosa cambia per gli autori e come usare le nuove funzioni.",
+  "categoria": "Creator economy",
+  "tag": [
+    "Spotify",
+    "audiolibri",
+    "self publishing",
+    "marketing editoriale",
+    "creator economy"
+  ],
+  "notizia": {
+    "fonte": "Alliance of Independent Authors",
+    "titolo": "News Summary: Spotify for Authors Launches Insights Suite; Barnes and Noble Press Stays Down Until Mid-January",
+    "url": "https://selfpublishingadvice.org/spotify-for-authors-launches-insights-suite/",
+    "data": "2026-12-29",
+    "riassunto": "I will endeavor to spend New Year’s Eve reflecting on the key turns the news has taken during the year, but it is fair to say that 2026 belonged in large part to audio. And in keeping with that, today begins with more announcements from Spotify. The post News Summary: Spotify for Authors Launches Insights Suite; Barnes and Noble Press Stays Down Until Mid-January appeared first on The Self-Publishing Advice Center ."
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "Spotify ha annunciato ufficialmente il lancio della 'Insights Suite' per Spotify for Authors con post di presentazione, landing page dedicata e documentazione di supporto.",
+    "cosa_cambia": "Spotify introduce per autori ed editori di audiolibri la 'Insights Suite', una dashboard analitica self-service gratuita suddivisa in tre sezioni: Performance, Discovery e Audience. I creatori ottengono dati demografici di prima parte aggiornati quotidianamente per singolo titolo e per l'intero catalogo (fasce d'età, genere, localizzazione geografica e principali città una volta raggiunta una soglia minima di ascoltatori), oltre agli interessi del pubblico (categorie di podcast preferite e altri autori seguiti). Viene inoltre introdotta la funzione 'Trackable Links', che consente di creare link personalizzati per monitorare l'efficacia delle campagne promozionali esterne lungo una finestra di attribuzione di 14 giorni, tracciando clic, pre-save e 'ascoltatori fidelizzati' (chi supera i 10 minuti di riproduzione).",
+    "da_quando": "15 dicembre 2026",
+    "cosa_fare": "Gli autori self-published e gli editori devono accedere alla propria dashboard su authors.spotify.com e selezionare la voce 'Analytics'. Da lì possono consultare i tab Performance, Discovery e Audience, esportare i report in CSV e generare specifici 'Trackable Links' nella sezione Discovery per monitorare le conversioni di ciascun canale promozionale (newsletter, social o inserzioni pubblicitarie). Gli autori rappresentati da un editore devono verificare con il proprio publisher che siano stati abilitati i permessi di accesso ad 'Analytics Insights' o 'Audience Analytics'.",
+    "fatti": "On December 15, 2026, Spotify officially rolled out its new Insights Suite within the Spotify for Authors platform. The suite provides publishers and self-published authors with self-serve first-party data and marketing intelligence across three core sections: Performance, Discovery, and Audience. Performance metrics track total listeners past 60 seconds and total hours listened, with daily updates and CSV export options. The Audience section displays detailed demographic breakdowns, including age, gender, geographic location, top cities, top authors enjoyed by listeners, and favorite podcast genres once a title meets minimum listener thresholds. A key addition is Trackable Links, which allows creators to build custom promotional URLs and measure conversion funnels with a 14-day attribution window. Through these links, authors can track off-platform marketing success from initial clicks and pre-saves to engaged listeners who listen for more than 10 minutes. Spotify clarified that these consumption metrics are intended for promotional intelligence and are distinct from official royalty statements.",
+    "fonte_ufficiale": "https://authors.spotify.com",
+    "fonti": [
+      "https://authors.spotify.com",
+      "https://selfpublishingadvice.org/spotify-for-authors-launches-insights-suite/"
+    ]
+  }
+}

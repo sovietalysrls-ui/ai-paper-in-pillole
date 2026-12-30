@@ -1,0 +1,32 @@
+{
+  "titolo": "Ideogram lancia Canvas per creare flussi di lavoro visivi con l'intelligenza artificiale",
+  "estratto": "Ideogram ha presentato Canvas, uno spazio visivo che permette di collegare diversi modelli di intelligenza artificiale. Ecco come funziona, quanto costa e a chi serve.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "ideogram",
+    "intelligenza artificiale",
+    "canvas",
+    "grafica",
+    "strumenti digitali"
+  ],
+  "notizia": {
+    "fonte": "Product Hunt",
+    "titolo": "Ideogram Canvas",
+    "url": "https://www.producthunt.com/products/ideogram",
+    "data": "2026-12-29",
+    "riassunto": "Build reusable AI workflows for image, video and 3D Discussion | Link"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "Tutte le informazioni sono confermate sia dal sito ufficiale di Ideogram sia da fonti indipendenti.",
+    "cosa_fa": "Ideogram Canvas è uno spazio di lavoro visivo basato su nodi (infinite canvas) che consente di collegare modelli di intelligenza artificiale per testo, immagini, video e 3D in un unico flusso di lavoro continuo e riutilizzabile. Permette di combinare modelli proprietari di Ideogram (come Ideogram 4.6) con modelli di terze parti (tra cui Gemini, Claude, Kling, Seedance, Wan e Tripo), generare varianti in batch (ad esempio modificando lingua, formato o ambientazione) e tracciare l'intero processo creativo.",
+    "prezzo": "Non richiede necessariamente un abbonamento: funziona con un sistema di crediti pay-as-you-go al costo di 0,01 $ per credito, con pacchetti ricaricabili a partire da 10 $. Sono inoltre disponibili abbonamenti mensili/annuali (come il piano Plus a 20 $/mese, o 16 $/mese con fatturazione annuale, che include 2.400 crediti al mese).",
+    "per_chi": "Designer, agenzie creative, marketer e team di produzione visiva che devono realizzare campagne su larga scala, prototipi e asset multivariante (per canali, lingue o formati diversi) senza dover ricominciare da zero con singoli prompt sparsi.",
+    "fatti": "Ideogram launched the new Ideogram Canvas on December 23, 2026, transitioning from simple single-prompt image generation into a full multi-modal node-based workflow environment. The platform allows users to chain text, image, video, and 3D models on an infinite canvas where changes to an early node automatically cascade through subsequent steps. It supports both Ideogram's native models, such as Ideogram 4.6, and external foundation models including Claude, Gemini, Kling 4.0, Seedance 2.5, and Tripo. Users can construct combinatorial workflows to generate batches, such as turning a single ad prompt into dozens of regional and format-specific variants. Access does not require a subscription, as pay-as-you-go credit packages start at $10 with credits priced at $0.01 each. Ideogram also offers subscription tiers such as Plus for $20 per month ($16 billed annually) providing 2,400 monthly credits and private generation options.",
+    "fonte_ufficiale": "https://ideogram.ai/tools/canvas/",
+    "fonti": [
+      "https://www.producthunt.com/products/ideogram",
+      "https://dynamicbusiness.com/featured/ideogram-canvas-for-visual-workflows.html"
+    ]
+  }
+}
