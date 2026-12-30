@@ -2,7 +2,7 @@
 /**
  * Plugin Name: AI Paper in Pillole - Importa articoli
  * Description: Il sito va a prendere da solo gli articoli del podcast su GitHub e li pubblica. Serve perché il firewall di Tophost blocca i server di GitHub quando sono loro a cercare il sito.
- * Version: 1.2.0
+ * Version: 1.3.0
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Author: Sovietaly SRLS
@@ -44,6 +44,7 @@ function aipp_opzioni() {
         'stato' => 'publish',
         'ora_inizio' => '04:00',
         'ogni_ore' => 6,
+        'cartelle' => "archivio/puntate\narchivio/news-kdp",
         'registro' => array(),
     ));
 }
@@ -185,8 +186,25 @@ function aipp_github($metodo, $percorso, $corpo = null, $grezzo = false) {
     return $grezzo ? $testo : json_decode($testo, true);
 }
 
-function aipp_file($cartella, $nome, $grezzo = true) {
-    return aipp_github('GET', '/contents/archivio/puntate/' . rawurlencode($cartella) . '/' . rawurlencode($nome) . '?ref=main', null, $grezzo);
+/** Le cartelle dell'archivio da controllare: puntate del podcast, news KDP, ... */
+function aipp_basi() {
+    $o = aipp_opzioni();
+    $basi = array();
+    foreach (preg_split('/[\r\n,]+/', (string) $o['cartelle']) as $b) {
+        $b = trim($b, " /");
+        if ($b !== '' && preg_match('#^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$#', $b) && strpos($b, '..') === false) {
+            $basi[] = $b;
+        }
+    }
+    return $basi ? $basi : array('archivio/puntate');
+}
+
+function aipp_percorso($base) {
+    return implode('/', array_map('rawurlencode', explode('/', $base)));
+}
+
+function aipp_file($cartella, $nome, $grezzo = true, $base = 'archivio/puntate') {
+    return aipp_github('GET', '/contents/' . aipp_percorso($base) . '/' . rawurlencode($cartella) . '/' . rawurlencode($nome) . '?ref=main', null, $grezzo);
 }
 
 /* ------------------------------------------------------------------ */
@@ -207,20 +225,24 @@ function aipp_importa() {
     $righe = array();
     $ora = wp_date('d/m H:i');
     try {
-        $elenco = aipp_github('GET', '/contents/archivio/puntate?ref=main');
-        if (is_wp_error($elenco)) {
-            $righe[] = "$ora · " . $elenco->get_error_message();
-            return $righe;
-        }
-        $cartelle = array();
-        foreach ((array) $elenco as $voce) {
-            if (isset($voce['type'], $voce['name']) && $voce['type'] === 'dir' && aipp_cartella_valida($voce['name'])) {
-                $cartelle[] = $voce['name'];
+        foreach (aipp_basi() as $base) {
+            $elenco = aipp_github('GET', '/contents/' . aipp_percorso($base) . '?ref=main');
+            if (is_wp_error($elenco)) {
+                if ($elenco->get_error_data() !== 404) {
+                    $righe[] = "$ora · $base: " . $elenco->get_error_message();
+                }
+                continue;
             }
-        }
-        sort($cartelle);
-        foreach (array_slice($cartelle, -5) as $c) {
-            $righe = array_merge($righe, aipp_importa_cartella($c, $ora));
+            $cartelle = array();
+            foreach ((array) $elenco as $voce) {
+                if (isset($voce['type'], $voce['name']) && $voce['type'] === 'dir' && aipp_cartella_valida($voce['name'])) {
+                    $cartelle[] = $voce['name'];
+                }
+            }
+            sort($cartelle);
+            foreach (array_slice($cartelle, -5) as $c) {
+                $righe = array_merge($righe, aipp_importa_cartella($c, $ora, $base));
+            }
         }
         if (!$righe) {
             $righe[] = "$ora · controllo fatto, niente di nuovo";
@@ -232,22 +254,22 @@ function aipp_importa() {
     return $righe;
 }
 
-function aipp_importa_cartella($c, $ora) {
+function aipp_importa_cartella($c, $ora, $base = 'archivio/puntate') {
     // Già pubblicato (dalla catena notturna o da questo plugin)?
-    $wpjson = aipp_file($c, 'wordpress.json', false);
+    $wpjson = aipp_file($c, 'wordpress.json', false, $base);
     if (!is_wp_error($wpjson)) {
         return array();
     }
     if ($wpjson->get_error_data() !== 404) {
         return array("$ora · $c: " . $wpjson->get_error_message());
     }
-    $html = aipp_file($c, 'articolo.html');
+    $html = aipp_file($c, 'articolo.html', true, $base);
     if (is_wp_error($html)) {
         return $html->get_error_data() === 404 ? array() : array("$ora · $c: " . $html->get_error_message());
     }
     // Il testo viene sempre ripulito: restano solo i tag ammessi negli articoli.
     $html = wp_kses_post($html);
-    $meta = aipp_file($c, 'articolo_meta.json');
+    $meta = aipp_file($c, 'articolo_meta.json', true, $base);
     $meta = is_wp_error($meta) ? array() : json_decode($meta, true);
     $meta = is_array($meta) ? $meta : array();
     $titolo = sanitize_text_field(isset($meta['titolo']) ? $meta['titolo'] : $c);
@@ -263,7 +285,7 @@ function aipp_importa_cartella($c, $ora) {
 
     // Chiave anti-doppione: il codice arXiv, come fa la catena notturna.
     $chiave = preg_match('#arxiv\.org/abs/([\w.]+)#', $html, $m) ? $m[1] : $titolo;
-    $id = aipp_trova($chiave, $c);
+    $id = aipp_trova($chiave, $base === 'archivio/puntate' ? $c : "$base/$c");
     $esisteva = (bool) $id;
     $o = aipp_opzioni();
 
@@ -282,12 +304,12 @@ function aipp_importa_cartella($c, $ora) {
             'post_status' => $o['stato'] === 'draft' ? 'draft' : 'publish',
             'post_category' => $id_cat ? array($id_cat) : array(),
             'tags_input' => $tag,
-            'meta_input' => array('_aipp_cartella' => $c),
+            'meta_input' => array('_aipp_cartella' => ($base === 'archivio/puntate' ? $c : "$base/$c")),
         ), true);
         if (is_wp_error($id)) {
             return array("$ora · $c: articolo non creato: " . $id->get_error_message());
         }
-        $foto = aipp_copertina($c, $id, $titolo);
+        $foto = aipp_copertina($c, $id, $titolo, $base);
     } elseif ($o['stato'] === 'publish' && get_post_status($id) === 'draft') {
         wp_update_post(array('ID' => $id, 'post_status' => 'publish'));
     }
@@ -300,7 +322,7 @@ function aipp_importa_cartella($c, $ora) {
         'esisteva' => $esisteva,
         'da' => 'plugin del sito',
     );
-    $scritto = aipp_github('PUT', '/contents/archivio/puntate/' . rawurlencode($c) . '/wordpress.json', array(
+    $scritto = aipp_github('PUT', '/contents/' . aipp_percorso($base) . '/' . rawurlencode($c) . '/wordpress.json', array(
         'message' => "Archivio: articolo pubblicato dal sito ($c)",
         'content' => base64_encode(wp_json_encode($esito, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n"),
         'branch' => 'main',
@@ -331,8 +353,8 @@ function aipp_trova($chiave, $cartella) {
 }
 
 /** Restituisce '' se tutto bene, altrimenti il motivo per cui manca l'immagine. */
-function aipp_copertina($c, $id_post, $titolo) {
-    $dati = aipp_file($c, 'copertina.jpg');
+function aipp_copertina($c, $id_post, $titolo, $base = 'archivio/puntate') {
+    $dati = aipp_file($c, 'copertina.jpg', true, $base);
     if (is_wp_error($dati)) {
         return $dati->get_error_message();
     }
@@ -411,6 +433,9 @@ function aipp_pagina() {
             } else {
                 $errori[] = 'Ora di partenza non valida.';
             }
+            if (isset($_POST['cartelle'])) {
+                $o['cartelle'] = sanitize_textarea_field(wp_unslash($_POST['cartelle']));
+            }
             $ogni = isset($_POST['ogni_ore']) ? (int) $_POST['ogni_ore'] : 0;
             if (in_array($ogni, AIPP_INTERVALLI, true)) {
                 $o['ogni_ore'] = $ogni;
@@ -463,6 +488,10 @@ function aipp_pagina() {
                 </td></tr>
                 <tr><th scope="row"><label for="aipp_repo">Repository</label></th><td>
                     <input type="text" id="aipp_repo" name="repo" class="regular-text" value="<?php echo esc_attr($o['repo']); ?>">
+                </td></tr>
+                <tr><th scope="row"><label for="aipp_cartelle">Rubriche da importare</label></th><td>
+                    <textarea id="aipp_cartelle" name="cartelle" rows="3" class="large-text code"><?php echo esc_textarea($o['cartelle']); ?></textarea>
+                    <p class="description">Una cartella del repository per riga. archivio/puntate = podcast, archivio/news-kdp = news Amazon KDP.</p>
                 </td></tr>
                 <tr><th scope="row"><label for="aipp_stato">Articoli</label></th><td>
                     <select id="aipp_stato" name="stato">

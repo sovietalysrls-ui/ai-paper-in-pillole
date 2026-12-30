@@ -1,0 +1,55 @@
+# News settimanale «Amazon KDP» per andreamanini.it.
+# Prepara la news e la salva in archivio/news-kdp/. Il plugin del sito la va
+# a prendere da lì (il sito blocca i server di GitHub, quindi GitHub non pubblica).
+# Dura pochi minuti. Se non ci sono novità ufficiali, non esce niente.
+
+name: News KDP
+
+on:
+  schedule:
+    # Lunedì 05:07 UTC = 06:07 in Italia d'inverno (07:07 d'estate)
+    - cron: "7 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      giorni:
+        description: "Quanti giorni indietro guardare"
+        required: false
+        default: "8"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-kdp
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Prepara la news
+        env:
+          TZ: Europe/Rome
+          GEMINI_API_KEY_GRATIS: ${{ secrets.GEMINI_API_KEY_GRATIS }}
+          GEMINI_API_KEY_PAGAMENTO: ${{ secrets.GEMINI_API_KEY_PAGAMENTO }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python news_kdp.py --giorni "${{ inputs.giorni || '8' }}"
+      - name: Salva nel repository (il sito la prende da qui)
+        if: always()
+        run: |
+          git config user.name "AI Paper in Pillole"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f archivio/news-kdp || exit 0
+          git diff --cached --quiet && { echo "Niente da salvare"; exit 0; }
+          git commit -q -m "News KDP: $(TZ=Europe/Rome date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
