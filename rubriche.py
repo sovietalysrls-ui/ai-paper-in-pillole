@@ -79,11 +79,14 @@ RUBRICHE = {
             ("Alliance of Independent Authors", "rss", "https://selfpublishingadvice.org/feed/"),
             ("The Verge", "rss", "https://www.theverge.com/rss/index.xml"),
         ],
-        "cosa": ("cambiamenti delle piattaforme dove creator, autori ed editori pubblicano e guadagnano: royalty e "
-                 "pagamenti su Amazon KDP, Kobo, Spotify, YouTube, TikTok, Substack; nuove funzioni di "
-                 "monetizzazione; cambi di algoritmo e visibilità; regole su contenuti AI, copyright, trasparenza; "
-                 "aperture o chiusure di programmi e mercati; strumenti per vendere online e Amazon Ads. "
-                 "NO gossip, NO notizie su singoli creator famosi, NO finanza delle aziende."),
+        "cosa": ("cambiamenti delle piattaforme dove creator, autori ed editori pubblicano e guadagnano, TRANNE "
+                 "Amazon (KDP, Kindle, Audible, Amazon Ads hanno già la loro rubrica «Amazon KDP»): royalty e "
+                 "pagamenti su Kobo, Apple Books, Google Play Libri, Spotify, YouTube, TikTok, Instagram, Substack, "
+                 "Patreon, Etsy, Shopify; nuove funzioni di monetizzazione; cambi di algoritmo e visibilità; regole "
+                 "su contenuti AI, copyright, trasparenza; aperture o chiusure di programmi e mercati. "
+                 "NO notizie su Amazon, NO gossip, NO notizie su singoli creator famosi, NO finanza delle aziende."),
+        # Le notizie su Amazon vanno solo nella rubrica settimanale «Amazon KDP».
+        "escludi": r"\b(amazon|kdp|kindle|audible|acx)\b",
         "verifica": ("Verify on the web this platform news. Find the platform's official announcement (primary source, "
                      "required). Say what changes, from when (date), and what a creator, author or seller must do in "
                      "practice. Secondary sources only for context. If there is no official announcement, set "
@@ -320,7 +323,10 @@ def main():
             visti[k] = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             visti[k] = {}
+        escludi = RUBRICHE[k].get("escludi")
         for v in raccogli(RUBRICHE[k], a.ore, avanz):
+            if escludi and re.search(escludi, f"{v['titolo']} {v['riassunto']}", re.I):
+                continue
             ck = chiave(v["titolo"])
             if ck in visti[k] or v["url"] in {x.get("url") for x in visti[k].values()}:
                 continue
