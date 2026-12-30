@@ -1,0 +1,70 @@
+{
+  "titolo": "Kindle Unlimited diventa Kindle+: arrivano gli audiolibri nell'abbonamento e novità per le traduzioni KDP",
+  "estratto": "Questo mese Amazon trasforma Kindle Unlimited in Kindle+ includendo gli audiolibri, apre la traduzione automatica tra lingue europee e aggiorna il tracciamento delle vendite pubblicitarie.",
+  "categoria": "Amazon KDP",
+  "tag": [
+    "Amazon KDP",
+    "Kindle+",
+    "Kindle Translate",
+    "Amazon Ads",
+    "Self-publishing"
+  ],
+  "novita": [
+    {
+      "titolo": "Prior Months' Royalties Report now show Kindle+ and Audible royalties",
+      "data": "",
+      "riassunto": "Kindle+ earnings (pages read and listened) now appear in the Kindle+ Royalties column of your Prior Months' Royalties report . All royalties from audiobooks with virtual voice on Audible, including Audible Plus (previously in KENP), now appear in the Audible Royalties column. Learn more",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    },
+    {
+      "titolo": "Kindle Unlimited is now Kindle+, KDP audiobooks now included",
+      "data": "",
+      "riassunto": "Kindle Unlimited is now Kindle+. Audiobooks, including KDP audiobooks with virtual voice as well as ACX Audiobooks that are now eligible to be enrolled in KDP Select, are now included in the Kindle+ subscription for customers on Amazon.com. For more information, visit KDP Select , Royalties in Kindle+ , and KDP Report",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    },
+    {
+      "titolo": "Set up pre-orders up to 18 months in advance",
+      "data": "",
+      "riassunto": "Now with more flexibility, including the ability to postpone your release date twice, for a total of up to 6 months beyond your original release date. Learn about eBook pre-orders",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    },
+    {
+      "titolo": "Amazon.in Kindle eBook and Subscription Programs Update",
+      "data": "2026-12-01",
+      "riassunto": "Starting December 1, 2026, readers in India can purchase Kindle eBooks on Amazon.com using their existing Amazon accounts. Amazon announced that Kindle eBook sales on Amazon.in, as well as Kindle Unlimited and Prime Reading programs in India, will permanently end after February 26, 2027. Customer libraries will retain previously purchased eBooks, and accrued royalties from sales in India will continue to be paid as normal.",
+      "url": "https://www.kdpcommunity.com/s/article/Amazon-in-Kindle-eBook-and-Subscription-Programs-Update",
+      "fonte": "annuncio ufficiale"
+    },
+    {
+      "titolo": "Translations between non-English languages are now available",
+      "data": "2026-12-02",
+      "riassunto": "Amazon updated the invite-only Kindle Translate beta to support direct translations from non-English source eBooks. Eligible authors can generate publication-ready translations between German, French (France), Italian, Portuguese (Brazil), and Spanish (Spain). After submitting translations via the KDP Bookshelf, titles typically take up to 72 hours to become live across Amazon stores.",
+      "url": "https://www.kdpcommunity.com/s/article/Translations-between-non-English-languages-are-now-available",
+      "fonte": "annuncio ufficiale"
+    },
+    {
+      "titolo": "Kindle Direct Publishing Will Wight Giveaway",
+      "data": "2026-12-02",
+      "riassunto": "Amazon KDP announced an official Instagram sweepstakes running from December 2 to December 6, 2026, open to legal residents of the 50 United States and the District of Columbia aged 18 and older. One winner selected around December 7, 2026 receives a Kindle Paperwhite device, a case, and five eBooks from Will Wight's Last Horizon series. The total approximate retail value (ARV) of the prize package is $200.00.",
+      "url": "https://www.kdpcommunity.com/s/article/Kindle-Direct-Publishing-Will-Wight-Giveaway",
+      "fonte": "annuncio ufficiale"
+    },
+    {
+      "titolo": "Amazon Author Notes: Now in Beta",
+      "data": "2026-12-07",
+      "riassunto": "Amazon introduced Author Notes on Kindle in beta, allowing authors to attach commentaries, background details, and insights directly to passages in their books. The feature is initially available to readers in the United States using the Kindle iOS app who purchase or borrow the title. Once an author publishes five or more notes on a book, eligible readers and followers may receive an email or Kindle app notification.",
+      "url": "https://www.kdpcommunity.com/s/article/Amazon-Author-Notes-Now-in-Beta",
+      "fonte": "annuncio ufficiale"
+    },
+    {
+      "titolo": "Attribution for authors now includes your full catalog",
+      "data": "2026-12-10",
+      "riassunto": "Amazon Ads announced that starting January 1, 2027, author halo attribution will be incorporated into standard metrics for traditionally published and KDP authors. Sponsored Products, Sponsored Brands, and Sponsored Display campaigns will get attribution credit for purchases, sales, ROAS, and KENP reads across all titles claimed in Author Central. The halo attribution applies to conversions occurring on or after January 1, 2027 across eBooks, paperbacks, and hardcovers.",
+      "url": "https://advertising.amazon.com/resources/whats-new/author-halo",
+      "fonte": "annuncio ufficiale"
+    }
+  ]
+}
