@@ -224,9 +224,11 @@ def verifica(cfg, avanz, rub, voce):
             obj = leggi_lista_json(testo)
             if obj and isinstance(obj[0], dict):
                 return obj[0]
+            motivo = (d.get("candidates") or [{}])[0].get("finishReason", "")
+            avanz.avviso(f"verifica con {modello}: risposta non leggibile ({motivo}) «{testo[:200]}»")
         except Exception as e:
             avanz.avviso(f"verifica con {modello} non riuscita ({str(e)[:120]})")
-    return {"pubblicabile": False, "motivo": "verifica non riuscita"}
+    return {"pubblicabile": False, "motivo": "verifica non riuscita", "tecnico": True}
 
 
 def regola_rispettata(chiave_rub, v):
@@ -331,6 +333,10 @@ def main():
         rub = RUBRICHE[k]
         ver = verifica(cfg, avanz, rub, voce)
         ok, perche = regola_rispettata(k, ver)
+        if ver.get("tecnico"):
+            # Errore tecnico, non giudizio sulla notizia: si riprova la notte dopo.
+            avanz.scrivi(f"   verifica non riuscita, riprovo domani: {voce['titolo'][:70]}")
+            continue
         visti[k][chiave(voce["titolo"])] = {"titolo": voce["titolo"], "url": voce["url"], "visto": oggi,
                                             "esito": "pubblicata" if ok else f"scartata: {perche}"}
         if not ok:
