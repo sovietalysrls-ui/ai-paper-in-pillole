@@ -1,0 +1,44 @@
+[10:57:48] ===== Avvio 2026-12-30 10:57 =====
+[10:57:48] ▶ Raccolta novità — pagina di aiuto KDP e annunci ufficiali
+[10:57:49]    limite al minuto raggiunto, aspetto 30 secondi
+[10:58:19]    limite al minuto raggiunto, aspetto 30 secondi
+[10:58:49]    limite al minuto raggiunto, aspetto 30 secondi
+[10:59:19] ⚠ ricerca web con gemini-3.8-flash non riuscita (429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information)
+[10:59:20]    limite al minuto raggiunto, aspetto 30 secondi
+[10:59:50]    limite al minuto raggiunto, aspetto 30 secondi
+[11:00:20]    limite al minuto raggiunto, aspetto 30 secondi
+[11:00:50] ⚠ ricerca web con gemini-3.7-flash non riuscita (429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information)
+[11:00:50]    limite al minuto raggiunto, aspetto 30 secondi
+[11:01:20]    limite al minuto raggiunto, aspetto 30 secondi
+[11:01:50]    limite al minuto raggiunto, aspetto 30 secondi
+[11:02:20] ⚠ ricerca web con gemini-3.6-flash non riuscita (429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information)
+[11:02:20]    limite al minuto raggiunto, aspetto 30 secondi
+[11:02:50]    limite al minuto raggiunto, aspetto 30 secondi
+[11:03:21]    limite al minuto raggiunto, aspetto 30 secondi
+[11:03:51] ⚠ ricerca web con gemini-3.5-flash non riuscita (429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information)
+[11:03:51] ✔ Raccolta novità — 3 novità nuove
+[11:03:51] ▶ Scrittura — Gemini scrive la news in italiano
+[11:09:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:09:27]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:09:47] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[11:09:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:10:07]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:10:27] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[11:11:36] ✔ Scrittura — Kindle Unlimited diventa Kindle+ e include gli audiolibri
+[11:11:36] ▶ Copertina — disegno
+[11:11:37] ✔ Copertina — fatta
+[11:11:37] ▶ Salvataggio — 2026-12-30_kdp
+[11:11:38] ✔ Salvataggio — pronta per il sito
+[11:11:38] ===== Finito in 14 minuti =====

@@ -1,0 +1,35 @@
+{
+  "titolo": "Kindle Unlimited diventa Kindle+ e include gli audiolibri",
+  "estratto": "Kindle Unlimited cambia nome in Kindle+ e include gli audiolibri su Amazon.com. Aggiornati anche i report delle royalty KDP e la gestione dei preordini.",
+  "categoria": "Amazon KDP",
+  "tag": [
+    "Amazon KDP",
+    "Kindle Plus",
+    "audiolibri",
+    "preordini",
+    "royalty"
+  ],
+  "novita": [
+    {
+      "titolo": "Prior Months' Royalties Report now show Kindle+ and Audible royalties",
+      "data": "",
+      "riassunto": "Kindle+ earnings (pages read and listened) now appear in the Kindle+ Royalties column of your Prior Months' Royalties report . All royalties from audiobooks with virtual voice on Audible, including Audible Plus (previously in KENP), now appear in the Audible Royalties column. Learn more",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    },
+    {
+      "titolo": "Kindle Unlimited is now Kindle+, KDP audiobooks now included",
+      "data": "",
+      "riassunto": "Kindle Unlimited is now Kindle+. Audiobooks, including KDP audiobooks with virtual voice as well as ACX Audiobooks that are now eligible to be enrolled in KDP Select, are now included in the Kindle+ subscription for customers on Amazon.com. For more information, visit KDP Select , Royalties in Kindle+ , and KDP Report",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    },
+    {
+      "titolo": "Set up pre-orders up to 18 months in advance",
+      "data": "",
+      "riassunto": "Now with more flexibility, including the ability to postpone your release date twice, for a total of up to 6 months beyond your original release date. Learn about eBook pre-orders",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634280",
+      "fonte": "pagina di aiuto KDP"
+    }
+  ]
+}
