@@ -2,7 +2,7 @@
 /**
  * Plugin Name: AI Paper in Pillole - Importa articoli
  * Description: Il sito va a prendere da solo gli articoli del podcast su GitHub e li pubblica. Serve perché il firewall di Tophost blocca i server di GitHub quando sono loro a cercare il sito.
- * Version: 1.4.0
+ * Version: 1.5.0
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Author: Sovietaly SRLS
@@ -32,6 +32,8 @@ if (!defined('ABSPATH')) {
 }
 
 const AIPP_OPZIONI = 'aipp_importa';
+
+require_once __DIR__ . '/newsletter.php';
 const AIPP_EVENTO = 'aipp_importa_evento';
 const AIPP_INTERVALLI = array(1, 2, 3, 4, 6, 8, 12, 24);
 const AIPP_CARTELLE_BASE = "archivio/puntate\narchivio/news-kdp\narchivio/rubriche/strumenti\narchivio/rubriche/creator";
@@ -114,6 +116,7 @@ register_activation_hook(__FILE__, function () {
 
 register_deactivation_hook(__FILE__, function () {
     wp_clear_scheduled_hook(AIPP_EVENTO);
+    wp_clear_scheduled_hook('aipp_newsletter_controllo');
     delete_option('aipp_pianificato');
 });
 
@@ -123,6 +126,8 @@ function aipp_disinstalla() {
     wp_clear_scheduled_hook(AIPP_EVENTO);
     delete_option(AIPP_OPZIONI);
     delete_option('aipp_pianificato');
+    wp_clear_scheduled_hook('aipp_newsletter_controllo');
+    delete_option('aipp_newsletter');
     delete_transient('aipp_in_corso');
 }
 
