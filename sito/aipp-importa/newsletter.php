@@ -40,6 +40,7 @@ function aipp_nl_opzioni() {
         'oggetto' => 'Le notizie della settimana su andreamanini.it',
         'piede' => "Andrea Manini - andreamanini.it\nRicevi questa mail perché ti sei iscritto alla newsletter sul sito e hai confermato l'iscrizione.",
         'ordine' => "AI Paper in Pillole\nAmazon KDP\nStrumenti utili\nCreator economy\nNews AI\nNuovi modelli AI",
+        'logo' => '',              // vuoto = il logo del sito (Aspetto > Personalizza)
         'ultima_settimana' => '',
         'registro' => array(),
         'disiscritti' => array(),  // impronte sha256 degli indirizzi
@@ -125,6 +126,22 @@ function aipp_nl_articoli() {
     return $gruppi;
 }
 
+/** Il logo nella testata: quello scelto qui, altrimenti il logo del sito, altrimenti l'icona del sito. */
+function aipp_nl_logo() {
+    $o = aipp_nl_opzioni();
+    if (!empty($o['logo'])) {
+        return $o['logo'];
+    }
+    $id = get_theme_mod('custom_logo');
+    if ($id) {
+        $url = wp_get_attachment_image_url($id, 'medium');
+        if ($url) {
+            return $url;
+        }
+    }
+    return get_site_icon_url(128) ?: '';
+}
+
 function aipp_nl_html($gruppi, $link_disiscrizione) {
     $o = aipp_nl_opzioni();
     $totale = 0;
@@ -132,6 +149,7 @@ function aipp_nl_html($gruppi, $link_disiscrizione) {
         $totale += count($g);
     }
     $sito = esc_url(home_url('/'));
+    $logo = aipp_nl_logo();
     $e = 'esc_html';
     // Introduzione scritta dal programma (niente AI: sempre corretta e prevedibile).
     $pezzi = array();
@@ -165,7 +183,9 @@ function aipp_nl_html($gruppi, $link_disiscrizione) {
     return '<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>' . $e($o['oggetto']) . '</title></head>'
         . '<body style="margin:0;background:#f2f2f2"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:20px 10px">'
         . '<table role="presentation" width="620" cellpadding="0" cellspacing="0" style="max-width:620px;width:100%;background:#fff;border-radius:8px">'
-        . '<tr><td style="background:#111;padding:18px 24px;border-radius:8px 8px 0 0"><a href="' . $sito . '" style="color:#fff;font-family:Arial,sans-serif;font-size:20px;font-weight:bold;text-decoration:none">andreamanini.it</a>'
+        . '<tr><td style="background:#111;padding:18px 24px;border-radius:8px 8px 0 0">'
+        . ($logo ? '<a href="' . $sito . '"><img src="' . esc_url($logo) . '" alt="andreamanini.it" height="48" style="display:block;height:48px;width:auto;max-width:260px;border:0;margin-bottom:8px"></a>'
+                 : '<a href="' . $sito . '" style="color:#fff;font-family:Arial,sans-serif;font-size:20px;font-weight:bold;text-decoration:none">andreamanini.it</a>')
         . '<div style="color:#bbb;font-family:Arial,sans-serif;font-size:13px">Newsletter della settimana · ' . $e(wp_date('d/m/Y')) . '</div></td></tr>'
         . '<tr><td style="padding:20px 24px"><p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#222;margin:0">' . $e($intro) . '</p>' . $corpo . '</td></tr>'
         . '<tr><td style="padding:16px 24px;border-top:1px solid #eee;font-family:Arial,sans-serif;font-size:12px;line-height:1.5;color:#777">' . $piede
@@ -337,6 +357,7 @@ function aipp_nl_pagina() {
             $o['oggetto'] = sanitize_text_field(wp_unslash($_POST['oggetto'] ?? ''));
             $o['piede'] = sanitize_textarea_field(wp_unslash($_POST['piede'] ?? ''));
             $o['ordine'] = sanitize_textarea_field(wp_unslash($_POST['ordine'] ?? ''));
+            $o['logo'] = esc_url_raw(trim(wp_unslash($_POST['logo'] ?? '')));
             aipp_nl_salva($o);
             echo '<div class="notice notice-success"><p>Impostazioni salvate.</p></div>';
         } elseif ($azione === 'prova') {
@@ -368,6 +389,9 @@ function aipp_nl_pagina() {
                     <p class="description">Raccoglie gli articoli degli ultimi 7 giorni. Ultima settimana inviata: <?php echo esc_html($o['ultima_settimana'] ?: 'nessuna'); ?>.</p>
                 </td></tr>
                 <tr><th><label for="nl_nome">Nome del mittente</label></th><td><input type="text" id="nl_nome" name="nome_mittente" class="regular-text" value="<?php echo esc_attr($o['nome_mittente']); ?>"></td></tr>
+                <tr><th><label for="nl_logo">Logo</label></th><td><input type="url" id="nl_logo" name="logo" class="large-text" value="<?php echo esc_attr($o['logo']); ?>" placeholder="vuoto = logo del sito">
+                    <?php $l = aipp_nl_logo(); if ($l) : ?><p><img src="<?php echo esc_url($l); ?>" alt="" style="height:48px;background:#111;padding:6px;border-radius:4px"></p><?php endif; ?>
+                    <p class="description">Vuoto: usa il logo del sito (Aspetto &gt; Personalizza). Per usarne un altro incolla l'indirizzo di un'immagine della Libreria media. La testata è scura: meglio un logo chiaro o con fondo trasparente.</p></td></tr>
                 <tr><th><label for="nl_ogg">Oggetto</label></th><td><input type="text" id="nl_ogg" name="oggetto" class="large-text" value="<?php echo esc_attr($o['oggetto']); ?>"></td></tr>
                 <tr><th><label for="nl_piede">Piede della mail</label></th><td><textarea id="nl_piede" name="piede" rows="3" class="large-text"><?php echo esc_textarea($o['piede']); ?></textarea>
                     <p class="description">Chi manda la mail e perché la ricevi. Il link per disiscriversi e quello alla privacy li aggiunge il programma.</p></td></tr>
@@ -393,6 +417,7 @@ function aipp_nl_pagina() {
             <li><strong>Solo a me:</strong> la mail va solo all'indirizzo di prova. Spegnilo quando ci sono iscritti e vuoi mandarla a loro.</li>
             <li><strong>Quando:</strong> giorno e ora di partenza. Il controllo avviene ogni ora, quindi può partire con qualche minuto di ritardo. Una sola volta a settimana.</li>
             <li><strong>Oggetto, nome del mittente, piede:</strong> testi della mail. L'indirizzo che spedisce è quello impostato in WordPress (Impostazioni &gt; Generali) o nel plugin SMTP2GO.</li>
+            <li><strong>Logo:</strong> l'immagine in alto nella mail. Se lasci vuoto usa il logo del sito.</li>
             <li><strong>Ordine delle rubriche:</strong> l'ordine dei blocchi nella mail.</li>
             <li><strong>Iscritti:</strong> li gestisce Noptin. Ricevono la mail solo quelli che hanno confermato l'iscrizione.</li>
             <li><strong>Disiscrizione:</strong> automatica con un clic dal link in fondo alla mail. Chi si disiscrive non riceve più nulla.</li>
