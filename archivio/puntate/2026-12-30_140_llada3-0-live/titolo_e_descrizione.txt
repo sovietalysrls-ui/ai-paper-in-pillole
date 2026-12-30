@@ -1,0 +1,17 @@
+AI Paper in Pillole #140 - LLaDA3.0-Live: come l'assistente vocale ascolta, parla e lavora al computer
+
+Chiedi le previsioni del tempo e l'assistente comincia a descrivere tutta la giornata. Lo interrompi chiedendo solo la temperatura, ma lui continua a parlare. Gli assistenti vocali tradizionali faticano ad ascoltare mentre parlano. Spesso non sanno gestire le interruzioni improvvise. Inoltre faticano a svolgere azioni sul computer mentre continuano a dialogare in tempo reale.
+
+I ricercatori hanno creato un sistema capace di ascoltare, parlare e delegare compiti sul computer contemporaneamente. Un modulo di ascolto cattura la voce dell'utente in tempo reale. Il modulo linguistico centrale elabora le informazioni e decide se rispondere a voce o eseguire un comando grafico. Un modulo vocale traduce i pensieri in parlato espressivo. Se l'utente interviene, il sistema ferma subito la propria voce e adatta il lavoro in corso sul computer.
+
+Il sistema inizia a parlare in appena 10 millisecondi, con una velocità di reazione impercettibile per l'orecchio umano. Quando l'interlocutore prende la parola, la voce artificiale si zittisce in 600 millisecondi, cioè in poco più di mezzo secondo. Tuttavia, il modello non possiede una percezione visiva nativa per elaborare insieme e direttamente audio, video e schermo.
+
+Il paper è di Haoxing Chen, Kun Chen, Xueyi Chen e altri 35 autori.
+
+Link al paper: https://arxiv.org/abs/2612.44721
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #AssistentiVocali #FullDuplex #AgentiAI #OpenSource

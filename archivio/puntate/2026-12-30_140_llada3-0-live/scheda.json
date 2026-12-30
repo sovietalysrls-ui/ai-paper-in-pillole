@@ -1,0 +1,95 @@
+{
+  "nome_breve": "LLaDA3.0-Live",
+  "problema": "I tradizionali assistenti vocali non gestiscono bene le conversazioni naturali: faticano ad ascoltare mentre parlano e non sanno gestire le interruzioni. Inoltre hanno difficoltà a svolgere azioni pratiche sul computer continuando a dialogare in tempo reale.",
+  "idea": "Un modello vocale aperto e bidirezionale capace di ascoltare, parlare e delegare compiti sul computer contemporaneamente lungo un'unica linea temporale. Se viene interrotto, comprende subito il cambio di programma e adatta la risposta senza bloccare le operazioni.",
+  "come_funziona": [
+    "Un modulo di ascolto continuo cattura il flusso audio della voce dell'utente in tempo reale.",
+    "Il cervello del modello elabora la conversazione decidendo se rispondere subito o delegare azioni al computer.",
+    "Un modulo vocale traduce le risposte in parlato espressivo con una latenza minima.",
+    "Se l'utente interrompe la frase, il sistema arresta subito la voce e aggiorna il compito in corso sul computer."
+  ],
+  "risultati": [
+    {
+      "fatto": "Capacità complessiva di gestire la dinamica della conversazione e le interruzioni vocali",
+      "numero": "94.3",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a gestire la conversazione a due vie in modo quasi impeccabile, capendo quando tacere e quando riprendere la parola."
+    },
+    {
+      "fatto": "Tempo necessario per emettere il primo frammento di voce",
+      "numero": "10 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Inizia a parlare praticamente all'istante, con una velocità di reazione impercettibile per l'orecchio umano."
+    },
+    {
+      "fatto": "Precisione nel delegare ed eseguire compiti mentre prosegue la conversazione",
+      "numero": "53",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Riesce a portare a termine con successo il compito richiesto in più della metà dei tentativi."
+    },
+    {
+      "fatto": "Tempo di reazione per interrompere la propria voce quando l'utente interviene",
+      "numero": "600 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Si zittisce in poco più di mezzo secondo non appena si accorge che l'interlocutore ha preso la parola."
+    }
+  ],
+  "limiti": [
+    "Le dimensioni compatte del modello linguistico possono ridurne le capacità nei ragionamenti molto complessi o prolungati.",
+    "L'estrazione precisa di parametri e dettagli dalle istruzioni a voce è inferiore rispetto a sistemi commerciali concorrenti.",
+    "Non possiede una percezione visiva nativa per elaborare insieme e direttamente audio, video e schermo."
+  ],
+  "esempio_concreto": "Mentre un assistente compila per te una diapositiva su PowerPoint, noti a schermo una lettera ripetuta per errore: lo interrompi a voce per fargliela correggere e lui recepisce subito la modifica al volo.",
+  "perche_ti_riguarda": "Rende possibile parlare con un assistente virtuale come faresti con un collega in carne e ossa, correggendolo a voce in qualsiasi momento senza dover aspettare che finisca il suo turno.",
+  "gancio": "Chiedi le previsioni del tempo, l'assistente comincia a descrivere tutta la giornata, ma lo interrompi dicendo solo 'la temperatura': lui tace subito e risponde solo 'Diciotto gradi'.",
+  "termini": [
+    {
+      "termine": "Thinker",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modulo linguistico centrale che elabora le informazioni, ragiona e pianifica le risposte.",
+      "usa": "termine",
+      "pronuncia": "Tìnker"
+    },
+    {
+      "termine": "Talker",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modulo vocale che trasforma in tempo reale i pensieri elaborati in parlato espressivo.",
+      "usa": "termine",
+      "pronuncia": "Tòker"
+    },
+    {
+      "termine": "Agent-Venus",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un programma autonomo capace di eseguire azioni e comandi grafici direttamente sul computer desktop.",
+      "usa": "termine",
+      "pronuncia": "Èigient Vènus"
+    },
+    {
+      "termine": "MoE",
+      "tipo": "sigla",
+      "espansione_inglese": "Mixture of Experts",
+      "significato": "miscela di esperti",
+      "spiegazione": "Una struttura di calcolo che attiva solo una parte dei suoi componenti specializzati per risparmiare risorse.",
+      "usa": "spiegazione",
+      "pronuncia": "emme o e"
+    }
+  ],
+  "soggetto_immagine": "a microphone overlapping an audio wave beside a computer window showing desktop tasks",
+  "hashtag": [
+    "AI",
+    "AssistentiVocali",
+    "FullDuplex",
+    "AgentiAI",
+    "OpenSource"
+  ]
+}

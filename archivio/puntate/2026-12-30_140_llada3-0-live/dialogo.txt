@@ -1,0 +1,61 @@
+Carlo: Chiedi le previsioni del tempo, e l'assistente comincia a descrivere tutta la giornata. Lo interrompi dicendo solo la temperatura, lui tace subito e risponde diciotto gradi.
+
+Arianna: Sarebbe fantastico, vero? Di solito invece continuano a parlare sopra la tua voce, ignorando qualsiasi tentativo di fermarli.
+
+Arianna: Benvenuti ad AI Paper in Pillole, puntata numero 140. Io sono Arianna.
+
+Carlo: E io sono Carlo. Oggi parliamo di come rendere gli assistenti vocali capaci di dialogare e lavorare sul computer insieme a noi, senza intoppi.
+
+Carlo: Quante volte capita di voler correggere un comando a voce, ma l'assistente è sordo finché non finisce la sua frase?
+
+Arianna: Capita sempre. I vecchi assistenti funzionano a turni rigidi, come un vecchio walkie-talkie. Se parlano loro, tu non puoi parlare. Inoltre fanno molta fatica a muovere le finestre o cliccare icone mentre chiacchierano con te.
+
+Carlo: Quindi è come parlare con un collega che non sa ascoltare mentre digita sulla tastiera.
+
+Arianna: Il confronto funziona. Un gruppo di ricercatori ha presentato un nuovo sistema aperto chiamato LLaDA3.0-Live. Questo modello gestisce voce e azioni pratiche lungo la stessa linea del tempo.
+
+Carlo: Cosa significa lungo la stessa linea del tempo?
+
+Arianna: Significa che il sistema fa tre cose insieme. Ascolta costantemente la tua voce. Decide cosa fare. Intanto produce le risposte parlate.
+
+Carlo: E se nel frattempo deve anche lavorare sul computer?
+
+Arianna: Il cervello del sistema, chiamato Thinker, ragiona su quello che dici. Può rispondere a voce usando il modulo Talker. Oppure può delegare un compito a un programma autonomo, chiamato Agent-Venus, che comanda mouse e programmi.
+
+Carlo: Mettiamo che stia preparando una presentazione per me. Cosa succede se sbaglia qualcosa?
+
+Arianna: Mentre compila una diapositiva, noti a schermo una lettera ripetuta per errore. Tu lo interrompi a voce. Il sistema capisce al volo e cancella subito la lettera, senza ricominciare tutto il lavoro da capo.
+
+Carlo: Come fa a capire che deve zittirsi e non continuare a parlare?
+
+Arianna: Ha un canale di ascolto continuo sempre aperto. Se rileva il tuo timbro di voce, blocca immediatamente il modulo vocale.
+
+Carlo: Ed è veloce a fermarsi o continua a parlare per inerzia?
+
+Arianna: Nei test sulle interruzioni si zittisce in circa 600 millisecondi, cioè in poco più di mezzo secondo da quando apri bocca. Riesce a gestire questo scambio a due vie in modo quasi impeccabile, capendo sempre quando cedere la parola.
+
+Carlo: Praticamente ha i riflessi di una persona attenta. E con i compiti sul computer come se la cava?
+
+Arianna: In una prova complessa con azioni pratiche sul computer e dialogo continuo, ha completato con successo l'operazione in più della metà dei tentativi.
+
+Carlo: I numeri precisi di tutti i test si trovano nell'articolo sul nostro sito e nel paper originale, con il link nella descrizione della puntata.
+
+Arianna: Ci sono però alcuni limiti da considerare. Il modello linguistico alla base è piuttosto compatto, quindi fatica nei ragionamenti molto lunghi o complessi.
+
+Carlo: Fatica a ricordare passaggi complicati se la richiesta è troppo articolata?
+
+Arianna: Rispetto ai grandi prodotti commerciali, è anche meno preciso nell'estrarre dettagli minuti dalle istruzioni a voce. Inoltre non vede direttamente lo schermo, perché non possiede una percezione visiva nativa.
+
+Carlo: Perché questa ricerca dovrebbe interessare chi ci ascolta ogni giorno?
+
+Arianna: Perché mostra come parleremo presto con i computer. Non più ordini scanditi ad alta voce aspettando il nostro turno, ma un dialogo fluido. Potrai correggere l'assistente mentre lavora per te, esattamente come faresti con un collega alla scrivania accanto.
+
+Carlo: Sarebbe un grande sollievo per la pazienza di tutti noi.
+
+Arianna: Se la puntata vi è piaciuta, lasciateci un like e le cinque stelline sulla vostra applicazione preferita.
+
+Carlo: Seguite il podcast per non perdere la prossima puntata. A presto!
+
+Arianna: Grazie per averci ascoltato e alla prossima pillola!
+
+[dopo la sigla] Arianna: AI Paper in Pillole è un progetto di Sovietaly SRLS.
