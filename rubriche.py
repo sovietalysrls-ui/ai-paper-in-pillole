@@ -204,6 +204,19 @@ def scegli(llm, candidati, quante):
     return out
 
 
+def leggi_oggetto_json(testo):
+    """Un oggetto JSON nella risposta, anche dentro ```json ... ``` o con testo intorno."""
+    a, b = testo.find("{"), testo.rfind("}")
+    if a == -1 or b <= a:
+        return None
+    try:
+        v = json.loads(testo[a:b + 1])
+        return v if isinstance(v, dict) else None
+    except ValueError:
+        voci = [x for x in leggi_lista_json(testo) if isinstance(x, dict)]
+        return voci[0] if voci else None
+
+
 def verifica(cfg, avanz, rub, voce):
     """Ricerca web con Gemini: controlla le regole di pubblicazione della rubrica."""
     campi = ", ".join(f'"{c}": "..."' for c in rub["colonne"])
@@ -221,9 +234,9 @@ def verifica(cfg, avanz, rub, voce):
             d = chiama(chiavi, f"{BASE}/models/{modello}:generateContent", corpo, avanz, tentativi=2)
             testo = "".join(p.get("text", "") for p in
                             ((d.get("candidates") or [{}])[0].get("content", {}).get("parts", [])))
-            obj = leggi_lista_json(testo)
-            if obj and isinstance(obj[0], dict):
-                return obj[0]
+            obj = leggi_oggetto_json(testo)
+            if obj:
+                return obj
             motivo = (d.get("candidates") or [{}])[0].get("finishReason", "")
             avanz.avviso(f"verifica con {modello}: risposta non leggibile ({motivo}) «{testo[:200]}»")
         except Exception as e:
