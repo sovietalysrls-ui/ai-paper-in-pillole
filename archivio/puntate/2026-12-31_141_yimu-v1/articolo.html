@@ -1,0 +1,34 @@
+<p>Siete in una diretta streaming con un assistente virtuale su uno schermo. Chiedete all&#x27;avatar di indossare un poncho e di prendere un libro dal tavolo mentre vi parla. Il personaggio esegue l&#x27;azione senza smettere di spiegare l&#x27;argomento scelto. Tutto avviene in meno di un secondo davanti ai vostri occhi.</p>
+<p>Questo scenario rappresenta una frontiera concreta dell&#x27;interazione digitale. Mostra come sia possibile guidare una persona virtuale in tempo reale senza pause imbarazzanti.</p>
+<h2>Il nodo delle immagini che cambiano all&#x27;improvviso</h2>
+<p>Generare video di persone digitali che rispondono a comandi continui è una grande sfida tecnica. Le richieste degli utenti arrivano all&#x27;improvviso durante una conversazione e non si possono prevedere in anticipo.</p>
+<p>Molto spesso l&#x27;audio generato non va a tempo con il movimento visivo delle labbra. Con il passare dei secondi il filmato perde nitidezza e definizione. Inoltre il flusso di immagini accumula piccoli difetti visivi che peggiorano la qualità video fotogramma dopo fotogramma.</p>
+<h2>L&#x27;idea: una regia in diretta a piccoli pezzi</h2>
+<p>Per superare questo ostacolo i ricercatori hanno creato YiMu v1, il modello di intelligenza artificiale sviluppato per generare avatar audiovisivi interattivi in tempo reale.</p>
+<p>Il sistema funziona come una regia televisiva che trasmette un evento dal vivo. La regia non prepara l&#x27;intero programma prima di mandarlo in onda. Al contrario elabora la voce e le immagini nello stesso momento dividendo la sequenza in pezzetti piccolissimi.</p>
+<p>Questo approccio a blocchi permette di mantenere la voce coordinata con il volto e di difendere la qualità delle immagini nel tempo. Il sistema si basa su MiniMax-H3, l&#x27;architettura di base che viene adattata per elaborare audio e video in sequenza temporale.</p>
+<h2>Come prende vita l&#x27;avatar</h2>
+<p>Il processo di generazione si sviluppa attraverso alcuni passaggi ordinati.</p>
+<ul>
+<li>Il sistema carica un&#x27;immagine iniziale per l&#x27;aspetto del volto e una traccia audio per impostare il timbro della voce.</li>
+<li>Il modello legge le istruzioni scritte inviate dall&#x27;utente per cambiare le azioni, le frasi pronunciate o la scena.</li>
+<li>Video e audio vengono lavorati in contemporanea dividendo il flusso in piccoli blocchi di tempo.</li>
+<li>Ogni blocco richiede solo quattro passaggi di calcolo grazie a una tecnica di addestramento che evita l&#x27;accumulo di errori nelle sequenze video più lunghe.</li>
+<li>Il sistema produce diciassette fotogrammi visivi per ogni blocco mantenendo il parlato in perfetto sincrono.</li>
+</ul>
+<p>Per completare le operazioni senza rallentamenti il modello usa un metodo per velocizzare i calcoli dei modelli di intelligenza artificiale in memoria.</p>
+<h2>I risultati delle prove di laboratorio</h2>
+<p>Gli autori dello studio hanno svolto varie misurazioni pratiche sulle prestazioni del sistema.</p>
+<p>Un primo test misura il tempo di attesa prima che compaia il primo fotogramma video generato dopo la richiesta. Il modello ha fatto registrare un tempo di risposta di 900 millisecondi. In pratica risponde in meno di un secondo dal momento in cui viene inviato il comando.</p>
+<p>Un secondo test misura lo scostamento medio assoluto tra la traccia del parlato e i movimenti visivi delle labbra. La differenza rilevata è di appena 14 millisecondi. In pratica la voce e i movimenti visivi sono sincronizzati in modo impercettibile per l&#x27;occhio umano.</p>
+<p>Infine i ricercatori hanno valutato il punteggio complessivo ottenuto nella capacità di seguire le istruzioni impartite. Il test ha assegnato un valore di 78,98. Questo numero serve a confrontare la precisione dei modelli durante l&#x27;esecuzione dei comandi. In pratica il sistema riesce a seguire con grande precisione i comandi visivi e d&#x27;azione inviati dall&#x27;utente.</p>
+<h2>I punti ancora da migliorare</h2>
+<p>La tecnologia descritta nello studio presenta anche qualche limite specifico.</p>
+<p>Talvolta un dettaglio o un oggetto modificato nel video ritorna spontaneamente al suo stato iniziale. Se l&#x27;utente chiede all&#x27;avatar di modificare un elemento visivo, il modello potrebbe ripristinare la forma di partenza dopo qualche secondo. I ricercatori lavorano su questo aspetto per garantire stabilità visiva alle modifiche richieste.</p>
+<h2>Cosa cambia per chi lavora nel marketing e nel commercio</h2>
+<p>Questa ricerca apre strade pratiche per chi gestisce vendite online e comunicazione digitale.</p>
+<p>Chi lavora nel commercio elettronico potrà creare assistenti virtuali capaci di mostrare prodotti dal vivo durante una chat. Un utente potrà chiedere di cambiare colore a un vestito e vederlo subito indossato dal modello sullo schermo.</p>
+<p>Nel marketing sarà possibile realizzare presentazioni personalizzate sintonizzate sulle domande immediate dei clienti. Anche il settore dei videogiochi potrà integrare personaggi capaci di interagire e cambiare aspetto all&#x27;istante durante una conversazione reale con i giocatori.</p>
+<hr>
+<p><strong>Il paper:</strong> <a href="https://arxiv.org/abs/2612.45409" target="_blank" rel="noopener">YiMu: Direct Your Avatar in Real Time with Versatile Control</a> — Yanghao Wang, Hongrui Wang, Dong Liang e altri 17 autori</p>
+<p>Ascolta la puntata su <a href="https://open.spotify.com/show/0343HceLfMtVbfln7gVijy" target="_blank" rel="noopener">AI Paper in Pillole</a></p>

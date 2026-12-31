@@ -1,0 +1,17 @@
+AI Paper in Pillole #141 - YiMu v1: come dirigere un avatar in tempo reale con comandi di testo
+
+Durante una conversazione in diretta chiedete a un assistente virtuale di indossare un poncho, prendere un libro e spiegare un argomento. Generare video di persone digitali che rispondono all'istante a comandi imprevedibili è molto difficile. Spesso la voce non è sincronizzata con il movimento delle labbra. Inoltre, con il passare dei secondi le immagini perdono qualità e accumulano difetti visivi.
+
+I ricercatori hanno creato YiMu, un sistema per generare avatar digitali capaci di parlare e muoversi in tempo reale seguendo istruzioni di testo. Il modello parte da un'immagine per definire l'aspetto del personaggio e da un audio per la voce. Elabora video e parlato insieme dividendo la sequenza in piccoli blocchi temporali. Una speciale tecnica di addestramento evita l'accumulo di errori nelle sequenze più lunghe. Il modello genera per ogni blocco diciassette fotogrammi perfettamente sincronizzati con la voce.
+
+Il primo fotogramma compare in 900 millisecondi, quindi l'avatar risponde in meno di un secondo dal comando. Lo scostamento tra parlato e movimenti delle labbra è di 14 millisecondi. Questo rende voce e immagini sincronizzate in modo impercettibile per l'occhio umano. Come limite, talvolta un oggetto modificato nel video ritorna spontaneamente al suo stato iniziale.
+
+Il paper è di Yanghao Wang, Hongrui Wang, Dong Liang e altri 17 autori, e conta 22 pagine con 16 figure.
+
+Link al paper: https://arxiv.org/abs/2612.45409
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #YiMu #AvatarDigitali #VideoInTempoReale #SintesiVocale

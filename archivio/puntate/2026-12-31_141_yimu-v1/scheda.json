@@ -1,0 +1,101 @@
+{
+  "nome_breve": "YiMu v1",
+  "problema": "Generare video di persone digitali che rispondono all'istante a comandi continui e imprevedibili e difficile. Spesso l'audio non e sincronizzato con le labbra e, con il passare dei secondi, le immagini perdono di qualita o accumulano errori visivi.",
+  "idea": "YiMu v1 e un sistema che crea avatar digitali in tempo reale capaci di parlare e muoversi seguendo istruzioni di testo. Il modello genera simultaneamente voce e fotogrammi a piccoli blocchi, mantenendo la sincronizzazione e la qualita visiva nel tempo.",
+  "come_funziona": [
+    "Riceve un'immagine di riferimento per l'aspetto dell'avatar e una traccia audio per definirne la voce.",
+    "Legge le istruzioni di testo inviate dall'utente per pilotare azioni, parlato e modifiche alla scena.",
+    "Elabora il video e l'audio in contemporanea dividendo il flusso in piccoli blocchi temporali.",
+    "Riduce i passaggi di calcolo a soli quattro per blocco grazie a una speciale tecnica di distillazione.",
+    "Produce per ogni blocco diciassette fotogrammi video perfettamente sincronizzati con il parlato."
+  ],
+  "risultati": [
+    {
+      "fatto": "Punteggio complessivo ottenuto nella capacita di seguire le istruzioni impartite",
+      "numero": "78.98",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Riesce a seguire con grande precisione i comandi visivi e d'azione inviati dall'utente."
+    },
+    {
+      "fatto": "Scostamento medio assoluto tra il parlato e i movimenti visivi delle labbra",
+      "numero": "14 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Voce e movimenti visivi sono sincronizzati in modo impercettibile per l'occhio umano."
+    },
+    {
+      "fatto": "Tempo di attesa prima che compaia il primo fotogramma video generato",
+      "numero": "900 ms",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Risponde in meno di un secondo dal momento in cui viene inviato il comando."
+    },
+    {
+      "fatto": "Frequenza dei fotogrammi del flusso video generato in streaming",
+      "numero": "24 fps",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Garantisce la fluidita visiva tipica di uno standard cinematografico."
+    },
+    {
+      "fatto": "Numero di passaggi di elaborazione per generare ciascun blocco di fotogrammi",
+      "numero": "4",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Completa ogni frammento di immagine con pochissimi passaggi di calcolo."
+    }
+  ],
+  "limiti": [
+    "Talvolta un dettaglio o un oggetto modificato nel video ritorna spontaneamente al suo stato iniziale."
+  ],
+  "esempio_concreto": "Un utente sta interagendo con un assistente virtuale e gli chiede in diretta di indossare un poncho, prendere un libro e iniziare a spiegare un argomento mantenendo la propria voce.",
+  "perche_ti_riguarda": "Permettera di creare assistenti digitali e attori per i videogiochi capaci di interagire e cambiare aspetto all'istante durante una conversazione reale.",
+  "gancio": "Durante una diretta chiedi a un avatar di indossare una sciarpa e far scorrere un libro sul tavolo: il personaggio lo fa e continua a parlare in meno di un secondo.",
+  "termini": [
+    {
+      "termine": "YiMu v1",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale sviluppato per generare avatar audiovisivi interattivi in tempo reale.",
+      "usa": "termine",
+      "pronuncia": "Iì Mu vi ùno"
+    },
+    {
+      "termine": "MiniMax-H3",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "L'architettura di base che viene adattata per elaborare audio e video in sequenza temporale.",
+      "usa": "termine",
+      "pronuncia": "Mìni Maks Acca Tre"
+    },
+    {
+      "termine": "PDMD",
+      "tipo": "sigla",
+      "espansione_inglese": "Projected Distribution Matching Distillation",
+      "significato": "distillazione basata sulla corrispondenza delle distribuzioni proiettate",
+      "spiegazione": "Una tecnica di addestramento che evita l'accumulo di errori nelle sequenze video piu lunghe.",
+      "usa": "spiegazione",
+      "pronuncia": "pi di emme di"
+    },
+    {
+      "termine": "FlashAttention-3",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un metodo per velocizzare i calcoli dei modelli di intelligenza artificiale in memoria.",
+      "usa": "spiegazione",
+      "pronuncia": "Flèsc Attènscion Tre"
+    }
+  ],
+  "soggetto_immagine": "a digital avatar frame with a glowing audio wave and interactive control arrows",
+  "hashtag": [
+    "AI",
+    "YiMu",
+    "AvatarDigitali",
+    "VideoInTempoReale",
+    "SintesiVocale"
+  ]
+}

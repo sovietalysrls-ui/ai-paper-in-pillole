@@ -1,0 +1,102 @@
+[03:17:07] ===== Avvio 2026-12-31 03:17 =====
+[03:17:07] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:17:08]    liste trovate: 2026-12-30 (39 paper), 2026-12-29 (36 paper), 2026-12-28 (21 paper), 2026-12-25 (42 paper), 2026-12-24 (42 paper)
+[03:17:08]    provo 2612.45409 (94 voti, lista del 2026-12-30): YiMu: Direct Your Avatar in Real Time with Versatile Control
+[03:17:08] ✔ Scelta e lettura del paper — 2612.45409 · 94 voti · arxiv-html · 4010 parole utili
+[03:17:08] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:17:08] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + Data + Method + Experimen
+[03:17:17]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:17:37] ⚠ Gemini testo: finite le richieste di oggi per gemini-3.8-flash (chiave gratuita), passo a gemini-3.7-flash
+[03:17:39]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:18:22] ⚠ Gemini testo: finite le richieste di oggi per gemini-3.7-flash (chiave gratuita), passo a gemini-3.6-flash
+[03:18:46] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:18:46]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:04] ✔ Scheda dei fatti — YiMu v1 · 5 risultati · 4 termini
+[03:20:04] ▶ Dialogo — puntata #141
+[03:21:27] ✔ Dialogo — 43 battute, 662 parole
+[03:21:27] ▶ Controlli e correzioni
+[03:21:27]    giro 1: 2 battute da sistemare, 0 problemi generali (662 parole)
+[03:21:53]    giro 2: nessun problema (638 parole, massimo 736)
+[03:21:53] ✔ Controlli e correzioni — nessun problema residuo
+[03:21:54] ▶ Titolo, descrizione, articolo — titolo
+[03:22:14] ▶ Titolo, descrizione, articolo — descrizione
+[03:22:39]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:06]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:23:58] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:24:31]    rivedi articolo: 1 problemi, correggo (giro 1)
+[03:25:00]    rivedi articolo: 1 problemi, correggo (giro 2)
+[03:30:25]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:31:12] ⚠ articolo: scrive come si pronuncia un nome: togli quella parte, il testo si legge
+[03:31:46] ⚠ Gemini testo: finite le richieste di oggi per gemini-3.6-flash (chiave gratuita), passo a gemini-3.5-flash
+[03:31:46] ⚠ Gemini testo: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:32:01] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #141 - YiMu v1: come dirigere un avatar » · articolo 715 parole
+[03:32:02] ▶ Copertina
+[03:32:02] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:32:02]    limite al minuto raggiunto, aspetto 30 secondi
+[03:32:32] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:32:38] ✔ Copertina — disegnata da Gemini
+[03:32:38] ▶ Voce
+[03:32:38] ▶ Voce — turno 1 di 43 (Carlo)
+[03:32:48]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:32:52] ▶ Voce — turno 2 di 43 (Arianna)
+[03:33:05] ▶ Voce — turno 3 di 43 (Carlo)
+[03:33:18] ▶ Voce — turno 4 di 43 (Arianna)
+[03:33:31] ▶ Voce — turno 5 di 43 (Carlo)
+[03:33:48] ▶ Voce — turno 6 di 43 (Arianna)
+[03:34:01] ▶ Voce — turno 7 di 43 (Carlo)
+[03:34:16] ▶ Voce — turno 8 di 43 (Arianna)
+[03:34:29] ▶ Voce — turno 9 di 43 (Carlo)
+[03:34:42] ▶ Voce — turno 10 di 43 (Arianna)
+[03:34:52]    limite al minuto raggiunto, aspetto 7 secondi
+[03:35:03] ▶ Voce — turno 11 di 43 (Carlo)
+[03:35:15] ▶ Voce — turno 12 di 43 (Arianna)
+[03:35:30] ▶ Voce — turno 13 di 43 (Carlo)
+[03:35:40] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:35:50]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:35:52] ▶ Voce — turno 14 di 43 (Arianna)
+[03:36:05] ▶ Voce — turno 15 di 43 (Carlo)
+[03:36:17] ▶ Voce — turno 16 di 43 (Arianna)
+[03:36:32]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:36:54] ▶ Voce — turno 17 di 43 (Carlo)
+[03:37:06] ▶ Voce — turno 18 di 43 (Arianna)
+[03:37:20] ▶ Voce — turno 19 di 43 (Carlo)
+[03:37:32] ▶ Voce — turno 20 di 43 (Arianna)
+[03:37:43]    limite al minuto raggiunto, aspetto 16 secondi
+[03:38:01] ▶ Voce — turno 21 di 43 (Carlo)
+[03:38:13] ▶ Voce — turno 22 di 43 (Arianna)
+[03:38:26] ▶ Voce — turno 23 di 43 (Carlo)
+[03:38:38] ▶ Voce — turno 24 di 43 (Arianna)
+[03:38:50] ▶ Voce — turno 25 di 43 (Carlo)
+[03:39:02] ▶ Voce — turno 26 di 43 (Arianna)
+[03:39:15] ▶ Voce — turno 27 di 43 (Carlo)
+[03:39:26] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:39:36]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:39:38] ▶ Voce — turno 28 di 43 (Arianna)
+[03:39:52] ▶ Voce — turno 29 di 43 (Carlo)
+[03:40:05] ▶ Voce — turno 30 di 43 (Arianna)
+[03:40:18] ▶ Voce — turno 31 di 43 (Carlo)
+[03:40:31] ▶ Voce — turno 32 di 43 (Arianna)
+[03:40:44] ▶ Voce — turno 33 di 43 (Carlo)
+[03:40:58] ▶ Voce — turno 34 di 43 (Arianna)
+[03:41:11] ▶ Voce — turno 35 di 43 (Carlo)
+[03:41:24] ▶ Voce — turno 36 di 43 (Arianna)
+[03:41:38] ▶ Voce — turno 37 di 43 (Carlo)
+[03:41:50] ▶ Voce — turno 38 di 43 (Arianna)
+[03:42:04] ▶ Voce — turno 39 di 43 (Carlo)
+[03:42:17] ▶ Voce — turno 40 di 43 (Arianna)
+[03:42:30] ▶ Voce — turno 41 di 43 (Carlo)
+[03:42:43] ▶ Voce — turno 42 di 43 (Arianna)
+[03:42:56] ▶ Voce — turno 43 di 43 (Carlo)
+[03:43:10] ⚠ voce sospetta per Carlo (166 Hz, attesa sotto 147 Hz): rifaccio il turno
+[03:43:10] ▶ Voce — rifaccio turno_033_corpo_carlo.wav
+[03:43:24]    controllo voci: Carlo ~126 Hz, Arianna ~168 Hz, tutto in ordine
+[03:43:24] ✔ Voce — 43 turni, una voce per richiesta + frase finale
+[03:43:24] ▶ Montaggio audio
+[03:43:30] ✔ Montaggio audio — 4.7 minuti in tutto, voce 4.0 minuti, 159 parole al minuto
+[03:43:31] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:43:31] ▶ Consegna su Telegram
+[03:43:37] ✔ Consegna su Telegram — 5 file inviati
+[03:43:37] ▶ Registro e chiusura
+[03:43:37] Richieste al modello di testo: 12 (usata anche la chiave a pagamento)
+[03:43:37] memoria video non misurata (nvidia-smi assente)
