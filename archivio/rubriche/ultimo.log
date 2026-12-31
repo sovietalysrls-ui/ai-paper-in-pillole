@@ -122,3 +122,33 @@
 [12:50:38] ▶ Salvataggio — archivio
 [12:50:48] ✔ Salvataggio — pronto per il sito
 [12:50:49] ===== Finito in 14 minuti =====
+[11:40:27] ===== Avvio 2026-12-31 11:40 =====
+[11:40:27] ▶ Raccolta — fonti USA
+[11:40:27]    Product Hunt: 4 voci
+[11:40:28]    GitHub Trending: 11 voci
+[11:40:28]    The Verge: 8 voci
+[11:40:28]    Ars Technica: 4 voci
+[11:40:28]    Publishers Weekly: 0 voci
+[11:40:28]    Good e-Reader: 0 voci
+[11:40:28]    TechCrunch: 6 voci
+[11:40:30]    Alliance of Independent Authors: 1 voci
+[11:40:30]    The Verge: 8 voci
+[11:40:30] ✔ Raccolta — 34 notizie nuove da valutare
+[11:40:31] ▶ Scelta — Gemini sceglie le notizie vere
+[11:40:44]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:43:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:45:00] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[11:45:02]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:45:54]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:46:15] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[11:46:34] ✔ Scelta — 3 da verificare
+[11:46:34] ▶ Verifica e scrittura — regole di pubblicazione
+[11:46:34] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[11:48:55]    ✔ Creator economy: Wattpad chiude il programma Originals e Spotify amplia gli audiolibri
+[11:48:55] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[11:49:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:49:55]    ✔ Strumenti utili: MinerU: lo strumento open source per convertire PDF e documenti complessi per l'IA
+[11:49:55] ✔ Verifica e scrittura — 2 articoli
+[11:49:55] ▶ Salvataggio — archivio
+[11:49:56] ✔ Salvataggio — pronto per il sito
+[11:49:56] ===== Finito in 9 minuti =====

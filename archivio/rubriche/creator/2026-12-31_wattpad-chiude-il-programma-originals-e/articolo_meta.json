@@ -1,0 +1,33 @@
+{
+  "titolo": "Wattpad chiude il programma Originals e Spotify amplia gli audiolibri",
+  "estratto": "Wattpad elimina i paywall per tornare a essere interamente gratuita, mentre Spotify aumenta le ore di ascolto per gli audiolibri. Ecco cosa cambia per gli autori e come gestire i contratti.",
+  "categoria": "Creator economy",
+  "tag": [
+    "Wattpad",
+    "Spotify",
+    "audiolibri",
+    "self-publishing",
+    "creator economy"
+  ],
+  "notizia": {
+    "fonte": "Alliance of Independent Authors",
+    "titolo": "News Podcast: Wattpad Shuts Down Its Originals Program; Spotify Adds a 45-Hour Audiobook Plan",
+    "url": "https://selfpublishingadvice.org/podcast-wattpad-shuts-down-its-originals-program/",
+    "data": "2026-12-30",
+    "riassunto": "In the last Self-Publishing News podcast of 2026, ALLi News Editor Dan Holloway reports that Wattpad is closing its paid Originals program and taking its content out from behind the paywall, with a promise to find new ways for writers to earn. He also looks at whether the fan fiction pipeline from Archive of Our Own is starting to slow. Then he covers Spotify's new 45-hour Audiobooks Plus plan and family accounts. The post News Podcast: Wattpad Shuts Down Its Originals Program; Spotify Adds a 45"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "La notizia è confermata sia dal centro di assistenza ufficiale di Wattpad in merito alla chiusura del programma Originals e alla rimozione dei paywall, sia da Spotify per il lancio delle novità di Audiobooks+.",
+    "cosa_cambia": "Wattpad ritira il programma a pagamento Wattpad Originals (ex Paid Stories), le monete virtuali (Coins), i Bonus Content e l'abbonamento Premium+, rimuovendo tutti i paywall e rendendo tutte le storie accessibili gratuitamente. Parallelamente, Spotify ha annunciato un'espansione di Audiobooks+ introducendo un'opzione che porta l'ascolto fino a 45 ore mensili totali (aggiungendo 30 ore extra), l'opzione Family e tariffe per studenti.",
+    "da_quando": "Per Wattpad: acquisto ed earning di Coins bloccati dal 14 dicembre 2026; spesa delle Coins rimaste fino al 28 febbraio 2027; rimozione completa dei paywall e fine dei contratti Originals dal 1° marzo 2027. Per Spotify: novità Audiobooks+ annunciate il 15 dicembre 2026.",
+    "cosa_fare": "Gli autori di Wattpad Originals devono esaminare i propri contratti (MPA/Paid Stories). Se intendono recedere anticipatamente, devono compilare l'apposito modulo entro il 30 gennaio 2027. Dal 1° marzo 2027 le storie diverranno gratuite con licenza non esclusiva (salvo clausola di 'shopping period' di 12 mesi per pitching a terzi da parte di Wattpad). Devono inoltre verificare i dati di pagamento per ricevere i compensi finali maturati.",
+    "fatti": "Wattpad officially announced the sunsetting of its Wattpad Originals program, virtual Coins, Bonus Content, and Premium+ subscription to return the platform entirely to free reading. Purchasing and earning Coins ceased on December 14, 2026, while readers can spend existing Coins until February 28, 2027. Starting March 1, 2027, all paywalls will be removed, making every story free to read, and standard Originals agreements will terminate, freeing exclusive distribution rights. Participating authors who wish to terminate their agreements before March 1 must submit an early termination request by January 30, 2027. Final royalties and balances below the normal minimum threshold will be paid approximately 60 days after the end of the next quarter following contract termination. Concurrently, Spotify announced on December 15, 2026, an expansion of its Audiobooks+ add-on offering 30 extra hours (totaling up to 45 hours in markets like the US and UK), as well as dedicated Family and student options.",
+    "fonte_ufficiale": "https://support.wattpad.com/hc/en-us/articles/56164785309844-Wattpad-Originals-Program-Sunset",
+    "fonti": [
+      "https://support.wattpad.com/hc/en-us/articles/56164785309844-Wattpad-Originals-Program-Sunset",
+      "https://newsroom.spotify.com/2026-12-15/audiobooks-expands-family-options-listening-time/",
+      "https://selfpublishingadvice.org/podcast-wattpad-shuts-down-its-originals-program/"
+    ]
+  }
+}

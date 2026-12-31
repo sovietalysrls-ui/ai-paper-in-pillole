@@ -1,0 +1,32 @@
+{
+  "titolo": "MinerU: lo strumento open source per convertire PDF e documenti complessi per l'IA",
+  "estratto": "MinerU trasforma PDF, immagini e file Office in formati Markdown e JSON pronti per l'intelligenza artificiale. Analizziamo le sue caratteristiche, i costi e a chi serve davvero.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "MinerU",
+    "open source",
+    "parsing documenti",
+    "PDF in Markdown",
+    "intelligenza artificiale"
+  ],
+  "notizia": {
+    "fonte": "GitHub Trending",
+    "titolo": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "data": "2026-12-31",
+    "riassunto": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (403 stars today)"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "Il tool è verificato tramite il repository GitHub ufficiale di OpenDataLab e la relativa documentazione tecnica.",
+    "cosa_fa": "MinerU è uno strumento di document parsing che converte documenti complessi (PDF, immagini, documenti Office come Word, Excel e PowerPoint) in file Markdown e JSON strutturati. È ottimizzato per estrarre formule, figure e tabelle multipagina, preservando l'ordine di lettura per pipeline RAG e workflow di agenti AI.",
+    "prezzo": "Gratuito e open source (rilasciato con licenza MinerU Open Source basata su Apache 2.0, gratuita per la maggior parte degli utenti con richiesta di licenza commerciale dedicata solo per entità che superano i 100 milioni di utenti attivi mensili o 20 milioni di dollari di fatturato mensile).",
+    "per_chi": "Sviluppatori di intelligenza artificiale, ingegneri dei dati e ricercatori che costruiscono pipeline RAG, basi di conoscenza aziendali, dataset di addestramento per LLM o flussi di lavoro con AI Agent che richiedono l'estrazione ad alta precisione da documenti complessi.",
+    "fatti": "MinerU is an open-source document parsing engine developed under OpenDataLab from the Shanghai AI Laboratory. The tool converts complex PDF documents, images, and Office formats into machine-readable Markdown and structured JSON. It supports specialized features including formula recognition, table structure detection across multiple pages, and bounding box coordinate tracking. MinerU can be executed locally via a command-line interface, Python SDK, or local WebUI, and supports hardware acceleration on NVIDIA, AMD, Intel GPUs, and Apple Silicon with CPU fallback. As of 2026, the repository has accumulated over 85,000 stars on GitHub. The software is released under the MinerU Open Source License, which applies Apache 2.0 terms but requires commercial licensing for entities exceeding 100 million monthly active users or $20 million in monthly revenue.",
+    "fonte_ufficiale": "https://github.com/opendatalab/MinerU",
+    "fonti": [
+      "https://github.com/opendatalab/MinerU",
+      "https://opendatalab.github.io/MinerU/"
+    ]
+  }
+}
