@@ -1,0 +1,88 @@
+{
+  "nome_breve": "WoRV-0",
+  "problema": "I robot attuali spesso falliscono quando un compito richiede di ricordare oggetti non piu visibili o di dedurre nuove regole al momento. I modelli leggeri aperti per il controllo robotico hanno tassi di successo bassissimi in questi compiti complessi, mentre i modelli piu grandi richiedono enormi risorse e tempi di calcolo.",
+  "idea": "WoRV-0 e un modello compatto da 9 miliardi di parametri che impara a ricordare, ragionare e agire usando dimostrazioni simulate. Controlla il robot direttamente tramite testo, decidendo sia la traiettoria del movimento sia quando mettere in pausa l azione per osservare l ambiente.",
+  "come_funziona": [
+    "Il sistema viene addestrato su 26.000 dimostrazioni simulate dove un esperto registra memorie, ragionamenti e decisioni.",
+    "Formula il controllo del robot come una conversazione di testo senza bisogno di componenti aggiuntivi per il movimento.",
+    "Usa un formato di risposta che definisce come muovere il braccio e stabilisce la scadenza temporale per la successiva osservazione.",
+    "Analizza l immagine dalla fotocamera sul polso dopo aver chiuso le dita per verificare la presa prima di procedere col sollevamento."
+  ],
+  "risultati": [
+    {
+      "fatto": "Tasso di successo nelle prove di memoria e ragionamento per il controllo robotico",
+      "numero": "93.1%",
+      "prima": "2.6–18.5%",
+      "scala": "",
+      "in_pratica": "Riesce a completare la quasi totalita dei compiti complessi, a differenza dei modelli aperti precedenti che fallivano quasi sempre"
+    },
+    {
+      "fatto": "Tasso di successo nelle prove di simulazione di compiti robotici generali",
+      "numero": "71.5%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Porta a termine con successo oltre sette compiti su dieci nelle simulazioni standard"
+    },
+    {
+      "fatto": "Punteggio di validazione nella deduzione di regole e interazione con l ambiente",
+      "numero": "33.8",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Dimostra di saper dedurre l effetto dei comandi e raggiungere il bersaglio in circa un terzo dei casi di test"
+    }
+  ],
+  "limiti": [
+    "Le prestazioni scendono quando il compito richiede contemporaneamente abilita di ragionamento e complessa esecuzione fisica.",
+    "Piccoli errori nei tempi di arrivo del braccio robotico possono accumularsi nelle azioni piu lunghe portando al fallimento.",
+    "Il modello e stato valutato solo in ambienti simulati che si mettono in pausa durante il calcolo della risposta."
+  ],
+  "esempio_concreto": "In una cucina, un robot deve prendere un contenitore specifico. Se qualcuno sposta dei barattoli coprendo quello richiesto mentre il robot sta lavorando, il robot ricorda la nuova posizione nascosta e, dopo aver afferrato il barattolo, controlla tramite i sensori e la fotocamera se l oggetto sta scivolando prima di sollevarlo.",
+  "perche_ti_riguarda": "Rende piu vicina la creazione di robot domestici ed industriali capaci di eseguire compiti complessi e adattarsi agli imprevisti senza richiedere enormi e costosi supercomputer per funzionare.",
+  "gancio": "Un robot legge un operazione matematica su uno schermo, calcola a mente il risultato e poi schiaccia i tasti corrispondenti. WoRV-0 riesce a fare questo tipo di ragionamento e a muovere un braccio meccanico usando solo il linguaggio.",
+  "termini": [
+    {
+      "termine": "WoRV-0",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello di intelligenza artificiale presentato nello studio per il controllo robotico.",
+      "usa": "termine",
+      "pronuncia": "uòrv zèro"
+    },
+    {
+      "termine": "Qwen3.5-9B",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il modello linguistico di partenza su cui e stato costruito il sistema di controllo del robot.",
+      "usa": "termine",
+      "pronuncia": "cuèn tre punto cinque nòve bi"
+    },
+    {
+      "termine": "Adaptive Keypose",
+      "tipo": "tecnico",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Il formato di testo con cui il modello indica le traiettorie del braccio e quando richiedere nuovi dati visivi.",
+      "usa": "spiegazione",
+      "pronuncia": "adàptiv chì-pous"
+    },
+    {
+      "termine": "RoboMME",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un benchmark simulato per testare la memoria e il ragionamento nei robot.",
+      "usa": "termine",
+      "pronuncia": "ròbo emme emme è"
+    }
+  ],
+  "soggetto_immagine": "a robotic arm holding a cube near a digital display screen showing symbols",
+  "hashtag": [
+    "AI",
+    "RoboticaAvanzata",
+    "IntelligenzaArtificiale",
+    "VisionLanguageModel",
+    "WoRV0"
+  ]
+}

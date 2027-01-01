@@ -1,0 +1,17 @@
+AI Paper in Pillole #142 - WoRV-0: come dare memoria e ragionamento ai robot usando solo il testo
+
+In una cucina, un robot deve prendere un contenitore specifico. Se qualcuno sposta dei barattoli e copre quello richiesto mentre il robot lavora, la macchina si blocca. I robot attuali falliscono spesso quando devono ricordare oggetti non più visibili o dedurre nuove regole al momento. I modelli aperti compatti hanno tassi di successo bassissimi in questi compiti. I modelli più grandi richiedono invece enorme potenza di calcolo.
+
+WoRV-0 è un modello compatto da nove miliardi di parametri che impara a ricordare e agire tramite simulazioni. Controlla il robot direttamente attraverso il testo. Decide sia la traiettoria del movimento, sia quando mettere in pausa l'azione per osservare l'ambiente. Il sistema si addestra su ventiseimila dimostrazioni simulate. Dopo aver chiuso le dita, analizza l'immagine di una fotocamera sul polso per verificare la presa prima di sollevare l'oggetto.
+
+Nelle prove di memoria e ragionamento, il modello ottiene un tasso di successo del 93,1%. In pratica completa la quasi totalità dei compiti complessi, superando i modelli precedenti fermi a percentuali tra il due e il diciotto per cento. Nelle simulazioni di compiti generali raggiunge il 71,5%, portando a termine più di sette compiti su dieci. Le prestazioni scendono quando il compito richiede contemporaneamente un ragionamento complesso e un'esecuzione fisica difficile.
+
+Il paper è di Suhwan Choi, Jaeyoon Jung, Seonghu Jeon e altri 12 autori.
+
+Link al paper: https://arxiv.org/abs/2612.47164
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #RoboticaAvanzata #IntelligenzaArtificiale #VisionLanguageModel #WoRV0

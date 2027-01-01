@@ -1,0 +1,99 @@
+[03:16:42] ===== Avvio 2027-01-01 03:16 =====
+[03:16:43] ▶ Scelta e lettura del paper — lettura della lista di Hugging Face
+[03:16:43]    liste trovate: 2026-12-31 (50 paper), 2026-12-30 (40 paper), 2026-12-29 (36 paper), 2026-12-28 (21 paper), 2026-12-25 (42 paper)
+[03:16:43]    provo 2612.47164 (108 voti, lista del 2026-12-31): WoRV-0: Native Robot Control with Memory and Reasoning from Simulated 
+[03:16:44] ✔ Scelta e lettura del paper — 2612.47164 · 108 voti · arxiv-html · 3987 parole utili
+[03:16:44] ▶ Scheda dei fatti — 1 pezzi da leggere
+[03:16:44] ▶ Scheda dei fatti — pezzo 1 di 1: Introduction + WoRV-0 + Learning from Si
+[03:16:57]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:19:51] ▶ Scheda dei fatti — unione dei fatti nella scheda
+[03:19:52]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:12]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:32] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[03:20:32]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:20:52]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:21:13] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[03:22:07] ✔ Scheda dei fatti — WoRV-0 · 3 risultati · 4 termini
+[03:22:07] ▶ Dialogo — puntata #142
+[03:23:34] ✔ Dialogo — 40 battute, 668 parole
+[03:23:34] ▶ Controlli e correzioni
+[03:23:34]    giro 1: 2 battute da sistemare, 0 problemi generali (668 parole)
+[03:24:20]    giro 2: nessun problema (658 parole, massimo 736)
+[03:24:20] ✔ Controlli e correzioni — nessun problema residuo
+[03:24:21] ▶ Titolo, descrizione, articolo — titolo
+[03:25:05] ▶ Titolo, descrizione, articolo — descrizione
+[03:26:25]    rivedi descrizione: 1 problemi, correggo (giro 1)
+[03:28:33] ▶ Titolo, descrizione, articolo — articolo per il sito
+[03:29:09]    rivedi articolo: 1 problemi, correggo (giro 1)
+[03:30:20]    rivedi articolo: 1 problemi, correggo (giro 2)
+[03:32:04]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[03:33:19] ✔ Titolo, descrizione, articolo — «AI Paper in Pillole #142 - WoRV-0: come dare memoria e ragio» · articolo 892 parole
+[03:33:19] ▶ Copertina
+[03:33:19]    limite al minuto raggiunto, aspetto 30 secondi
+[03:33:49]    limite al minuto raggiunto, aspetto 30 secondi
+[03:34:19]    limite al minuto raggiunto, aspetto 30 secondi
+[03:34:49] ⚠ Gemini immagine: finite le richieste di oggi per gemini-3.1-flash-image (chiave gratuita), passo a gemini-3.1-flash-lite-image
+[03:34:50]    limite al minuto raggiunto, aspetto 30 secondi
+[03:35:20]    limite al minuto raggiunto, aspetto 30 secondi
+[03:35:50]    limite al minuto raggiunto, aspetto 30 secondi
+[03:36:20] ⚠ Gemini immagine: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:36:25] ✔ Copertina — disegnata da Gemini
+[03:36:25] ▶ Voce
+[03:36:25] ▶ Voce — turno 1 di 40 (Arianna)
+[03:36:36]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:36:39] ▶ Voce — turno 2 di 40 (Carlo)
+[03:36:52] ▶ Voce — turno 3 di 40 (Arianna)
+[03:37:06] ▶ Voce — turno 4 di 40 (Carlo)
+[03:37:19] ▶ Voce — turno 5 di 40 (Arianna)
+[03:37:33] ▶ Voce — turno 6 di 40 (Carlo)
+[03:37:47] ▶ Voce — turno 7 di 40 (Arianna)
+[03:38:00] ▶ Voce — turno 8 di 40 (Carlo)
+[03:38:13] ▶ Voce — turno 9 di 40 (Arianna)
+[03:38:27] ▶ Voce — turno 10 di 40 (Carlo)
+[03:38:40] ▶ Voce — turno 11 di 40 (Arianna)
+[03:38:53] ▶ Voce — turno 12 di 40 (Carlo)
+[03:39:07] ▶ Voce — turno 13 di 40 (Arianna)
+[03:39:21] ▶ Voce — turno 14 di 40 (Carlo)
+[03:39:32]    limite al minuto raggiunto, aspetto 27 secondi
+[03:39:59] ⚠ Gemini voce: finite le richieste di oggi per gemini-3.8-flash-tts (chiave gratuita), passo a gemini-3.8-flash-lite-tts
+[03:40:09]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:40:11] ▶ Voce — turno 15 di 40 (Arianna)
+[03:40:23] ▶ Voce — turno 16 di 40 (Carlo)
+[03:40:35] ▶ Voce — turno 17 di 40 (Arianna)
+[03:40:48] ▶ Voce — turno 18 di 40 (Carlo)
+[03:41:00] ▶ Voce — turno 19 di 40 (Arianna)
+[03:41:13] ▶ Voce — turno 20 di 40 (Carlo)
+[03:41:26] ▶ Voce — turno 21 di 40 (Arianna)
+[03:41:38] ▶ Voce — turno 22 di 40 (Carlo)
+[03:41:51] ▶ Voce — turno 23 di 40 (Arianna)
+[03:42:03] ▶ Voce — turno 24 di 40 (Carlo)
+[03:42:14] ⚠ Gemini voce: chiave gratuita esaurita (richieste del giorno finite su tutti i modelli), passo alla chiave a pagamento
+[03:42:24]    voce: la porta 'interactions' non risponde, uso generateContent
+[03:42:27] ▶ Voce — turno 25 di 40 (Arianna)
+[03:42:40] ▶ Voce — turno 26 di 40 (Carlo)
+[03:42:53] ▶ Voce — turno 27 di 40 (Arianna)
+[03:43:07] ▶ Voce — turno 28 di 40 (Carlo)
+[03:43:20] ▶ Voce — turno 29 di 40 (Arianna)
+[03:43:34] ▶ Voce — turno 30 di 40 (Carlo)
+[03:43:47] ▶ Voce — turno 31 di 40 (Arianna)
+[03:44:00] ▶ Voce — turno 32 di 40 (Carlo)
+[03:44:14] ▶ Voce — turno 33 di 40 (Arianna)
+[03:44:27] ▶ Voce — turno 34 di 40 (Carlo)
+[03:44:40] ▶ Voce — turno 35 di 40 (Arianna)
+[03:44:54] ▶ Voce — turno 36 di 40 (Carlo)
+[03:45:07] ▶ Voce — turno 37 di 40 (Arianna)
+[03:45:20] ▶ Voce — turno 38 di 40 (Carlo)
+[03:45:34] ▶ Voce — turno 39 di 40 (Arianna)
+[03:45:47] ▶ Voce — turno 40 di 40 (Carlo)
+[03:46:03] ⚠ voce sospetta per Carlo (170 Hz, attesa sotto 142 Hz): rifaccio il turno
+[03:46:03] ▶ Voce — rifaccio turno_004_apertura_carlo.wav
+[03:46:17]    controllo voci: Carlo ~118 Hz, Arianna ~166 Hz, tutto in ordine
+[03:46:17] ✔ Voce — 40 turni, una voce per richiesta + frase finale
+[03:46:17] ▶ Montaggio audio
+[03:46:26] ✔ Montaggio audio — 4.8 minuti in tutto, voce 4.2 minuti, 157 parole al minuto
+[03:46:27] ↪ Articolo su WordPress — lo pubblica il plugin del sito al prossimo controllo
+[03:46:27] ▶ Consegna su Telegram
+[03:46:33] ✔ Consegna su Telegram — 5 file inviati
+[03:46:33] ▶ Registro e chiusura
+[03:46:33] Richieste al modello di testo: 13
+[03:46:33] memoria video non misurata (nvidia-smi assente)
