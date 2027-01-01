@@ -152,3 +152,37 @@
 [11:49:55] ▶ Salvataggio — archivio
 [11:49:56] ✔ Salvataggio — pronto per il sito
 [11:49:56] ===== Finito in 9 minuti =====
+[11:57:28] ===== Avvio 2027-01-01 11:57 =====
+[11:57:29] ▶ Raccolta — fonti USA
+[11:57:29]    Product Hunt: 18 voci
+[11:57:30]    GitHub Trending: 15 voci
+[11:57:30]    The Verge: 4 voci
+[11:57:30]    Ars Technica: 2 voci
+[11:57:31]    Publishers Weekly: 0 voci
+[11:57:31]    Good e-Reader: 0 voci
+[11:57:31]    TechCrunch: 6 voci
+[11:57:33]    Alliance of Independent Authors: 0 voci
+[11:57:33]    The Verge: 4 voci
+[11:57:33] ✔ Raccolta — 45 notizie nuove da valutare
+[11:57:34] ▶ Scelta — Gemini sceglie le notizie vere
+[12:02:13] ✔ Scelta — 4 da verificare
+[12:02:14] ▶ Verifica e scrittura — regole di pubblicazione
+[12:02:14] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:02:33]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:02:53]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:03:14] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[12:03:14]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:03:34]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:03:54] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[12:03:56]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:04:26]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:04:47] ⚠ Gemini testo: gemini-3.6-flash sovraccarico, passo a gemini-3.5-flash
+[12:04:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:05:09]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[12:08:04]    ✔ Strumenti utili: DevRevenue permette di monetizzare le estensioni per browser senza gestire un server
+[12:08:04] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[12:08:36]    ✔ Strumenti utili: Firecrawl converte pagine web e documenti in dati pronti per l'intelligenza artificiale
+[12:08:36] ✔ Verifica e scrittura — 2 articoli
+[12:08:37] ▶ Salvataggio — archivio
+[12:08:39] ✔ Salvataggio — pronto per il sito
+[12:08:39] ===== Finito in 11 minuti =====

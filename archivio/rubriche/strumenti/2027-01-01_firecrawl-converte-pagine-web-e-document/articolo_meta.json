@@ -1,0 +1,32 @@
+{
+  "titolo": "Firecrawl converte pagine web e documenti in dati pronti per l'intelligenza artificiale",
+  "estratto": "Firecrawl è un sistema open source che trasforma siti web e fonti dati in formato Markdown o JSON. Ecco una panoramica su funzioni, costi e utenti target.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "intelligenza artificiale",
+    "open source",
+    "scraping",
+    "dati web",
+    "sviluppo software"
+  ],
+  "notizia": {
+    "fonte": "GitHub Trending",
+    "titolo": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "data": "2027-01-01",
+    "riassunto": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (1,189 stars today)"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "Tutte le informazioni sono state verificate tramite il repository ufficiale GitHub, la documentazione e la pagina prezzi di Firecrawl.",
+    "cosa_fa": "Firecrawl è un'infrastruttura di conoscenza per agenti AI che converte pagine web e documenti in formato Markdown pulito o JSON strutturato. Fornisce API per scraping, crawling di interi domini, mappatura di URL, ricerca sul web e accesso ad Alexandria (un catalogo di connettori a documenti aziendali, atti giudiziari e fonti specializzate), con supporto nativo per Model Context Protocol (MCP).",
+    "prezzo": "Open source e self-hostable gratuitamente. Il servizio cloud include un piano Free con 1.000 crediti al mese senza carta di credito. I piani a pagamento partono da Hobby a 19 $/mese (16 $/mese con fatturazione annuale), Standard a 99 $/mese (83 $/mese annuali), Growth a 399 $/mese e Scale a 749 $/mese, oltre a soluzioni Enterprise personalizzate.",
+    "per_chi": "Sviluppatori di intelligenza artificiale, ingegneri del software e creatori di agenti autonomi o pipeline RAG che necessitano di estrarre e strutturare dati dal web senza dover gestire proxy, headless browser o logiche anti-bot.",
+    "fatti": "Firecrawl is an open-source knowledge infrastructure designed to connect AI agents to the web and structured data sources. The project is available on GitHub under firecrawl/firecrawl and supports local execution via Firecrawl Local as well as self-hosting. It allows agents to search the web, scrape JavaScript-rendered content, crawl entire websites into markdown, and connect to specialized registries via Alexandria. The cloud service provides 1,000 free credits per month without requiring a credit card. Standard operations consume credits per request, charging 1 credit per scraped or crawled page and 2 credits per 10 search results. Commercial plans start at $19 per month ($16 billed annually) for Hobby, scaling to $99 for Standard, $399 for Growth, and $749 for Scale.",
+    "fonte_ufficiale": "https://www.firecrawl.dev",
+    "fonti": [
+      "https://github.com/firecrawl/firecrawl",
+      "https://www.firecrawl.dev/pricing"
+    ]
+  }
+}

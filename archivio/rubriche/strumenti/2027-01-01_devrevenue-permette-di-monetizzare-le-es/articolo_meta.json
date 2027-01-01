@@ -1,0 +1,32 @@
+{
+  "titolo": "DevRevenue permette di monetizzare le estensioni per browser senza gestire un server",
+  "estratto": "DevRevenue consente di incassare pagamenti tramite estensioni web senza configurare infrastrutture backend. Ecco come funziona il servizio e la sua struttura di costi.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "monetizzazione",
+    "estensioni browser",
+    "sviluppo web",
+    "Stripe",
+    "strumenti per sviluppatori"
+  ],
+  "notizia": {
+    "fonte": "Product Hunt",
+    "titolo": "DevRevenue",
+    "url": "https://www.producthunt.com/products/devrevenue",
+    "data": "2026-12-31",
+    "riassunto": "Monetize your Chrome extensions, no backend needed Discussion | Link"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "Informazioni interamente verificate tramite la pagina ufficiale del prodotto (devrevenue.net) e il lancio su Product Hunt.",
+    "cosa_fa": "DevRevenue permette agli sviluppatori di monetizzare le estensioni per browser (come Chrome) senza la necessità di creare o gestire un backend dedicato. La piattaforma gestisce pagamenti, licenze a vita, abbonamenti ricorrenti, periodi di prova gratuiti, coupon sconto, autenticazione utenti e metriche, versando gli incassi direttamente sull'account Stripe dello sviluppatore.",
+    "prezzo": "Nessun canone mensile o costo fisso iniziale. I primi 200 $ di fatturato al mese sono esenti da commissioni della piattaforma (0%); per le entrate eccedenti i 200 $/mese si applica una commissione del 3% (ad esempio 0 $ su 200 $, 9 $ su 500 $, 24 $ su 1.000 $). Restano a parte le normali commissioni di elaborazione di Stripe.",
+    "per_chi": "Sviluppatori indipendenti, programmatori e creatori di estensioni per Google Chrome e browser web che vogliono monetizzare le proprie estensioni con piani a pagamento o in abbonamento evitando la complessità di dover implementare server, database e infrastrutture di fatturazione personalizzate.",
+    "fatti": "DevRevenue was created by developer Mishkat and officially launched on Product Hunt on January 1, 2027. The tool enables browser extension creators to implement monetization without setting up or managing their own server backend. It supports monthly and yearly subscriptions, one-time lifetime licenses, single-use free trials, and discount codes. Payments are routed directly to the developer's connected Stripe account without DevRevenue holding user funds. The service charges no upfront or recurring monthly platform subscription fees. Instead, developers pay a 0% fee on their first $200 in monthly revenue, with a 3% platform cut applied only to revenue exceeding that threshold. Standard Stripe processing fees remain separate and are paid directly to Stripe.",
+    "fonte_ufficiale": "https://devrevenue.net",
+    "fonti": [
+      "https://devrevenue.net",
+      "https://www.producthunt.com/products/devrevenue"
+    ]
+  }
+}
