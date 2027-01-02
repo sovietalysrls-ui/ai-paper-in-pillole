@@ -52,8 +52,20 @@ RUBRICHE = {
                  "automazione e produttività; nuove funzioni importanti di strumenti noti; cambi di prezzo e "
                  "piani gratuiti; strumenti open source in forte crescita; integrazioni con Amazon KDP, WordPress, "
                  "YouTube, Spotify. Utili a chi lavora, scrive, pubblica o vende online. "
-                 "NO notizie generiche di tecnologia, NO fuffa, NO giochi, NO hardware di consumo."),
-        "verifica": ("Verify on the web this tool news. Answer what the tool does, how much it costs (exact price "
+                 "NO notizie generiche di tecnologia, NO fuffa, NO giochi, NO hardware di consumo. "
+                 "NO incidenti, attacchi informatici, fughe di dati, cause legali, politica e notizie sulle aziende AI: "
+                 "quelle vanno nella rubrica «News AI», non qui."),
+        # Notizie che NON sono su uno strumento: incidenti, attacchi, cause, politica.
+        # Quelle appartengono alla rubrica «News AI» (fatta da un altro programma).
+        "escludi": r"\b(breach|hack(ed|ers?)?|attack|leak(ed|s)?|lawsuit|sue[ds]?|court|fine[ds]?|ban(s|ned)?|"
+                   r"apolog\w*|outage|vulnerab\w*|exploit|ransomware|layoffs?|regulat\w*|senate|congress|"
+                   r"trump|executive order|security incident|privacy|data (exposure|sharing))\b",
+        "tipi_ammessi": ["lancio", "nuova_funzione", "prezzo", "open_source"],
+        "verifica": ("First classify the news: tipo_notizia must be one of: lancio (a new tool launched), "
+                     "nuova_funzione (an important new feature of an existing tool), prezzo (price or free-plan change), "
+                     "open_source (open source tool growing fast), altro (anything else: security incidents, data breaches, "
+                     "lawsuits, company news, policy, opinions). If it is altro, set pubblicabile=false. "
+                     "Then verify on the web this tool news. Answer what the tool does, how much it costs (exact price "
                      "or 'free' or the free plan limits) and who it is really useful for. Publish rule: the "
                      "company's own page OR two independent sources. If you cannot answer all three questions "
                      "with sources, set pubblicabile=false."),
@@ -215,6 +227,8 @@ def leggi_oggetto_json(testo):
 def verifica(cfg, avanz, rub, voce):
     """Ricerca web con Gemini: controlla le regole di pubblicazione della rubrica."""
     campi = ", ".join(f'"{c}": "..."' for c in rub["colonne"])
+    if rub.get("tipi_ammessi"):
+        campi = '"tipo_notizia": "' + "|".join(rub["tipi_ammessi"] + ["altro"]) + '", ' + campi
     domanda = (f"{rub['verifica']}\n\nNews: {voce['titolo']}\nSource: {voce['url']}\nSummary: {voce['riassunto']}\n\n"
                f'Answer ONLY with one JSON object: {{"pubblicabile": true/false, "motivo": "...", {campi}, '
                '"fatti": "4-8 sentences in English with the verified facts, numbers and dates", '
@@ -242,6 +256,9 @@ def verifica(cfg, avanz, rub, voce):
 def regola_rispettata(chiave_rub, v):
     if not v.get("pubblicabile"):
         return False, v.get("motivo", "non pubblicabile")
+    ammessi = RUBRICHE[chiave_rub].get("tipi_ammessi")
+    if ammessi and str(v.get("tipo_notizia", "")).strip().lower() not in ammessi:
+        return False, f"non è una notizia su uno strumento ({v.get('tipo_notizia') or 'tipo non indicato'})"
     fonti = [f for f in v.get("fonti", []) if isinstance(f, str) and f.startswith("http")]
     ufficiale = v.get("fonte_ufficiale") or ""
     for c in RUBRICHE[chiave_rub]["colonne"]:
