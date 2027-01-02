@@ -61,6 +61,11 @@ RUBRICHE = {
                    r"apolog\w*|admit\w*|outage|vulnerab\w*|exploit|ransomware|layoffs?|regulat\w*|senate|congress|"
                    r"trump|executive order|security incident|privacy|data (exposure|sharing))\b",
         "tipi_ammessi": ["lancio", "nuova_funzione", "prezzo", "open_source"],
+        # The Verge e Ars Technica parlano di tutto: da loro si prendono solo notizie
+        # che nel titolo parlano chiaramente di un lancio, di una funzione o di un prezzo.
+        "fonti_generiche": ["The Verge", "Ars Technica"],
+        "serve_nel_titolo": r"\b(launch\w*|introduc\w*|unveil\w*|releas\w*|now available|rolls? out|rolling out|"
+                            r"adds?|new feature|open[- ]source|free (plan|tier)|pricing|price|subscription|app|tool|beta)\b",
         "verifica": ("First classify the news: tipo_notizia must be one of: lancio (a new tool launched), "
                      "nuova_funzione (an important new feature of an existing tool), prezzo (price or free-plan change), "
                      "open_source (open source tool growing fast), altro (anything else: security incidents, data breaches, "
@@ -333,8 +338,12 @@ def main():
         except (OSError, ValueError):
             visti[k] = {}
         escludi = RUBRICHE[k].get("escludi")
+        generiche = RUBRICHE[k].get("fonti_generiche", [])
+        serve = RUBRICHE[k].get("serve_nel_titolo")
         for v in raccogli(RUBRICHE[k], a.ore, avanz):
             if escludi and re.search(escludi, f"{v['titolo']} {v['riassunto']}", re.I):
+                continue
+            if serve and v["fonte"] in generiche and not re.search(serve, v["titolo"], re.I):
                 continue
             ck = chiave(v["titolo"])
             if ck in visti[k] or v["url"] in {x.get("url") for x in visti[k].values()}:
