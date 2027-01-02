@@ -58,7 +58,7 @@ RUBRICHE = {
         # Notizie che NON sono su uno strumento: incidenti, attacchi, cause, politica.
         # Quelle appartengono alla rubrica «News AI» (fatta da un altro programma).
         "escludi": r"\b(breach|hack(ed|ers?)?|attack|leak(ed|s)?|lawsuit|sue[ds]?|court|fine[ds]?|ban(s|ned)?|"
-                   r"apolog\w*|outage|vulnerab\w*|exploit|ransomware|layoffs?|regulat\w*|senate|congress|"
+                   r"apolog\w*|admit\w*|outage|vulnerab\w*|exploit|ransomware|layoffs?|regulat\w*|senate|congress|"
                    r"trump|executive order|security incident|privacy|data (exposure|sharing))\b",
         "tipi_ammessi": ["lancio", "nuova_funzione", "prezzo", "open_source"],
         "verifica": ("First classify the news: tipo_notizia must be one of: lancio (a new tool launched), "
