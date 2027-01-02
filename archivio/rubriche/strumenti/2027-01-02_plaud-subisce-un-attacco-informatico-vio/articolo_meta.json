@@ -1,0 +1,32 @@
+{
+  "titolo": "Plaud subisce un attacco informatico: violati audio e trascrizioni degli utenti nel cloud",
+  "estratto": "L'azienda Plaud ha registrato un accesso non autorizzato ai file di alcuni utenti conservati online. Ecco le funzionalità dello strumento, i costi e per chi è indicato.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "Plaud",
+    "sicurezza dati",
+    "intelligenza artificiale",
+    "trascrizioni",
+    "privacy cloud"
+  ],
+  "notizia": {
+    "fonte": "The Verge",
+    "titolo": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "data": "2027-01-01",
+    "riassunto": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "",
+    "cosa_fa": "Plaud sviluppa registratori vocali basati su intelligenza artificiale (come Plaud Note e NotePin) e un software associato che registra conversazioni dal vivo o telefonate, convertendole in trascrizioni scritte e riepiloghi strutturati via cloud.",
+    "prezzo": "I dispositivi hardware costano a partire da circa 159 $ (Plaud Note/NotePin) fino a 189 $ (Note Pro). Il software include un piano Starter gratuito con 300 minuti di trascrizione al mese; piani a pagamento partono da 8,33 $/mese (99,99 $/anno) o 17,99 $/mese per il piano Pro (1.200 minuti), e 20 $/mese (239,99 $/anno) o 29,99 $/mese per il piano Unlimited.",
+    "per_chi": "Professionisti, legali, medici, giornalisti, team aziendali e studenti che effettuano regolarmente interviste, telefonate o meeting e desiderano automatizzare la trascrizione e la stesura di verbali.",
+    "fatti": "On December 15, 2026, AI note-taking company Plaud detected unauthorized activity within a limited portion of its Amazon Web Services (AWS) cloud storage. Following an investigation assisted by independent cybersecurity experts, the company determined on December 31, 2026, that an intruder had accessed audio recordings, transcripts, and AI-generated summaries belonging to a subset of customer workspaces. Plaud stated that its physical hardware devices remain secure and that there is currently no evidence indicating the accessed data has been misused. The company, which serves over 3 million users worldwide, has not publicly disclosed the exact total number of affected accounts or compromised files. In response to the breach, Plaud has begun emailing notifications to customers, offered affected users 90 days of free membership, and committed to deploying individual file-level disclosure within its mobile application.",
+    "fonte_ufficiale": "https://security.plaud.ai/notice",
+    "fonti": [
+      "https://9to5mac.com/2027/01/01/plaud-data-breach-recordings-transcriptions-ai-summaries/",
+      "https://www.engadget.com/cybersecurity/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-a-recent-breach-212716301.html"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "titolo": "Anthropic ha inviato per errore dati di Claude a una società terza: cosa è successo",
+  "estratto": "Anthropic ha reso noto l'invio involontario di dati e posizioni di utenti Claude al fornitore Sift. Analizziamo l'accaduto e il funzionamento dello strumento.",
+  "categoria": "Strumenti utili",
+  "tag": [
+    "Anthropic",
+    "Claude",
+    "Intelligenza Artificiale",
+    "Privacy",
+    "Sicurezza dati"
+  ],
+  "notizia": {
+    "fonte": "The Verge",
+    "titolo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "data": "2027-01-01",
+    "riassunto": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]"
+  },
+  "verifica": {
+    "pubblicabile": true,
+    "motivo": "La notizia è stata confermata ufficialmente da Anthropic sul proprio centro di assistenza e verificata da molteplici testate indipendenti (Forbes, The Verge, Engadget, Business Insider). Le caratteristiche del tool Claude, il modello di prezzo e il target sono pienamente noti e documentati.",
+    "cosa_fa": "Claude è un assistente conversazionale basato su modelli linguistici di grandi dimensioni (LLM) sviluppato da Anthropic, progettato per elaborare testi, analizzare documenti, scrivere ed eseguire il debug di codice informatico e gestire flussi di lavoro logici complessi.",
+    "prezzo": "Offre un piano gratuito accessibile a tutti con limiti d'uso dinamici basati sul carico del sistema, un abbonamento Claude Pro a $20 al mese (più tasse), e piani Team a partire da $25-$30 per utente al mese.",
+    "per_chi": "Sviluppatori software, ricercatori, professionisti del marketing, scrittori e studenti che necessitano di un assistente AI avanzato per analisi complesse, programmazione e redazione di contenuti.",
+    "fatti": "On December 31, 2026, Anthropic published an incident notice disclosing that it had unintentionally shared user data with third-party fraud-prevention vendor Sift. The transmitted information included chat, project, and artifact titles, URLs containing pre-filled prompts, and mobile device location data for users who had granted location permissions. The improper data sharing spanned from June 2024 to December 2026 across all subscription tiers for Claude on the web and Claude Desktop, as well as Claude Code and Claude Duet surfaces during parts of 2026. Anthropic stated that full user conversations were never sent, and that the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, and Claude for Government were not affected. Sift confirmed it did not use the transmitted data to train any AI models and agreed to delete the records from its systems. Anthropic leadership apologized for the incident, urged users to update their mobile apps to version 1.260709 or later, and announced an audit into all third-party data-sharing practices.",
+    "fonte_ufficiale": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "fonti": [
+      "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/",
+      "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    ]
+  }
+}

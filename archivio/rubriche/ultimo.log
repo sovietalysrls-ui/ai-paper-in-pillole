@@ -186,3 +186,34 @@
 [12:08:37] ▶ Salvataggio — archivio
 [12:08:39] ✔ Salvataggio — pronto per il sito
 [12:08:39] ===== Finito in 11 minuti =====
+[11:13:31] ===== Avvio 2027-01-02 11:13 =====
+[11:13:31] ▶ Raccolta — fonti USA
+[11:13:31]    Product Hunt: 5 voci
+[11:13:31]    GitHub Trending: 15 voci
+[11:13:32]    The Verge: 6 voci
+[11:13:32]    Ars Technica: 6 voci
+[11:13:32]    Publishers Weekly: 0 voci
+[11:13:33]    Good e-Reader: 4 voci
+[11:13:33]    TechCrunch: 2 voci
+[11:13:35]    Alliance of Independent Authors: 2 voci
+[11:13:35]    The Verge: 6 voci
+[11:13:35] ✔ Raccolta — 37 notizie nuove da valutare
+[11:13:35] ▶ Scelta — Gemini sceglie le notizie vere
+[11:13:35]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:13:56]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:15:24] ✔ Scelta — 4 da verificare
+[11:15:25] ▶ Verifica e scrittura — regole di pubblicazione
+[11:15:25] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[11:16:10]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:16:48]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:17:09] ⚠ Gemini testo: gemini-3.8-flash sovraccarico, passo a gemini-3.7-flash
+[11:21:58]    ✔ Strumenti utili: Anthropic ha inviato per errore dati di Claude a una società terza: cosa è successo
+[11:21:58] ⚠ Gemini verifica: chiave gratuita esaurita (la ricerca web gratuita ha un limite troppo basso), passo alla chiave a pagamento
+[11:24:26]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:24:47]    Gemini temporaneamente non disponibile (503), riprovo tra 20 secondi
+[11:25:07] ⚠ Gemini testo: gemini-3.7-flash sovraccarico, passo a gemini-3.6-flash
+[11:27:11]    ✔ Strumenti utili: Plaud subisce un attacco informatico: violati audio e trascrizioni degli utenti nel cloud
+[11:27:11] ✔ Verifica e scrittura — 2 articoli
+[11:27:12] ▶ Salvataggio — archivio
+[11:27:14] ✔ Salvataggio — pronto per il sito
+[11:27:14] ===== Finito in 14 minuti =====
