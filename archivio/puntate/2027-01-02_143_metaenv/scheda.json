@@ -1,0 +1,77 @@
+{
+  "nome_breve": "MetaEnv",
+  "problema": "I sistemi software e i siti web attuali sono stati progettati per gli utenti umani, con interfacce visive e comandi pensati per le nostre dita e i nostri occhi. Gli agenti di intelligenza artificiale incontrano grandi difficoltà a muoversi in questi ambienti perché non corrispondono al loro modo di elaborare le informazioni.",
+  "idea": "Anziché addestrare continuamente l'intelligenza artificiale per adattarsi a strumenti umani, viene adattato l'ambiente stesso all'agente. MetaEnv crea in modo automatico degli adattatori che traducono l'interfaccia di un programma in un formato ideale per l'agente IA.",
+  "come_funziona": [
+    "MetaEnv distilla principi generali di adattamento analizzando le differenze tra capacità umane e capacità delle macchine.",
+    "Recupera le esperienze più pertinenti per l'ambiente di destinazione da una libreria condivisa.",
+    "Esplora l'ambiente target ed effettua prove di esecuzione a livello locale.",
+    "Rifinisce e corregge gli adattatori specifici prima della distribuzione finale senza toccare il modello di base."
+  ],
+  "risultati": [
+    {
+      "fatto": "Miglioramento relativo del punteggio medio ottenuto sul totale dei test rispetto all'agente di base senza adattatore",
+      "numero": "26.4%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un incremento di efficacia netto rispetto al funzionamento standard dell'agente virtuale."
+    },
+    {
+      "fatto": "Miglioramento relativo del punteggio medio rispetto alla migliore tecnica di confronto esistente",
+      "numero": "15.3%",
+      "prima": "",
+      "scala": "",
+      "in_pratica": "Un passo avanti chiaro e misurabile rispetto alle soluzioni più avanzate impiegate finora."
+    },
+    {
+      "fatto": "Punteggio medio totale registrato dall'adattatore su tutti gli otto scenari di prova",
+      "numero": "64.75",
+      "prima": "",
+      "scala": "non indicato",
+      "in_pratica": "Una prestazione solida e costante in scenari di utilizzo molto diversi fra loro."
+    }
+  ],
+  "limiti": [
+    "L'aumento del numero di esperienze recuperate dalla libreria non garantisce sempre un miglioramento continuo delle prestazioni."
+  ],
+  "esempio_concreto": "Un assistente digitale deve compilare moduli su un sito della pubblica amministrazione o gestire un'applicazione aziendale per le note spese. MetaEnv crea una porta di comunicazione invisibile che trasforma i bottoni e i menu del sito in dati diretti, permettendo all'assistente di svolgere la pratica senza errori di clic o di lettura.",
+  "perche_ti_riguarda": "I software che usiamo ogni giorno diventeranno capaci di collaborare da soli con le intelligenze artificiali. Questo renderà gli assistenti virtuali estremamente più precisi e veloci nel completare compiti noiosi o complessi al posto nostro.",
+  "gancio": "Siamo sempre stati abituati a insegnare all'intelligenza artificiale come usare i programmi pensati per gli umani. Questo nuovo approccio ribalta le parti e modifica i programmi per fare spazio agli agenti digitali.",
+  "termini": [
+    {
+      "termine": "MetaEnv",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un sistema basato sull'esperienza che crea adattatori per facilitare l'uso delle interfacce da parte dell'intelligenza artificiale.",
+      "usa": "termine",
+      "pronuncia": "Mèta Env"
+    },
+    {
+      "termine": "WebHarbor",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Un ambiente di test che simula la navigazione e il completamento di compiti su siti web reali.",
+      "usa": "spiegazione",
+      "pronuncia": "Uèb Hàrbor"
+    },
+    {
+      "termine": "AndroidWorld",
+      "tipo": "nome",
+      "espansione_inglese": "",
+      "significato": "",
+      "spiegazione": "Una piattaforma di prova basata sull'interazione con varie applicazioni per smartphone.",
+      "usa": "spiegazione",
+      "pronuncia": "Àndroid Uèrld"
+    }
+  ],
+  "soggetto_immagine": "a smartphone icon converting a human visual layout into a simplified linear data stream",
+  "hashtag": [
+    "AI",
+    "MetaEnv",
+    "AgenticWorld",
+    "IntelligenzaArtificiale",
+    "Automazione"
+  ]
+}

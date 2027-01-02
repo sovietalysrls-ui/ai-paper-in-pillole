@@ -1,0 +1,17 @@
+AI Paper in Pillole #143 - MetaEnv: quando i programmi si adattano all'AI invece che il contrario
+
+Un assistente digitale deve compilare un modulo su un sito della pubblica amministrazione o gestire una nota spese aziendale. I programmi attuali sono progettati per le persone. Hanno pulsanti e menu pensati per i nostri occhi e per le nostre dita. Gli agenti di intelligenza artificiale incontrano grandi difficoltà a muoversi in questi ambienti. Le interfacce visive non corrispondono al loro modo di elaborare le informazioni.
+
+Il sistema MetaEnv adatta l'ambiente di lavoro all'agente di intelligenza artificiale. MetaEnv crea in modo automatico degli adattatori che traducono l'interfaccia di un programma in un formato ideale per la macchina. Per farlo, analizza le differenze tra le capacità umane e quelle dei computer. Recupera le esperienze più utili da una libreria condivisa. Esplora l'ambiente e fa prove locali per rifinire la traduzione, senza toccare il modello di base dell'intelligenza artificiale.
+
+Nei test, l'uso dell'adattatore ha portato a un miglioramento relativo delle prestazioni del 26,4% rispetto all'agente di base. Si tratta di un incremento di efficacia netto rispetto al funzionamento standard dell'assistente virtuale. Rispetto alla migliore tecnica di confronto esistente, il miglioramento relativo è stato del 15,3%. Questo segna un passo avanti chiaro e misurabile rispetto alle soluzioni più avanzate impiegate finora. Il sistema presenta un limite. L'aumento delle esperienze recuperate dalla libreria non garantisce sempre un miglioramento continuo delle prestazioni.
+
+Il paper è di Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei, Xiyuan Yang e Jingrui He, e conta 45 pagine.
+
+Link al paper: https://arxiv.org/abs/2612.39189
+
+Sul mio sito trovi l'articolo di questa puntata e altre notizie su AI e business digitale: https://www.andreamanini.it
+
+AI Paper in Pillole: un paper al giorno, in pillole, tra amici. Voci e testi generati con l'intelligenza artificiale di Google Gemini.
+
+#AI #MetaEnv #AgenticWorld #IntelligenzaArtificiale #Automazione
